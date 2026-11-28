@@ -1,0 +1,458 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-11-28-en-GB",
+  "edition_date": "2026-11-28",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-11-28T15:58:35.542883Z",
+  "mode": "full",
+  "ai_provider": "cloudflare",
+  "ai_status": "Validated evidence sentences",
+  "estimated_reading_minutes": 5,
+  "stories": [
+    {
+      "id": "dc566380cf86156365ff",
+      "category": "UK",
+      "title": "Joint statement on the Falkland Islands from the Foreign Secretary and Attorney General",
+      "summary": "Joint statement from the Foreign Secretary Ed Miliband and Attorney General Ellie Reeves on ITLOS's decision on provisional measures relating to the Falkland Islands. We welcome the decision by the International Tribunal for the Law of the Sea not to prescribe provisional measures. This outcome is a vindication of the UK’s robust legal defence and strategy. Argentina sought to stop the Falkland Islanders making their own sovereign decisions and failed in this attempt. The UK has no doubt of our sovereignty of the Falkland Islands, our sovereignty and sovereign rights over the surrounding maritime areas, and the right of self-determination of the Falkland Islanders. We now call on Argentina to respect the right of the Falkland Islanders to determine their own future and urge Argentina to end its wider economic pressure against the Falkland Islands.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Countryside_View_-_geograph.org.uk_-_55826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Donald Bain",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_View_-_geograph.org.uk_-_55826.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/joint-statement-on-the-falkland-islands-from-the-foreign-secretary-and-attorney-general",
+          "published_at": "2026-11-28T12:02:32Z",
+          "retrieved_at": "2026-11-28T15:58:35.542883Z",
+          "source_title": "Joint statement on the Falkland Islands from the Foreign Secretary and Attorney General",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-dc566380cf86156365ff",
+        "f-dc566380cf86156365ff-0",
+        "f-dc566380cf86156365ff-1",
+        "f-dc566380cf86156365ff-2",
+        "f-dc566380cf86156365ff-3",
+        "f-dc566380cf86156365ff-4",
+        "f-dc566380cf86156365ff-5"
+      ],
+      "facts": [
+        {
+          "id": "f-dc566380cf86156365ff",
+          "text": "Joint statement on the Falkland Islands from the Foreign Secretary and Attorney General",
+          "source_url": "https://www.gov.uk/government/news/joint-statement-on-the-falkland-islands-from-the-foreign-secretary-and-attorney-general"
+        },
+        {
+          "id": "f-dc566380cf86156365ff-0",
+          "text": "Joint statement from the Foreign Secretary Ed Miliband and Attorney General Ellie Reeves on ITLOS's decision on provisional measures relating to the Falkland Islands.",
+          "source_url": "https://www.gov.uk/government/news/joint-statement-on-the-falkland-islands-from-the-foreign-secretary-and-attorney-general"
+        },
+        {
+          "id": "f-dc566380cf86156365ff-1",
+          "text": "We welcome the decision by the International Tribunal for the Law of the Sea not to prescribe provisional measures.",
+          "source_url": "https://www.gov.uk/government/news/joint-statement-on-the-falkland-islands-from-the-foreign-secretary-and-attorney-general"
+        },
+        {
+          "id": "f-dc566380cf86156365ff-2",
+          "text": "This outcome is a vindication of the UK’s robust legal defence and strategy.",
+          "source_url": "https://www.gov.uk/government/news/joint-statement-on-the-falkland-islands-from-the-foreign-secretary-and-attorney-general"
+        },
+        {
+          "id": "f-dc566380cf86156365ff-3",
+          "text": "Argentina sought to stop the Falkland Islanders making their own sovereign decisions and failed in this attempt.",
+          "source_url": "https://www.gov.uk/government/news/joint-statement-on-the-falkland-islands-from-the-foreign-secretary-and-attorney-general"
+        },
+        {
+          "id": "f-dc566380cf86156365ff-4",
+          "text": "The UK has no doubt of our sovereignty of the Falkland Islands, our sovereignty and sovereign rights over the surrounding maritime areas, and the right of self-determination of the Falkland Islanders.",
+          "source_url": "https://www.gov.uk/government/news/joint-statement-on-the-falkland-islands-from-the-foreign-secretary-and-attorney-general"
+        },
+        {
+          "id": "f-dc566380cf86156365ff-5",
+          "text": "We now call on Argentina to respect the right of the Falkland Islanders to determine their own future and urge Argentina to end its wider economic pressure against the Falkland Islands.",
+          "source_url": "https://www.gov.uk/government/news/joint-statement-on-the-falkland-islands-from-the-foreign-secretary-and-attorney-general"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "0d7ffca7159a8e8a1844",
+      "category": "Environment",
+      "title": "Prescribed Burn Scheduled for Malvern Hill This Week",
+      "summary": "- The areas to be burned are surrounded by a wide gravel road, wetland and areas of short-mowed grass. The prescribed burn will help maintain the open 1862 historic scene and enhance the native plant community of fire adapted grassland species and the valuable wildlife habitat associated with it. The park trail and parsonage parking lot will be closed during the burn for visitor safety. Safely conducting a prescribed burn is based on frequent monitoring of weather conditions. Various factors such as wind direction, wind speed, smoke dispersion, and fuel moisture must be within a strict, pre-determined range. If any of the environmental parameters are not met, the burn will not proceed; if the conditions start favorably and change, the burn will be stopped. Fire personnel will monitor smoke conditions throughout the operation and may adjust or suspend burning if conditions affect nearby communities or create safety concerns.",
+      "why_it_matters": "Environmental news can help us learn about the world we share.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Environment",
+        "credit": "Unknown author Unknown author",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "US National Park Service",
+          "url": "https://www.nps.gov/rich/learn/news/prescribed-burn-scheduled-for-malvern-hill-this-week.htm",
+          "published_at": "2026-11-28T09:01:00Z",
+          "retrieved_at": "2026-11-28T15:58:35.542883Z",
+          "source_title": "Prescribed Burn Scheduled for Malvern Hill This Week",
+          "event_date": null,
+          "author": null,
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-0d7ffca7159a8e8a1844",
+        "f-0d7ffca7159a8e8a1844-0",
+        "f-0d7ffca7159a8e8a1844-1",
+        "f-0d7ffca7159a8e8a1844-2",
+        "f-0d7ffca7159a8e8a1844-3",
+        "f-0d7ffca7159a8e8a1844-4",
+        "f-0d7ffca7159a8e8a1844-5",
+        "f-0d7ffca7159a8e8a1844-6"
+      ],
+      "facts": [
+        {
+          "id": "f-0d7ffca7159a8e8a1844",
+          "text": "Prescribed Burn Scheduled for Malvern Hill This Week",
+          "source_url": "https://www.nps.gov/rich/learn/news/prescribed-burn-scheduled-for-malvern-hill-this-week.htm"
+        },
+        {
+          "id": "f-0d7ffca7159a8e8a1844-0",
+          "text": "- The areas to be burned are surrounded by a wide gravel road, wetland and areas of short-mowed grass.",
+          "source_url": "https://www.nps.gov/rich/learn/news/prescribed-burn-scheduled-for-malvern-hill-this-week.htm"
+        },
+        {
+          "id": "f-0d7ffca7159a8e8a1844-1",
+          "text": "The prescribed burn will help maintain the open 1862 historic scene and enhance the native plant community of fire adapted grassland species and the valuable wildlife habitat associated with it.",
+          "source_url": "https://www.nps.gov/rich/learn/news/prescribed-burn-scheduled-for-malvern-hill-this-week.htm"
+        },
+        {
+          "id": "f-0d7ffca7159a8e8a1844-2",
+          "text": "The park trail and parsonage parking lot will be closed during the burn for visitor safety.",
+          "source_url": "https://www.nps.gov/rich/learn/news/prescribed-burn-scheduled-for-malvern-hill-this-week.htm"
+        },
+        {
+          "id": "f-0d7ffca7159a8e8a1844-3",
+          "text": "Safely conducting a prescribed burn is based on frequent monitoring of weather conditions.",
+          "source_url": "https://www.nps.gov/rich/learn/news/prescribed-burn-scheduled-for-malvern-hill-this-week.htm"
+        },
+        {
+          "id": "f-0d7ffca7159a8e8a1844-4",
+          "text": "Various factors such as wind direction, wind speed, smoke dispersion, and fuel moisture must be within a strict, pre-determined range.",
+          "source_url": "https://www.nps.gov/rich/learn/news/prescribed-burn-scheduled-for-malvern-hill-this-week.htm"
+        },
+        {
+          "id": "f-0d7ffca7159a8e8a1844-5",
+          "text": "If any of the environmental parameters are not met, the burn will not proceed; if the conditions start favorably and change, the burn will be stopped.",
+          "source_url": "https://www.nps.gov/rich/learn/news/prescribed-burn-scheduled-for-malvern-hill-this-week.htm"
+        },
+        {
+          "id": "f-0d7ffca7159a8e8a1844-6",
+          "text": "Fire personnel will monitor smoke conditions throughout the operation and may adjust or suspend burning if conditions affect nearby communities or create safety concerns.",
+          "source_url": "https://www.nps.gov/rich/learn/news/prescribed-burn-scheduled-for-malvern-hill-this-week.htm"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "56a7d76365929398c0c8",
+      "category": "UK",
+      "title": "Curriculum overhaul to put reading at its heart",
+      "summary": "In primary, there will be an expectation that time is set aside within the curriculum every day, while secondary schools will have the flexibility to make sure students have regular time to read throughout the week, with a focus on engaging in entire books, poems and other literature, to help young people become independent readers. The government will introduce a new statutory Year 8 reading check, ensuring pupils who need additional support are identified and don’t continue to slip through the cracks.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Countryside_-_geograph.org.uk_-_205780.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Paul McIlroy",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_-_geograph.org.uk_-_205780.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/curriculum-overhaul-to-put-reading-at-its-heart",
+          "published_at": "2026-11-28T10:41:27Z",
+          "retrieved_at": "2026-11-28T15:58:35.542883Z",
+          "source_title": "Curriculum overhaul to put reading at its heart",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-56a7d76365929398c0c8",
+        "f-56a7d76365929398c0c8-0",
+        "f-56a7d76365929398c0c8-1"
+      ],
+      "facts": [
+        {
+          "id": "f-56a7d76365929398c0c8",
+          "text": "Curriculum overhaul to put reading at its heart",
+          "source_url": "https://www.gov.uk/government/news/curriculum-overhaul-to-put-reading-at-its-heart"
+        },
+        {
+          "id": "f-56a7d76365929398c0c8-0",
+          "text": "In primary, there will be an expectation that time is set aside within the curriculum every day, while secondary schools will have the flexibility to make sure students have regular time to read throughout the week, with a focus on engaging in entire books, poems and other literature, to help young people become independent readers.",
+          "source_url": "https://www.gov.uk/government/news/curriculum-overhaul-to-put-reading-at-its-heart"
+        },
+        {
+          "id": "f-56a7d76365929398c0c8-1",
+          "text": "The government will introduce a new statutory Year 8 reading check, ensuring pupils who need additional support are identified and don’t continue to slip through the cracks.",
+          "source_url": "https://www.gov.uk/government/news/curriculum-overhaul-to-put-reading-at-its-heart"
+        },
+        {
+          "id": "f-56a7d76365929398c0c8-2",
+          "text": "Amid the battle for attention with mindless scrolling, reading enjoyment and daily reading levels remain too low, particularly among disadvantaged children and boys.",
+          "source_url": "https://www.gov.uk/government/news/curriculum-overhaul-to-put-reading-at-its-heart"
+        },
+        {
+          "id": "f-56a7d76365929398c0c8-3",
+          "text": "With international PISA data showing that progress has stagnated, and reading fluency critical for children’s success and resilience in the digital age, this action, alongside wider reforms to be set out in the coming days, will help build the next generation of confident life-long learners.",
+          "source_url": "https://www.gov.uk/government/news/curriculum-overhaul-to-put-reading-at-its-heart"
+        }
+      ],
+      "content_kind": "grounded_ai",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "6a52fc8bddcef5d14648",
+      "category": "Environment",
+      "title": "Indonesia’s Mama Aleta: Don’t wait for permission to protect Mother Nature",
+      "summary": "We Mollo women stood up against mining companies to protect Mother Nature in Timor Island, eastern Indonesia. We did this because we believe that Mother Earth is not just a dead rock and soil, but a living body. The land is our flesh ( Afu fani on nesa ), the water is our blood ( Oel fani on na ), the rock is our bones ( Fatu fani on nuif ), and the forest is our hair and lungs ( Nasi fani on nafua ).",
+      "why_it_matters": "Environmental news can help us learn about the world we share.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/11/28/indonesias-mama-aleta-dont-wait-for-permission-to-protect-mother-nature",
+          "published_at": "2026-11-28T08:32:56Z",
+          "retrieved_at": "2026-11-28T15:58:35.542883Z",
+          "source_title": "Indonesia’s Mama Aleta: Don’t wait for permission to protect Mother Nature",
+          "event_date": null,
+          "author": "Dialogue Earth",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-6a52fc8bddcef5d14648",
+        "f-6a52fc8bddcef5d14648-0",
+        "f-6a52fc8bddcef5d14648-1",
+        "f-6a52fc8bddcef5d14648-2"
+      ],
+      "facts": [
+        {
+          "id": "f-6a52fc8bddcef5d14648",
+          "text": "Indonesia’s Mama Aleta: Don’t wait for permission to protect Mother Nature",
+          "source_url": "https://globalvoices.org/2026/11/28/indonesias-mama-aleta-dont-wait-for-permission-to-protect-mother-nature"
+        },
+        {
+          "id": "f-6a52fc8bddcef5d14648-0",
+          "text": "We Mollo women stood up against mining companies to protect Mother Nature in Timor Island, eastern Indonesia.",
+          "source_url": "https://globalvoices.org/2026/11/28/indonesias-mama-aleta-dont-wait-for-permission-to-protect-mother-nature"
+        },
+        {
+          "id": "f-6a52fc8bddcef5d14648-1",
+          "text": "We did this because we believe that Mother Earth is not just a dead rock and soil, but a living body.",
+          "source_url": "https://globalvoices.org/2026/11/28/indonesias-mama-aleta-dont-wait-for-permission-to-protect-mother-nature"
+        },
+        {
+          "id": "f-6a52fc8bddcef5d14648-2",
+          "text": "The land is our flesh ( Afu fani on nesa ), the water is our blood ( Oel fani on na ), the rock is our bones ( Fatu fani on nuif ), and the forest is our hair and lungs ( Nasi fani on nafua ).",
+          "source_url": "https://globalvoices.org/2026/11/28/indonesias-mama-aleta-dont-wait-for-permission-to-protect-mother-nature"
+        },
+        {
+          "id": "f-6a52fc8bddcef5d14648-3",
+          "text": "Being on the frontlines, I feel an urgency, more than ever before, to stand up against those hurting our Earth.",
+          "source_url": "https://globalvoices.org/2026/11/28/indonesias-mama-aleta-dont-wait-for-permission-to-protect-mother-nature"
+        },
+        {
+          "id": "f-6a52fc8bddcef5d14648-4",
+          "text": "For generations, Mollo people have read the skies and the winds to determine the harvest.",
+          "source_url": "https://globalvoices.org/2026/11/28/indonesias-mama-aleta-dont-wait-for-permission-to-protect-mother-nature"
+        },
+        {
+          "id": "f-6a52fc8bddcef5d14648-5",
+          "text": "But climate change has made predictions more difficult.",
+          "source_url": "https://globalvoices.org/2026/11/28/indonesias-mama-aleta-dont-wait-for-permission-to-protect-mother-nature"
+        },
+        {
+          "id": "f-6a52fc8bddcef5d14648-6",
+          "text": "In Timor, sudden excessive rains and prolonged dry seasons have confused people about when to plant their crops over the past three years.",
+          "source_url": "https://globalvoices.org/2026/11/28/indonesias-mama-aleta-dont-wait-for-permission-to-protect-mother-nature"
+        }
+      ],
+      "content_kind": "grounded_ai",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "2f15460af50a8a856759",
+      "category": "UK",
+      "title": "Pharmacy shake-up to save patients repeat trips for medicines",
+      "summary": "Everyday fix for patients as pharmacists able to supply alternative strength or form of medicine if stocks are short Patients will no longer be turned away from pharmacists when their exact prescription is not in stock, thanks to new rules that will enable pharmacists to supply prescription medicines in an alternative form and strength. Under the new government plans, patients will avoid having to make repeat trips to their local GP and pharmacy when they are in need of medicine, and GPs will have to deal with fewer calls asking them to approve a second prescription when the first one could not be fulfilled.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Countryside_-_geograph.org.uk_-_258692.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Paul McIlroy",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_-_geograph.org.uk_-_258692.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/pharmacy-shake-up-to-save-patients-repeat-trips-for-medicines",
+          "published_at": "2026-11-28T06:00:02Z",
+          "retrieved_at": "2026-11-28T15:58:35.542883Z",
+          "source_title": "Pharmacy shake-up to save patients repeat trips for medicines",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-2f15460af50a8a856759",
+        "f-2f15460af50a8a856759-0",
+        "f-2f15460af50a8a856759-1"
+      ],
+      "facts": [
+        {
+          "id": "f-2f15460af50a8a856759",
+          "text": "Pharmacy shake-up to save patients repeat trips for medicines",
+          "source_url": "https://www.gov.uk/government/news/pharmacy-shake-up-to-save-patients-repeat-trips-for-medicines"
+        },
+        {
+          "id": "f-2f15460af50a8a856759-0",
+          "text": "Everyday fix for patients as pharmacists able to supply alternative strength or form of medicine if stocks are short Patients will no longer be turned away from pharmacists when their exact prescription is not in stock, thanks to new rules that will enable pharmacists to supply prescription medicines in an alternative form and strength.",
+          "source_url": "https://www.gov.uk/government/news/pharmacy-shake-up-to-save-patients-repeat-trips-for-medicines"
+        },
+        {
+          "id": "f-2f15460af50a8a856759-1",
+          "text": "Under the new government plans, patients will avoid having to make repeat trips to their local GP and pharmacy when they are in need of medicine, and GPs will have to deal with fewer calls asking them to approve a second prescription when the first one could not be fulfilled.",
+          "source_url": "https://www.gov.uk/government/news/pharmacy-shake-up-to-save-patients-repeat-trips-for-medicines"
+        },
+        {
+          "id": "f-2f15460af50a8a856759-2",
+          "text": "At present, pharmacists are generally required to dispense the exact product specified on a prescription.",
+          "source_url": "https://www.gov.uk/government/news/pharmacy-shake-up-to-save-patients-repeat-trips-for-medicines"
+        }
+      ],
+      "content_kind": "grounded_ai",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [
+    {
+      "id": "q-dc566380cf86156365ff",
+      "question": "Complete the headline you read: “Joint ____ on the Falkland Islands from the Foreign Secretary and Attorney General”",
+      "choices": [
+        "Aleta",
+        "Curriculum",
+        "statement"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Joint statement on the Falkland Islands from the Foreign Secretary and Attorney General”.",
+      "story_id": "dc566380cf86156365ff",
+      "fact_id": "f-dc566380cf86156365ff"
+    },
+    {
+      "id": "q-0d7ffca7159a8e8a1844",
+      "question": "Complete the headline you read: “____ Burn Scheduled for Malvern Hill This Week”",
+      "choices": [
+        "Prescribed",
+        "Attorney",
+        "Aleta"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “Prescribed Burn Scheduled for Malvern Hill This Week”.",
+      "story_id": "0d7ffca7159a8e8a1844",
+      "fact_id": "f-0d7ffca7159a8e8a1844"
+    },
+    {
+      "id": "q-56a7d76365929398c0c8",
+      "question": "Complete the headline you read: “____ overhaul to put reading at its heart”",
+      "choices": [
+        "Curriculum",
+        "Attorney",
+        "Aleta"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “Curriculum overhaul to put reading at its heart”.",
+      "story_id": "56a7d76365929398c0c8",
+      "fact_id": "f-56a7d76365929398c0c8"
+    },
+    {
+      "id": "q-6a52fc8bddcef5d14648",
+      "question": "Complete the headline you read: “Indonesia’s Mama Aleta: Don’t wait for ____ to protect Mother Nature”",
+      "choices": [
+        "Curriculum",
+        "permission",
+        "Attorney"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Indonesia’s Mama Aleta: Don’t wait for permission to protect Mother Nature”.",
+      "story_id": "6a52fc8bddcef5d14648",
+      "fact_id": "f-6a52fc8bddcef5d14648"
+    },
+    {
+      "id": "q-2f15460af50a8a856759",
+      "question": "Complete the headline you read: “Pharmacy shake-up to save patients repeat trips for ____”",
+      "choices": [
+        "Attorney",
+        "medicines",
+        "Aleta"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Pharmacy shake-up to save patients repeat trips for medicines”.",
+      "story_id": "2f15460af50a8a856759",
+      "fact_id": "f-2f15460af50a8a856759"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
