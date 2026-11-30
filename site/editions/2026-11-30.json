@@ -1,0 +1,489 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-11-30-en-GB",
+  "edition_date": "2026-11-30",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-11-30T16:18:41.940626Z",
+  "mode": "full",
+  "ai_provider": "cloudflare",
+  "ai_status": "Validated evidence sentences",
+  "estimated_reading_minutes": 4,
+  "stories": [
+    {
+      "id": "20b732861c3454415e2d",
+      "category": "UK",
+      "title": "Local audit overhaul to better protect taxpayers’ money",
+      "summary": "New regulator will keep a closer eye on local finances, toughening up checks on how taxpayers’ money is managed. Stronger protections will be put in place for taxpayers’ money through a new independent body launched today, to ensure public bodies’ books are properly scrutinised and signed off in time. Public money will be more closely watched, with one body responsible for appointing and overseeing the auditors who check the accounts of councils, police and fire bodies, setting the rules they follow and making sure audits are carried out properly and on time.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Countryside_View_-_geograph.org.uk_-_55826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Donald Bain",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_View_-_geograph.org.uk_-_55826.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/local-audit-overhaul-to-better-protect-taxpayers-money",
+          "published_at": "2026-11-30T16:15:57Z",
+          "retrieved_at": "2026-11-30T16:18:41.940626Z",
+          "source_title": "Local audit overhaul to better protect taxpayers’ money",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-20b732861c3454415e2d",
+        "f-20b732861c3454415e2d-0",
+        "f-20b732861c3454415e2d-1",
+        "f-20b732861c3454415e2d-3"
+      ],
+      "facts": [
+        {
+          "id": "f-20b732861c3454415e2d",
+          "text": "Local audit overhaul to better protect taxpayers’ money",
+          "source_url": "https://www.gov.uk/government/news/local-audit-overhaul-to-better-protect-taxpayers-money"
+        },
+        {
+          "id": "f-20b732861c3454415e2d-0",
+          "text": "New regulator will keep a closer eye on local finances, toughening up checks on how taxpayers’ money is managed.",
+          "source_url": "https://www.gov.uk/government/news/local-audit-overhaul-to-better-protect-taxpayers-money"
+        },
+        {
+          "id": "f-20b732861c3454415e2d-1",
+          "text": "Stronger protections will be put in place for taxpayers’ money through a new independent body launched today, to ensure public bodies’ books are properly scrutinised and signed off in time.",
+          "source_url": "https://www.gov.uk/government/news/local-audit-overhaul-to-better-protect-taxpayers-money"
+        },
+        {
+          "id": "f-20b732861c3454415e2d-2",
+          "text": "The Local Audit Office will oversee the auditors who monitor public bodies accounts, set the standards they must meet, appoint the audit firms carrying out the work, and ultimately spot problems early before they turn into wider issues.",
+          "source_url": "https://www.gov.uk/government/news/local-audit-overhaul-to-better-protect-taxpayers-money"
+        },
+        {
+          "id": "f-20b732861c3454415e2d-3",
+          "text": "Public money will be more closely watched, with one body responsible for appointing and overseeing the auditors who check the accounts of councils, police and fire bodies, setting the rules they follow and making sure audits are carried out properly and on time.",
+          "source_url": "https://www.gov.uk/government/news/local-audit-overhaul-to-better-protect-taxpayers-money"
+        }
+      ],
+      "content_kind": "grounded_ai",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "79098c47187a88c769e7",
+      "category": "People & Culture",
+      "title": "Netflix to debut first Pakistani original series amid a silent ban in India",
+      "summary": "The streaming giant Netflix’s first Urdu-language series, “ Jo Bachay Hain Sang Samait Lo ” (marketed internationally as “All the Love Our Hearts Carry”), is due to premiere worldwide on December 4. It adapts the bestselling Urdu-language novel by Farhat Ishtiaq , first serialized in Khawateen Digest , a popular monthly Urdu literary magazine in Pakistan that features romance and social serials, short stories, essays, and poetry by female authors. It was published as a book in 2013 and follows six love stories across three generations.",
+      "why_it_matters": "Learning about different ideas and communities can broaden our understanding.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india",
+          "published_at": "2026-11-30T07:46:06Z",
+          "retrieved_at": "2026-11-30T16:18:41.940626Z",
+          "source_title": "Netflix to debut first Pakistani original series amid a silent ban in India",
+          "event_date": null,
+          "author": "Rai M Azlan",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-79098c47187a88c769e7",
+        "f-79098c47187a88c769e7-3",
+        "f-79098c47187a88c769e7-4",
+        "f-79098c47187a88c769e7-5"
+      ],
+      "facts": [
+        {
+          "id": "f-79098c47187a88c769e7",
+          "text": "Netflix to debut first Pakistani original series amid a silent ban in India",
+          "source_url": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india"
+        },
+        {
+          "id": "f-79098c47187a88c769e7-0",
+          "text": "“Jo Bachay Hain Sang Samait Lo” trailer launch event at Mohata Palace, Karachi.",
+          "source_url": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india"
+        },
+        {
+          "id": "f-79098c47187a88c769e7-1",
+          "text": "Photo sent for event press release.",
+          "source_url": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india"
+        },
+        {
+          "id": "f-79098c47187a88c769e7-2",
+          "text": "Used with permission.",
+          "source_url": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india"
+        },
+        {
+          "id": "f-79098c47187a88c769e7-3",
+          "text": "The streaming giant Netflix’s first Urdu-language series, “ Jo Bachay Hain Sang Samait Lo ” (marketed internationally as “All the Love Our Hearts Carry”), is due to premiere worldwide on December 4.",
+          "source_url": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india"
+        },
+        {
+          "id": "f-79098c47187a88c769e7-4",
+          "text": "It adapts the bestselling Urdu-language novel by Farhat Ishtiaq , first serialized in Khawateen Digest , a popular monthly Urdu literary magazine in Pakistan that features romance and social serials, short stories, essays, and poetry by female authors.",
+          "source_url": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india"
+        },
+        {
+          "id": "f-79098c47187a88c769e7-5",
+          "text": "It was published as a book in 2013 and follows six love stories across three generations.",
+          "source_url": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india"
+        },
+        {
+          "id": "f-79098c47187a88c769e7-6",
+          "text": "According to weekly magazine Outlook India , the project has been eight years in the making, was commissioned by Netflix’s Middle East and North Africa team, and had its trailer unveiled at Karachi’s Mohatta Palace.",
+          "source_url": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india"
+        },
+        {
+          "id": "f-79098c47187a88c769e7-7",
+          "text": "The promotional poster for “Jo Bachay Hain Sang Samait Lo.” Image from Wikimedia Commons .",
+          "source_url": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india"
+        }
+      ],
+      "content_kind": "grounded_ai",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "9541b7ec6e18fe1948b3",
+      "category": "UK",
+      "title": "Ofqual launches consultation on proposals for assessing reformed GCSEs",
+      "summary": "A new consultation seeks views on proposals to make changes to GCSEs to be taught from September 2029. Ofqual has today launched a consultation on how GCSEs will be assessed, following the Department for Education’s proposed changes to the curriculum. The consultation covers all new and reformed GCSEs. It is the first of 2 stages of reform and includes proposals for the first group of subjects, which will be taught from September 2029. Further subjects will follow in the second stage. Sir Ian Bauckham, Chief Regulator at Ofqual, said: “Good quality qualifications are powerful. They open doors, shape lives and give young people the confidence to take their next steps. GCSEs matter because students, parents, schools, colleges and employers trust them.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Countryside_-_geograph.org.uk_-_205780.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Paul McIlroy",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_-_geograph.org.uk_-_205780.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/ofqual-launches-consultation-on-proposals-for-assessing-reformed-gcses",
+          "published_at": "2026-11-30T16:11:01Z",
+          "retrieved_at": "2026-11-30T16:18:41.940626Z",
+          "source_title": "Ofqual launches consultation on proposals for assessing reformed GCSEs",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-9541b7ec6e18fe1948b3",
+        "f-9541b7ec6e18fe1948b3-0",
+        "f-9541b7ec6e18fe1948b3-1",
+        "f-9541b7ec6e18fe1948b3-2",
+        "f-9541b7ec6e18fe1948b3-3",
+        "f-9541b7ec6e18fe1948b3-4",
+        "f-9541b7ec6e18fe1948b3-5",
+        "f-9541b7ec6e18fe1948b3-6",
+        "f-9541b7ec6e18fe1948b3-7"
+      ],
+      "facts": [
+        {
+          "id": "f-9541b7ec6e18fe1948b3",
+          "text": "Ofqual launches consultation on proposals for assessing reformed GCSEs",
+          "source_url": "https://www.gov.uk/government/news/ofqual-launches-consultation-on-proposals-for-assessing-reformed-gcses"
+        },
+        {
+          "id": "f-9541b7ec6e18fe1948b3-0",
+          "text": "A new consultation seeks views on proposals to make changes to GCSEs to be taught from September 2029.",
+          "source_url": "https://www.gov.uk/government/news/ofqual-launches-consultation-on-proposals-for-assessing-reformed-gcses"
+        },
+        {
+          "id": "f-9541b7ec6e18fe1948b3-1",
+          "text": "Ofqual has today launched a consultation on how GCSEs will be assessed, following the Department for Education’s proposed changes to the curriculum.",
+          "source_url": "https://www.gov.uk/government/news/ofqual-launches-consultation-on-proposals-for-assessing-reformed-gcses"
+        },
+        {
+          "id": "f-9541b7ec6e18fe1948b3-2",
+          "text": "The consultation covers all new and reformed GCSEs.",
+          "source_url": "https://www.gov.uk/government/news/ofqual-launches-consultation-on-proposals-for-assessing-reformed-gcses"
+        },
+        {
+          "id": "f-9541b7ec6e18fe1948b3-3",
+          "text": "It is the first of 2 stages of reform and includes proposals for the first group of subjects, which will be taught from September 2029.",
+          "source_url": "https://www.gov.uk/government/news/ofqual-launches-consultation-on-proposals-for-assessing-reformed-gcses"
+        },
+        {
+          "id": "f-9541b7ec6e18fe1948b3-4",
+          "text": "Further subjects will follow in the second stage.",
+          "source_url": "https://www.gov.uk/government/news/ofqual-launches-consultation-on-proposals-for-assessing-reformed-gcses"
+        },
+        {
+          "id": "f-9541b7ec6e18fe1948b3-5",
+          "text": "Sir Ian Bauckham, Chief Regulator at Ofqual, said: “Good quality qualifications are powerful.",
+          "source_url": "https://www.gov.uk/government/news/ofqual-launches-consultation-on-proposals-for-assessing-reformed-gcses"
+        },
+        {
+          "id": "f-9541b7ec6e18fe1948b3-6",
+          "text": "They open doors, shape lives and give young people the confidence to take their next steps.",
+          "source_url": "https://www.gov.uk/government/news/ofqual-launches-consultation-on-proposals-for-assessing-reformed-gcses"
+        },
+        {
+          "id": "f-9541b7ec6e18fe1948b3-7",
+          "text": "GCSEs matter because students, parents, schools, colleges and employers trust them.",
+          "source_url": "https://www.gov.uk/government/news/ofqual-launches-consultation-on-proposals-for-assessing-reformed-gcses"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "da553240aa8c0c0bd52d",
+      "category": "Science & Tech",
+      "title": "Alpenglow Bathes Himalayas in Gold",
+      "summary": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow. When an astronaut aboard the International Space Station snapped this photograph of the Nepal-China border region, the station was rapidly approaching Earth’s terminator —the boundary between day and night. With the Sun only two degrees above the horizon, the astronaut captured the first stage of alpenglow , an optical phenomenon that caused the upper peaks of the central Himalaya to take on a golden glow even as the surrounding valleys darkened.",
+      "why_it_matters": "Science news is a chance to ask what the evidence shows and what is still being studied.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold",
+          "published_at": "2026-11-30T05:01:00Z",
+          "retrieved_at": "2026-11-30T16:18:41.940626Z",
+          "source_title": "Alpenglow Bathes Himalayas in Gold",
+          "event_date": null,
+          "author": null,
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-da553240aa8c0c0bd52d",
+        "f-da553240aa8c0c0bd52d-0",
+        "f-da553240aa8c0c0bd52d-1",
+        "f-da553240aa8c0c0bd52d-4"
+      ],
+      "facts": [
+        {
+          "id": "f-da553240aa8c0c0bd52d",
+          "text": "Alpenglow Bathes Himalayas in Gold",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold"
+        },
+        {
+          "id": "f-da553240aa8c0c0bd52d-0",
+          "text": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold"
+        },
+        {
+          "id": "f-da553240aa8c0c0bd52d-1",
+          "text": "When an astronaut aboard the International Space Station snapped this photograph of the Nepal-China border region, the station was rapidly approaching Earth’s terminator —the boundary between day and night.",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold"
+        },
+        {
+          "id": "f-da553240aa8c0c0bd52d-2",
+          "text": "Taken on November 13, 2026, at 5:03 p.m.",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold"
+        },
+        {
+          "id": "f-da553240aa8c0c0bd52d-3",
+          "text": "Nepal Standard Time (11:18 Universal Time), the image shows part of the Tibetan Plateau about 10 minutes before sunset.",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold"
+        },
+        {
+          "id": "f-da553240aa8c0c0bd52d-4",
+          "text": "With the Sun only two degrees above the horizon, the astronaut captured the first stage of alpenglow , an optical phenomenon that caused the upper peaks of the central Himalaya to take on a golden glow even as the surrounding valleys darkened.",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold"
+        },
+        {
+          "id": "f-da553240aa8c0c0bd52d-5",
+          "text": "In this rugged stretch of the range, some peaks rise 3,000 to 6,000 meters (10,000 to 20,000 feet) above nearby valley floors.",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold"
+        }
+      ],
+      "content_kind": "grounded_ai",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "885ccc0e0a92bbe9f0db",
+      "category": "UK",
+      "title": "Letter to Ofqual: GCSE reform",
+      "summary": "We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional cookies. You can change your cookie settings at any time. You have rejected additional cookies. To help us improve GOV.UK, we’d like to know more about your visit today. Please fill in this survey (opens in a new tab ) .",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Countryside_-_geograph.org.uk_-_258692.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Paul McIlroy",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_-_geograph.org.uk_-_258692.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/publications/letter-to-ofqual-gcse-reform",
+          "published_at": "2026-11-30T15:57:02Z",
+          "retrieved_at": "2026-11-30T16:18:41.940626Z",
+          "source_title": "Letter to Ofqual: GCSE reform",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-885ccc0e0a92bbe9f0db",
+        "f-885ccc0e0a92bbe9f0db-0",
+        "f-885ccc0e0a92bbe9f0db-1",
+        "f-885ccc0e0a92bbe9f0db-2",
+        "f-885ccc0e0a92bbe9f0db-3",
+        "f-885ccc0e0a92bbe9f0db-4",
+        "f-885ccc0e0a92bbe9f0db-5",
+        "f-885ccc0e0a92bbe9f0db-6",
+        "f-885ccc0e0a92bbe9f0db-7"
+      ],
+      "facts": [
+        {
+          "id": "f-885ccc0e0a92bbe9f0db",
+          "text": "Letter to Ofqual: GCSE reform",
+          "source_url": "https://www.gov.uk/government/publications/letter-to-ofqual-gcse-reform"
+        },
+        {
+          "id": "f-885ccc0e0a92bbe9f0db-0",
+          "text": "We use some essential cookies to make this website work.",
+          "source_url": "https://www.gov.uk/government/publications/letter-to-ofqual-gcse-reform"
+        },
+        {
+          "id": "f-885ccc0e0a92bbe9f0db-1",
+          "text": "We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services.",
+          "source_url": "https://www.gov.uk/government/publications/letter-to-ofqual-gcse-reform"
+        },
+        {
+          "id": "f-885ccc0e0a92bbe9f0db-2",
+          "text": "We also use cookies set by other sites to help us deliver content from their services.",
+          "source_url": "https://www.gov.uk/government/publications/letter-to-ofqual-gcse-reform"
+        },
+        {
+          "id": "f-885ccc0e0a92bbe9f0db-3",
+          "text": "You have accepted additional cookies.",
+          "source_url": "https://www.gov.uk/government/publications/letter-to-ofqual-gcse-reform"
+        },
+        {
+          "id": "f-885ccc0e0a92bbe9f0db-4",
+          "text": "You can change your cookie settings at any time.",
+          "source_url": "https://www.gov.uk/government/publications/letter-to-ofqual-gcse-reform"
+        },
+        {
+          "id": "f-885ccc0e0a92bbe9f0db-5",
+          "text": "You have rejected additional cookies.",
+          "source_url": "https://www.gov.uk/government/publications/letter-to-ofqual-gcse-reform"
+        },
+        {
+          "id": "f-885ccc0e0a92bbe9f0db-6",
+          "text": "To help us improve GOV.UK, we’d like to know more about your visit today.",
+          "source_url": "https://www.gov.uk/government/publications/letter-to-ofqual-gcse-reform"
+        },
+        {
+          "id": "f-885ccc0e0a92bbe9f0db-7",
+          "text": "Please fill in this survey (opens in a new tab ) .",
+          "source_url": "https://www.gov.uk/government/publications/letter-to-ofqual-gcse-reform"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [
+    {
+      "id": "q-20b732861c3454415e2d",
+      "question": "Complete the headline you read: “Local audit overhaul to better protect ____’ money”",
+      "choices": [
+        "Alpenglow",
+        "Bathes",
+        "taxpayers"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Local audit overhaul to better protect taxpayers’ money”.",
+      "story_id": "20b732861c3454415e2d",
+      "fact_id": "f-20b732861c3454415e2d"
+    },
+    {
+      "id": "q-79098c47187a88c769e7",
+      "question": "Complete the headline you read: “Netflix to debut first ____ original series amid a silent ban in India”",
+      "choices": [
+        "Pakistani",
+        "Bathes",
+        "Alpenglow"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “Netflix to debut first Pakistani original series amid a silent ban in India”.",
+      "story_id": "79098c47187a88c769e7",
+      "fact_id": "f-79098c47187a88c769e7"
+    },
+    {
+      "id": "q-9541b7ec6e18fe1948b3",
+      "question": "Complete the headline you read: “Ofqual launches ____ on proposals for assessing reformed GCSEs”",
+      "choices": [
+        "Bathes",
+        "Alpenglow",
+        "consultation"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Ofqual launches consultation on proposals for assessing reformed GCSEs”.",
+      "story_id": "9541b7ec6e18fe1948b3",
+      "fact_id": "f-9541b7ec6e18fe1948b3"
+    },
+    {
+      "id": "q-da553240aa8c0c0bd52d",
+      "question": "Complete the headline you read: “____ Bathes Himalayas in Gold”",
+      "choices": [
+        "Alpenglow",
+        "GCSEs",
+        "India"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “Alpenglow Bathes Himalayas in Gold”.",
+      "story_id": "da553240aa8c0c0bd52d",
+      "fact_id": "f-da553240aa8c0c0bd52d"
+    },
+    {
+      "id": "q-885ccc0e0a92bbe9f0db",
+      "question": "Complete the headline you read: “____ to Ofqual: GCSE reform”",
+      "choices": [
+        "Alpenglow",
+        "Bathes",
+        "Letter"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Letter to Ofqual: GCSE reform”.",
+      "story_id": "885ccc0e0a92bbe9f0db",
+      "fact_id": "f-885ccc0e0a92bbe9f0db"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
