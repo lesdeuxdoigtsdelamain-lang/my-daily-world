@@ -1,0 +1,529 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-02-en-GB",
+  "edition_date": "2026-12-02",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-02T17:13:51.032129Z",
+  "mode": "full",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 7,
+  "stories": [
+    {
+      "id": "fdeb5c4312de0a318c8a",
+      "category": "World",
+      "title": "Is Latin America ready to grow old?",
+      "summary": "Illustration by Connectas. Used with permission. This article by Carlos Gutierrez first appeared in CONNECTAS , in Spanish, on October 7, 2026. An edited version is being republished on Global Voices under a content partnership agreement. This post is part of Global Voices’ November 2026 Spotlight series, “ Justice as infrastructure .” In this Spotlight, Global Voices is partnering with The Hague Institute for Innovation of Law ( HiiL ) to highlight the ways justice functions as critical infrastructure for any society. You can support this coverage by donating here . The story of Maricarmen, the 87-year-old Madrid woman evicted by police from the apartment she had lived in since 1956 (she died shortly afterward), drew rare international attention for a housing dispute. Yet, the same problem afflicts thousands of older people in Latin America. In Mexico City alone, civil society groups have documented more than 1,200 evictions of older residents over the past five years.",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": {
+        "word": "infrastructure",
+        "definition": "The basic systems and structures that a community uses."
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for World",
+        "credit": "Sam Hood",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/02/is-latin-america-ready-to-grow-old",
+          "published_at": "2026-12-02T16:30:05Z",
+          "retrieved_at": "2026-12-02T17:13:51.032129Z",
+          "source_title": "Is Latin America ready to grow old?",
+          "event_date": null,
+          "author": "Connectas",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-fdeb5c4312de0a318c8a",
+        "f-fdeb5c4312de0a318c8a-0",
+        "f-fdeb5c4312de0a318c8a-1",
+        "f-fdeb5c4312de0a318c8a-2",
+        "f-fdeb5c4312de0a318c8a-3",
+        "f-fdeb5c4312de0a318c8a-4",
+        "f-fdeb5c4312de0a318c8a-5",
+        "f-fdeb5c4312de0a318c8a-6",
+        "f-fdeb5c4312de0a318c8a-7",
+        "f-fdeb5c4312de0a318c8a-8"
+      ],
+      "facts": [
+        {
+          "id": "f-fdeb5c4312de0a318c8a",
+          "text": "Is Latin America ready to grow old?",
+          "source_url": "https://globalvoices.org/2026/12/02/is-latin-america-ready-to-grow-old"
+        },
+        {
+          "id": "f-fdeb5c4312de0a318c8a-0",
+          "text": "Illustration by Connectas.",
+          "source_url": "https://globalvoices.org/2026/12/02/is-latin-america-ready-to-grow-old"
+        },
+        {
+          "id": "f-fdeb5c4312de0a318c8a-1",
+          "text": "Used with permission.",
+          "source_url": "https://globalvoices.org/2026/12/02/is-latin-america-ready-to-grow-old"
+        },
+        {
+          "id": "f-fdeb5c4312de0a318c8a-2",
+          "text": "This article by Carlos Gutierrez first appeared in CONNECTAS , in Spanish, on October 7, 2026.",
+          "source_url": "https://globalvoices.org/2026/12/02/is-latin-america-ready-to-grow-old"
+        },
+        {
+          "id": "f-fdeb5c4312de0a318c8a-3",
+          "text": "An edited version is being republished on Global Voices under a content partnership agreement.",
+          "source_url": "https://globalvoices.org/2026/12/02/is-latin-america-ready-to-grow-old"
+        },
+        {
+          "id": "f-fdeb5c4312de0a318c8a-4",
+          "text": "This post is part of Global Voices’ November 2026 Spotlight series, “ Justice as infrastructure .” In this Spotlight, Global Voices is partnering with The Hague Institute for Innovation of Law ( HiiL ) to highlight the ways justice functions as critical infrastructure for any society.",
+          "source_url": "https://globalvoices.org/2026/12/02/is-latin-america-ready-to-grow-old"
+        },
+        {
+          "id": "f-fdeb5c4312de0a318c8a-5",
+          "text": "You can support this coverage by donating here .",
+          "source_url": "https://globalvoices.org/2026/12/02/is-latin-america-ready-to-grow-old"
+        },
+        {
+          "id": "f-fdeb5c4312de0a318c8a-6",
+          "text": "The story of Maricarmen, the 87-year-old Madrid woman evicted by police from the apartment she had lived in since 1956 (she died shortly afterward), drew rare international attention for a housing dispute.",
+          "source_url": "https://globalvoices.org/2026/12/02/is-latin-america-ready-to-grow-old"
+        },
+        {
+          "id": "f-fdeb5c4312de0a318c8a-7",
+          "text": "Yet, the same problem afflicts thousands of older people in Latin America.",
+          "source_url": "https://globalvoices.org/2026/12/02/is-latin-america-ready-to-grow-old"
+        },
+        {
+          "id": "f-fdeb5c4312de0a318c8a-8",
+          "text": "In Mexico City alone, civil society groups have documented more than 1,200 evictions of older residents over the past five years.",
+          "source_url": "https://globalvoices.org/2026/12/02/is-latin-america-ready-to-grow-old"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "3df32eebfb12ee8d097c",
+      "category": "UK",
+      "title": "New cross-boundary areas confirmed to join-up new homes, jobs and infrastructure",
+      "summary": "34 sub-regional geographies have been confirmed by the government today to prepare spatial development strategies. Thousands more homes and jobs will be better connected to key infrastructure, through a new joined-up approach to ensure areas across England work for people, transport and services. 34 sub-regional geographies confirmed by the government today (Wednesday 2 December) will give areas the certainty they need to progress work on planning for new homes, infrastructure and investment across local authority boundaries, rather than each authority working in isolation. Mayors and non-mayoral areas are now required to prepare a spatial development strategy – coordinating the planning of new homes alongside vital infrastructure across neighbouring towns and cities, such as new roads, rail, clean energy hubs and wastewater facilities. The changes will ensure the cross-boundary impacts of large-scale development such as traffic congestion are addressed, as well as guaranteeing local people and businesses can benefit from infrastructure upgrades, such as clean energy and additional water provision nearby.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": {
+        "word": "infrastructure",
+        "definition": "The basic systems and structures that a community uses."
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/The_100th_Anniversary_of_the_Boundary_Waters_Treaty_%283633696520%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "U.S. Embassy and Consulates in Canada",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:The_100th_Anniversary_of_the_Boundary_Waters_Treaty_(3633696520).jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_100th_Anniversary_of_the_Boundary_Waters_Treaty_(3633696520).jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/new-cross-boundary-areas-confirmed-to-join-up-new-homes-jobs-and-infrastructure",
+          "published_at": "2026-12-02T15:31:08Z",
+          "retrieved_at": "2026-12-02T17:13:51.032129Z",
+          "source_title": "New cross-boundary areas confirmed to join-up new homes, jobs and infrastructure",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-3df32eebfb12ee8d097c",
+        "f-3df32eebfb12ee8d097c-0",
+        "f-3df32eebfb12ee8d097c-1",
+        "f-3df32eebfb12ee8d097c-2",
+        "f-3df32eebfb12ee8d097c-3",
+        "f-3df32eebfb12ee8d097c-4"
+      ],
+      "facts": [
+        {
+          "id": "f-3df32eebfb12ee8d097c",
+          "text": "New cross-boundary areas confirmed to join-up new homes, jobs and infrastructure",
+          "source_url": "https://www.gov.uk/government/news/new-cross-boundary-areas-confirmed-to-join-up-new-homes-jobs-and-infrastructure"
+        },
+        {
+          "id": "f-3df32eebfb12ee8d097c-0",
+          "text": "34 sub-regional geographies have been confirmed by the government today to prepare spatial development strategies.",
+          "source_url": "https://www.gov.uk/government/news/new-cross-boundary-areas-confirmed-to-join-up-new-homes-jobs-and-infrastructure"
+        },
+        {
+          "id": "f-3df32eebfb12ee8d097c-1",
+          "text": "Thousands more homes and jobs will be better connected to key infrastructure, through a new joined-up approach to ensure areas across England work for people, transport and services.",
+          "source_url": "https://www.gov.uk/government/news/new-cross-boundary-areas-confirmed-to-join-up-new-homes-jobs-and-infrastructure"
+        },
+        {
+          "id": "f-3df32eebfb12ee8d097c-2",
+          "text": "34 sub-regional geographies confirmed by the government today (Wednesday 2 December) will give areas the certainty they need to progress work on planning for new homes, infrastructure and investment across local authority boundaries, rather than each authority working in isolation.",
+          "source_url": "https://www.gov.uk/government/news/new-cross-boundary-areas-confirmed-to-join-up-new-homes-jobs-and-infrastructure"
+        },
+        {
+          "id": "f-3df32eebfb12ee8d097c-3",
+          "text": "Mayors and non-mayoral areas are now required to prepare a spatial development strategy – coordinating the planning of new homes alongside vital infrastructure across neighbouring towns and cities, such as new roads, rail, clean energy hubs and wastewater facilities.",
+          "source_url": "https://www.gov.uk/government/news/new-cross-boundary-areas-confirmed-to-join-up-new-homes-jobs-and-infrastructure"
+        },
+        {
+          "id": "f-3df32eebfb12ee8d097c-4",
+          "text": "The changes will ensure the cross-boundary impacts of large-scale development such as traffic congestion are addressed, as well as guaranteeing local people and businesses can benefit from infrastructure upgrades, such as clean energy and additional water provision nearby.",
+          "source_url": "https://www.gov.uk/government/news/new-cross-boundary-areas-confirmed-to-join-up-new-homes-jobs-and-infrastructure"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "c959c0b508cb1fad606f",
+      "category": "Environment",
+      "title": "Freedom Riders National Monument Announces Comprehensive Renovation Project",
+      "summary": "— Freedom Riders National Monument will temporarily close the historic Greyhound Bus Depot beginning Jan. 1, to begin renovations that are designed to enhance both the site’s presence and the quality of visitor amenities. The closure will encompass the visitor center, the adjacent alley and the Greyhound Bus Mural, located at 1031 and 1029 Gurnee Ave. “This $4 million investment goes beyond just routine maintenance,” said Superintendent Rolando Herts . “It will enhance the visitor experience at an important historic location in Anniston, the Greyhound Bus Depot, which Freedom Riders attempted to integrate on May 14, 1961.” Renovations are expected to last 18 months. Monument staff are establishing a temporary visitor center and will announce details when they become available. During construction visitors will also be able to get passport stamps, Junior Ranger Books, Junior Ranger Badges and maps at the Calhoun County Area Chamber and Visitors Center Monday through Thursday 8 a.m.",
+      "why_it_matters": "Environmental news can help us learn about the world we share.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Environment",
+        "credit": "Unknown author Unknown author",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "US National Park Service",
+          "url": "https://www.nps.gov/frri/learn/news/bus-depot-construction.htm",
+          "published_at": "2026-12-02T11:00:00Z",
+          "retrieved_at": "2026-12-02T17:13:51.032129Z",
+          "source_title": "Freedom Riders National Monument Announces Comprehensive Renovation Project",
+          "event_date": null,
+          "author": null,
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-c959c0b508cb1fad606f",
+        "f-c959c0b508cb1fad606f-0",
+        "f-c959c0b508cb1fad606f-1",
+        "f-c959c0b508cb1fad606f-2",
+        "f-c959c0b508cb1fad606f-3",
+        "f-c959c0b508cb1fad606f-4",
+        "f-c959c0b508cb1fad606f-5",
+        "f-c959c0b508cb1fad606f-6"
+      ],
+      "facts": [
+        {
+          "id": "f-c959c0b508cb1fad606f",
+          "text": "Freedom Riders National Monument Announces Comprehensive Renovation Project",
+          "source_url": "https://www.nps.gov/frri/learn/news/bus-depot-construction.htm"
+        },
+        {
+          "id": "f-c959c0b508cb1fad606f-0",
+          "text": "— Freedom Riders National Monument will temporarily close the historic Greyhound Bus Depot beginning Jan.",
+          "source_url": "https://www.nps.gov/frri/learn/news/bus-depot-construction.htm"
+        },
+        {
+          "id": "f-c959c0b508cb1fad606f-1",
+          "text": "1, to begin renovations that are designed to enhance both the site’s presence and the quality of visitor amenities.",
+          "source_url": "https://www.nps.gov/frri/learn/news/bus-depot-construction.htm"
+        },
+        {
+          "id": "f-c959c0b508cb1fad606f-2",
+          "text": "The closure will encompass the visitor center, the adjacent alley and the Greyhound Bus Mural, located at 1031 and 1029 Gurnee Ave.",
+          "source_url": "https://www.nps.gov/frri/learn/news/bus-depot-construction.htm"
+        },
+        {
+          "id": "f-c959c0b508cb1fad606f-3",
+          "text": "“This $4 million investment goes beyond just routine maintenance,” said Superintendent Rolando Herts .",
+          "source_url": "https://www.nps.gov/frri/learn/news/bus-depot-construction.htm"
+        },
+        {
+          "id": "f-c959c0b508cb1fad606f-4",
+          "text": "“It will enhance the visitor experience at an important historic location in Anniston, the Greyhound Bus Depot, which Freedom Riders attempted to integrate on May 14, 1961.” Renovations are expected to last 18 months.",
+          "source_url": "https://www.nps.gov/frri/learn/news/bus-depot-construction.htm"
+        },
+        {
+          "id": "f-c959c0b508cb1fad606f-5",
+          "text": "Monument staff are establishing a temporary visitor center and will announce details when they become available.",
+          "source_url": "https://www.nps.gov/frri/learn/news/bus-depot-construction.htm"
+        },
+        {
+          "id": "f-c959c0b508cb1fad606f-6",
+          "text": "During construction visitors will also be able to get passport stamps, Junior Ranger Books, Junior Ranger Badges and maps at the Calhoun County Area Chamber and Visitors Center Monday through Thursday 8 a.m.",
+          "source_url": "https://www.nps.gov/frri/learn/news/bus-depot-construction.htm"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "bb2707a96916447606a7",
+      "category": "Money & Business",
+      "title": "TRA proposes new anti-dumping measure on boom lifts from China",
+      "summary": "The Trade Remedies Authority has published the Statement of Essential Facts in its dumping and subsidy investigations of boom lift imports from China. UPDATE 02/12/2026: This article has been updated with details of the publication of the TRA’s interim findings in the subsidy investigation On Monday 5 October, the Trade Remedies Authority (TRA) published its intended final determination and recommendation for remedies in its anti-dumping investigation into boom lifts from China. Boom lifts — also known as cherry pickers — are aerial work platforms used to lift people, equipment, or materials to elevated heights. They are used across multiple sectors in the UK for tasks including construction, maintenance, and installation. In its Statement of Essential Facts (SEF), the TRA investigation has found evidence that boom lift imports from China are being dumped in the UK market, and this has caused or is causing injury to the UK industry.",
+      "why_it_matters": "Understanding money and business can help us make sense of everyday decisions.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/City_of_London_skyline_from_Dulwich_-_geograph.org.uk_-_5585237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Money & Business",
+        "credit": "Paul Harrop",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:City_of_London_skyline_from_Dulwich_-_geograph.org.uk_-_5585237.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/tra-proposes-new-anti-dumping-measure-on-boom-lifts-from-china",
+          "published_at": "2026-12-02T10:22:47Z",
+          "retrieved_at": "2026-12-02T17:13:51.032129Z",
+          "source_title": "TRA proposes new anti-dumping measure on boom lifts from China",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-bb2707a96916447606a7",
+        "f-bb2707a96916447606a7-0",
+        "f-bb2707a96916447606a7-1",
+        "f-bb2707a96916447606a7-2",
+        "f-bb2707a96916447606a7-3",
+        "f-bb2707a96916447606a7-4"
+      ],
+      "facts": [
+        {
+          "id": "f-bb2707a96916447606a7",
+          "text": "TRA proposes new anti-dumping measure on boom lifts from China",
+          "source_url": "https://www.gov.uk/government/news/tra-proposes-new-anti-dumping-measure-on-boom-lifts-from-china"
+        },
+        {
+          "id": "f-bb2707a96916447606a7-0",
+          "text": "The Trade Remedies Authority has published the Statement of Essential Facts in its dumping and subsidy investigations of boom lift imports from China.",
+          "source_url": "https://www.gov.uk/government/news/tra-proposes-new-anti-dumping-measure-on-boom-lifts-from-china"
+        },
+        {
+          "id": "f-bb2707a96916447606a7-1",
+          "text": "UPDATE 02/12/2026: This article has been updated with details of the publication of the TRA’s interim findings in the subsidy investigation On Monday 5 October, the Trade Remedies Authority (TRA) published its intended final determination and recommendation for remedies in its anti-dumping investigation into boom lifts from China.",
+          "source_url": "https://www.gov.uk/government/news/tra-proposes-new-anti-dumping-measure-on-boom-lifts-from-china"
+        },
+        {
+          "id": "f-bb2707a96916447606a7-2",
+          "text": "Boom lifts — also known as cherry pickers — are aerial work platforms used to lift people, equipment, or materials to elevated heights.",
+          "source_url": "https://www.gov.uk/government/news/tra-proposes-new-anti-dumping-measure-on-boom-lifts-from-china"
+        },
+        {
+          "id": "f-bb2707a96916447606a7-3",
+          "text": "They are used across multiple sectors in the UK for tasks including construction, maintenance, and installation.",
+          "source_url": "https://www.gov.uk/government/news/tra-proposes-new-anti-dumping-measure-on-boom-lifts-from-china"
+        },
+        {
+          "id": "f-bb2707a96916447606a7-4",
+          "text": "In its Statement of Essential Facts (SEF), the TRA investigation has found evidence that boom lift imports from China are being dumped in the UK market, and this has caused or is causing injury to the UK industry.",
+          "source_url": "https://www.gov.uk/government/news/tra-proposes-new-anti-dumping-measure-on-boom-lifts-from-china"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "2b616d0a33f845ce7da1",
+      "category": "World",
+      "title": "The latest escalation is compounding an already dire humanitarian crisis in Yemen: UK statement at the UN Security Council",
+      "summary": "Statement by Ambassador Kate Foster, UK Deputy Permanent Representative to the UN, at the UN Security Council meeting on Yemen. As we have heard, the conflict in Yemen is entering an increasingly dangerous phase. The latest escalation is deepening an already devastating humanitarian crisis, putting more civilians at risk and pushing the prospects of peace further out of reach. First, the humanitarian situation demands urgent attention. More than 22 million people need assistance, and more than 380,000 have been displaced since August alone. As Emergency Relief Coordinator Tom Fletcher said during his recent visit, the scale of humanitarian need is immense. In Taiz, Houthi forces continue to encircle the city and restrict vital supply routes. Civilians are being cut off from food, water and medical care. Hospitals face shortages of fuel, oxygen and medical supplies, while disease continues to spread.",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/speeches/the-latest-escalation-is-compounding-an-already-dire-humanitarian-crisis-in-yemen-uk-statement-at-the-un-security-council",
+          "published_at": "2026-12-02T15:51:23Z",
+          "retrieved_at": "2026-12-02T17:13:51.032129Z",
+          "source_title": "The latest escalation is compounding an already dire humanitarian crisis in Yemen: UK statement at the UN Security Council",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-2b616d0a33f845ce7da1",
+        "f-2b616d0a33f845ce7da1-0",
+        "f-2b616d0a33f845ce7da1-1",
+        "f-2b616d0a33f845ce7da1-2",
+        "f-2b616d0a33f845ce7da1-3",
+        "f-2b616d0a33f845ce7da1-4",
+        "f-2b616d0a33f845ce7da1-5",
+        "f-2b616d0a33f845ce7da1-6",
+        "f-2b616d0a33f845ce7da1-7",
+        "f-2b616d0a33f845ce7da1-8"
+      ],
+      "facts": [
+        {
+          "id": "f-2b616d0a33f845ce7da1",
+          "text": "The latest escalation is compounding an already dire humanitarian crisis in Yemen: UK statement at the UN Security Council",
+          "source_url": "https://www.gov.uk/government/speeches/the-latest-escalation-is-compounding-an-already-dire-humanitarian-crisis-in-yemen-uk-statement-at-the-un-security-council"
+        },
+        {
+          "id": "f-2b616d0a33f845ce7da1-0",
+          "text": "Statement by Ambassador Kate Foster, UK Deputy Permanent Representative to the UN, at the UN Security Council meeting on Yemen.",
+          "source_url": "https://www.gov.uk/government/speeches/the-latest-escalation-is-compounding-an-already-dire-humanitarian-crisis-in-yemen-uk-statement-at-the-un-security-council"
+        },
+        {
+          "id": "f-2b616d0a33f845ce7da1-1",
+          "text": "As we have heard, the conflict in Yemen is entering an increasingly dangerous phase.",
+          "source_url": "https://www.gov.uk/government/speeches/the-latest-escalation-is-compounding-an-already-dire-humanitarian-crisis-in-yemen-uk-statement-at-the-un-security-council"
+        },
+        {
+          "id": "f-2b616d0a33f845ce7da1-2",
+          "text": "The latest escalation is deepening an already devastating humanitarian crisis, putting more civilians at risk and pushing the prospects of peace further out of reach.",
+          "source_url": "https://www.gov.uk/government/speeches/the-latest-escalation-is-compounding-an-already-dire-humanitarian-crisis-in-yemen-uk-statement-at-the-un-security-council"
+        },
+        {
+          "id": "f-2b616d0a33f845ce7da1-3",
+          "text": "First, the humanitarian situation demands urgent attention.",
+          "source_url": "https://www.gov.uk/government/speeches/the-latest-escalation-is-compounding-an-already-dire-humanitarian-crisis-in-yemen-uk-statement-at-the-un-security-council"
+        },
+        {
+          "id": "f-2b616d0a33f845ce7da1-4",
+          "text": "More than 22 million people need assistance, and more than 380,000 have been displaced since August alone.",
+          "source_url": "https://www.gov.uk/government/speeches/the-latest-escalation-is-compounding-an-already-dire-humanitarian-crisis-in-yemen-uk-statement-at-the-un-security-council"
+        },
+        {
+          "id": "f-2b616d0a33f845ce7da1-5",
+          "text": "As Emergency Relief Coordinator Tom Fletcher said during his recent visit, the scale of humanitarian need is immense.",
+          "source_url": "https://www.gov.uk/government/speeches/the-latest-escalation-is-compounding-an-already-dire-humanitarian-crisis-in-yemen-uk-statement-at-the-un-security-council"
+        },
+        {
+          "id": "f-2b616d0a33f845ce7da1-6",
+          "text": "In Taiz, Houthi forces continue to encircle the city and restrict vital supply routes.",
+          "source_url": "https://www.gov.uk/government/speeches/the-latest-escalation-is-compounding-an-already-dire-humanitarian-crisis-in-yemen-uk-statement-at-the-un-security-council"
+        },
+        {
+          "id": "f-2b616d0a33f845ce7da1-7",
+          "text": "Civilians are being cut off from food, water and medical care.",
+          "source_url": "https://www.gov.uk/government/speeches/the-latest-escalation-is-compounding-an-already-dire-humanitarian-crisis-in-yemen-uk-statement-at-the-un-security-council"
+        },
+        {
+          "id": "f-2b616d0a33f845ce7da1-8",
+          "text": "Hospitals face shortages of fuel, oxygen and medical supplies, while disease continues to spread.",
+          "source_url": "https://www.gov.uk/government/speeches/the-latest-escalation-is-compounding-an-already-dire-humanitarian-crisis-in-yemen-uk-statement-at-the-un-security-council"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    }
+  ],
+  "on_this_day": {
+    "month_day": "12-02",
+    "year": 1971,
+    "title": "The United Arab Emirates is formed",
+    "summary": "The United Arab Emirates was formed on 2 December 1971. Six emirates initially joined the federation, and Ras Al Khaimah joined in 1972. A federation brings constituent states together under a shared system of government. The anniversary offers a way to learn about the country’s modern civic history. It also shows why the formation of a country may involve several stages rather than a single completed change.",
+    "sources": [
+      {
+        "publisher": "Wikipedia (references linked in article)",
+        "url": "https://en.wikipedia.org/wiki/United_Arab_Emirates"
+      }
+    ],
+    "verified_on": "2026-11-16"
+  },
+  "quiz": [
+    {
+      "id": "q-fdeb5c4312de0a318c8a",
+      "question": "Complete the headline you read: “Is Latin ____ ready to grow old?”",
+      "choices": [
+        "Announces",
+        "China",
+        "America"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Is Latin America ready to grow old?”.",
+      "story_id": "fdeb5c4312de0a318c8a",
+      "fact_id": "f-fdeb5c4312de0a318c8a"
+    },
+    {
+      "id": "q-3df32eebfb12ee8d097c",
+      "question": "Complete the headline you read: “New cross-boundary areas confirmed to join-up new homes, jobs and ____”",
+      "choices": [
+        "infrastructure",
+        "Announces",
+        "America"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “New cross-boundary areas confirmed to join-up new homes, jobs and infrastructure”.",
+      "story_id": "3df32eebfb12ee8d097c",
+      "fact_id": "f-3df32eebfb12ee8d097c"
+    },
+    {
+      "id": "q-c959c0b508cb1fad606f",
+      "question": "Complete the headline you read: “Freedom Riders National Monument Announces ____ Renovation Project”",
+      "choices": [
+        "China",
+        "Comprehensive",
+        "America"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Freedom Riders National Monument Announces Comprehensive Renovation Project”.",
+      "story_id": "c959c0b508cb1fad606f",
+      "fact_id": "f-c959c0b508cb1fad606f"
+    },
+    {
+      "id": "q-bb2707a96916447606a7",
+      "question": "Complete the headline you read: “TRA ____ new anti-dumping measure on boom lifts from China”",
+      "choices": [
+        "proposes",
+        "Announces",
+        "America"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “TRA proposes new anti-dumping measure on boom lifts from China”.",
+      "story_id": "bb2707a96916447606a7",
+      "fact_id": "f-bb2707a96916447606a7"
+    },
+    {
+      "id": "q-2b616d0a33f845ce7da1",
+      "question": "Complete the headline you read: “The latest escalation is compounding an already dire ____ crisis in Yemen: UK statement at the UN Security Council”",
+      "choices": [
+        "humanitarian",
+        "Announces",
+        "America"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “The latest escalation is compounding an already dire humanitarian crisis in Yemen: UK statement at the UN Security Council”.",
+      "story_id": "2b616d0a33f845ce7da1",
+      "fact_id": "f-2b616d0a33f845ce7da1"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
