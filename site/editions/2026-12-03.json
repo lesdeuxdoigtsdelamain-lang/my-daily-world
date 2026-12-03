@@ -1,0 +1,505 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-03-en-GB",
+  "edition_date": "2026-12-03",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-03T17:15:19.967484Z",
+  "mode": "full",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 6,
+  "stories": [
+    {
+      "id": "35af59e3c242ea73c073",
+      "category": "UK",
+      "title": "UK jobs and security boost as Norway chooses British helicopters to hunt Russian submarines",
+      "summary": "2,000 British jobs will be supported as Norway chooses UK-built helicopters to operate alongside its British-made Type 26 frigates, strengthening the two countries’ ability to hunt Russian submarines and protect the North Atlantic. 2,000 British jobs will be supported as Norway chooses British-built helicopters to bolster its Naval fleet. Will operate alongside British-built Type 26 frigates for Norway, strengthening the two countries’ anti-submarine warfare to deter Russia in the High North and North Atlantic. Defence Secretary Wes Streeting MP today (Thursday 03 December) meets Norwegian counterpart in Shetland to mark the first anniversary of the Lunna House Agreement between the UK and Norway. The decision will support 2,000 jobs in South-West England, sustaining vital skills and driving economic growth. The AW101-600 helicopters will be built at Leonardo’s site in Yeovil and will operate alongside the Type 26 frigates the UK will supply to Norway as part of a £10 billion deal announced last year.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Countryside_View_-_geograph.org.uk_-_55826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Donald Bain",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_View_-_geograph.org.uk_-_55826.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/uk-jobs-and-security-boost-as-norway-chooses-british-helicopters-to-hunt-russian-submarines",
+          "published_at": "2026-12-03T17:02:17Z",
+          "retrieved_at": "2026-12-03T17:15:19.967484Z",
+          "source_title": "UK jobs and security boost as Norway chooses British helicopters to hunt Russian submarines",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-35af59e3c242ea73c073",
+        "f-35af59e3c242ea73c073-0",
+        "f-35af59e3c242ea73c073-1",
+        "f-35af59e3c242ea73c073-2",
+        "f-35af59e3c242ea73c073-3",
+        "f-35af59e3c242ea73c073-4",
+        "f-35af59e3c242ea73c073-5"
+      ],
+      "facts": [
+        {
+          "id": "f-35af59e3c242ea73c073",
+          "text": "UK jobs and security boost as Norway chooses British helicopters to hunt Russian submarines",
+          "source_url": "https://www.gov.uk/government/news/uk-jobs-and-security-boost-as-norway-chooses-british-helicopters-to-hunt-russian-submarines"
+        },
+        {
+          "id": "f-35af59e3c242ea73c073-0",
+          "text": "2,000 British jobs will be supported as Norway chooses UK-built helicopters to operate alongside its British-made Type 26 frigates, strengthening the two countries’ ability to hunt Russian submarines and protect the North Atlantic.",
+          "source_url": "https://www.gov.uk/government/news/uk-jobs-and-security-boost-as-norway-chooses-british-helicopters-to-hunt-russian-submarines"
+        },
+        {
+          "id": "f-35af59e3c242ea73c073-1",
+          "text": "2,000 British jobs will be supported as Norway chooses British-built helicopters to bolster its Naval fleet.",
+          "source_url": "https://www.gov.uk/government/news/uk-jobs-and-security-boost-as-norway-chooses-british-helicopters-to-hunt-russian-submarines"
+        },
+        {
+          "id": "f-35af59e3c242ea73c073-2",
+          "text": "Will operate alongside British-built Type 26 frigates for Norway, strengthening the two countries’ anti-submarine warfare to deter Russia in the High North and North Atlantic.",
+          "source_url": "https://www.gov.uk/government/news/uk-jobs-and-security-boost-as-norway-chooses-british-helicopters-to-hunt-russian-submarines"
+        },
+        {
+          "id": "f-35af59e3c242ea73c073-3",
+          "text": "Defence Secretary Wes Streeting MP today (Thursday 03 December) meets Norwegian counterpart in Shetland to mark the first anniversary of the Lunna House Agreement between the UK and Norway.",
+          "source_url": "https://www.gov.uk/government/news/uk-jobs-and-security-boost-as-norway-chooses-british-helicopters-to-hunt-russian-submarines"
+        },
+        {
+          "id": "f-35af59e3c242ea73c073-4",
+          "text": "The decision will support 2,000 jobs in South-West England, sustaining vital skills and driving economic growth.",
+          "source_url": "https://www.gov.uk/government/news/uk-jobs-and-security-boost-as-norway-chooses-british-helicopters-to-hunt-russian-submarines"
+        },
+        {
+          "id": "f-35af59e3c242ea73c073-5",
+          "text": "The AW101-600 helicopters will be built at Leonardo’s site in Yeovil and will operate alongside the Type 26 frigates the UK will supply to Norway as part of a £10 billion deal announced last year.",
+          "source_url": "https://www.gov.uk/government/news/uk-jobs-and-security-boost-as-norway-chooses-british-helicopters-to-hunt-russian-submarines"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "f37e457e3be9f3feb415",
+      "category": "World",
+      "title": "From techno dance parties to podcasting: Multitalented Cúán de Búrca’s efforts to revitalize the Irish language",
+      "summary": "Photo provided by Cúán de Búrc. Used with permission. This post is part of Global Voices’ December 2026 Spotlight series, “ Digital communities .” In this Spotlight, Global Voices, in partnership with Ranking Digital Rights, will explore the multiverse of digital communities — starting with our own. You can support this coverage by donating here . For Cúán de Búrca, the promotion of the Irish language can come in all shapes and sizes. One night, it might mean organizing a techno dance party on an island off the Western coast of Ireland, while the next night, the party can be found in the basement of a house that once belonged to a historical Irish revolutionary, Tom Clarke . Another day it might mean co-presenting the Dúchas’ podcast about Irish folklore, and the next it might mean developing a pilot for a talk show for Ireland’s national Irish language television broadcaster.",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/MINDOPENER%2C_Hala_Millennium%2C_Vr%C5%A1ac%2C_Serbia%2C_30.6.2001._-_Dancers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for World",
+        "credit": "VideoArchaeologist",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:MINDOPENER%2C_Hala_Millennium%2C_Vr%C5%A1ac%2C_Serbia%2C_30.6.2001._-_Dancers.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language",
+          "published_at": "2026-12-03T08:55:13Z",
+          "retrieved_at": "2026-12-03T17:15:19.967484Z",
+          "source_title": "From techno dance parties to podcasting: Multitalented Cúán de Búrca’s efforts to revitalize the Irish language",
+          "event_date": null,
+          "author": "Eduardo Avila",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-f37e457e3be9f3feb415",
+        "f-f37e457e3be9f3feb415-0",
+        "f-f37e457e3be9f3feb415-1",
+        "f-f37e457e3be9f3feb415-2",
+        "f-f37e457e3be9f3feb415-3",
+        "f-f37e457e3be9f3feb415-4",
+        "f-f37e457e3be9f3feb415-5",
+        "f-f37e457e3be9f3feb415-6"
+      ],
+      "facts": [
+        {
+          "id": "f-f37e457e3be9f3feb415",
+          "text": "From techno dance parties to podcasting: Multitalented Cúán de Búrca’s efforts to revitalize the Irish language",
+          "source_url": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language"
+        },
+        {
+          "id": "f-f37e457e3be9f3feb415-0",
+          "text": "Photo provided by Cúán de Búrc.",
+          "source_url": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language"
+        },
+        {
+          "id": "f-f37e457e3be9f3feb415-1",
+          "text": "Used with permission.",
+          "source_url": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language"
+        },
+        {
+          "id": "f-f37e457e3be9f3feb415-2",
+          "text": "This post is part of Global Voices’ December 2026 Spotlight series, “ Digital communities .” In this Spotlight, Global Voices, in partnership with Ranking Digital Rights, will explore the multiverse of digital communities — starting with our own.",
+          "source_url": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language"
+        },
+        {
+          "id": "f-f37e457e3be9f3feb415-3",
+          "text": "You can support this coverage by donating here .",
+          "source_url": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language"
+        },
+        {
+          "id": "f-f37e457e3be9f3feb415-4",
+          "text": "For Cúán de Búrca, the promotion of the Irish language can come in all shapes and sizes.",
+          "source_url": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language"
+        },
+        {
+          "id": "f-f37e457e3be9f3feb415-5",
+          "text": "One night, it might mean organizing a techno dance party on an island off the Western coast of Ireland, while the next night, the party can be found in the basement of a house that once belonged to a historical Irish revolutionary, Tom Clarke .",
+          "source_url": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language"
+        },
+        {
+          "id": "f-f37e457e3be9f3feb415-6",
+          "text": "Another day it might mean co-presenting the Dúchas’ podcast about Irish folklore, and the next it might mean developing a pilot for a talk show for Ireland’s national Irish language television broadcaster.",
+          "source_url": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "3ed3d28979920af9b6f5",
+      "category": "Science & Tech",
+      "title": "I Am Artemis: Patricia Ortiz",
+      "summary": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight Research Center in Edwards, California. Armstrong is the historic site of more than 50 space shuttle landings and where components of Orion’s capsule and launch abort system were tested. Today, she helps ensure Orion’s heat shield is ready for Artemis IV and V, missions that will support NASA’s long-term exploration goals at the Moon. “When you saw Orion returning through the atmosphere and appearing as a ball of fire, that’s when our system was collecting its most valuable data,” Ortiz said. “Temperatures reached about 5,500 degrees Fahrenheit.",
+      "why_it_matters": "Science news is a chance to ask what the evidence shows and what is still being studied.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz",
+          "published_at": "2026-12-03T17:00:00Z",
+          "retrieved_at": "2026-12-03T17:15:19.967484Z",
+          "source_title": "I Am Artemis: Patricia Ortiz",
+          "event_date": null,
+          "author": "Dede Dinius",
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-3ed3d28979920af9b6f5",
+        "f-3ed3d28979920af9b6f5-0",
+        "f-3ed3d28979920af9b6f5-1",
+        "f-3ed3d28979920af9b6f5-2",
+        "f-3ed3d28979920af9b6f5-3",
+        "f-3ed3d28979920af9b6f5-4",
+        "f-3ed3d28979920af9b6f5-5",
+        "f-3ed3d28979920af9b6f5-6"
+      ],
+      "facts": [
+        {
+          "id": "f-3ed3d28979920af9b6f5",
+          "text": "I Am Artemis: Patricia Ortiz",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz"
+        },
+        {
+          "id": "f-3ed3d28979920af9b6f5-0",
+          "text": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield.",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz"
+        },
+        {
+          "id": "f-3ed3d28979920af9b6f5-1",
+          "text": "Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions.",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz"
+        },
+        {
+          "id": "f-3ed3d28979920af9b6f5-2",
+          "text": "Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight Research Center in Edwards, California.",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz"
+        },
+        {
+          "id": "f-3ed3d28979920af9b6f5-3",
+          "text": "Armstrong is the historic site of more than 50 space shuttle landings and where components of Orion’s capsule and launch abort system were tested.",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz"
+        },
+        {
+          "id": "f-3ed3d28979920af9b6f5-4",
+          "text": "Today, she helps ensure Orion’s heat shield is ready for Artemis IV and V, missions that will support NASA’s long-term exploration goals at the Moon.",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz"
+        },
+        {
+          "id": "f-3ed3d28979920af9b6f5-5",
+          "text": "“When you saw Orion returning through the atmosphere and appearing as a ball of fire, that’s when our system was collecting its most valuable data,” Ortiz said.",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz"
+        },
+        {
+          "id": "f-3ed3d28979920af9b6f5-6",
+          "text": "“Temperatures reached about 5,500 degrees Fahrenheit.",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "20d37110d7442096ad13",
+      "category": "Environment",
+      "title": "Fort Donelson Relocates Temporary Visitor Center to Dover Hotel During Rehabilitation",
+      "summary": "News Release Date: December 3, 2026 Contact: e-mail us DOVER, Tenn. 9, Fort Donelson National Battlefield will relocate its temporary visitor center to the historic Dover Hotel while rehabilitation work continues on the park’s Mission 66-era visitor center. At the Dover Hotel, visitors will be able to obtain park information and trip-planning assistance, view exhibits and explore portions of the historic building that are not normally open to the public. Also known as the Surrender House, the Dover Hotel accommodated riverboat travelers before and after the Civil War. During the Battle of Fort Donelson in February 1862, Confederate General Buckner and his staff used the hotel as their headquarters. Following the Confederate surrender, the hotel served as a Union hospital. The Dover Hotel is stop 10 on the park’s auto tour route and is located at 101 Petty St., Dover, TN 37058. The temporary visitor center will be open every day from 8:30 a.m.",
+      "why_it_matters": "Environmental news can help us learn about the world we share.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Environment",
+        "credit": "Unknown author Unknown author",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "US National Park Service",
+          "url": "https://www.nps.gov/fodo/learn/news/fort-donelson-relocates-temporary-visitor-center-to-dover-hotel-during-rehabilitation.htm",
+          "published_at": "2026-12-03T08:26:00Z",
+          "retrieved_at": "2026-12-03T17:15:19.967484Z",
+          "source_title": "Fort Donelson Relocates Temporary Visitor Center to Dover Hotel During Rehabilitation",
+          "event_date": null,
+          "author": null,
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-20d37110d7442096ad13",
+        "f-20d37110d7442096ad13-0",
+        "f-20d37110d7442096ad13-1",
+        "f-20d37110d7442096ad13-2",
+        "f-20d37110d7442096ad13-3",
+        "f-20d37110d7442096ad13-4",
+        "f-20d37110d7442096ad13-5",
+        "f-20d37110d7442096ad13-6",
+        "f-20d37110d7442096ad13-7"
+      ],
+      "facts": [
+        {
+          "id": "f-20d37110d7442096ad13",
+          "text": "Fort Donelson Relocates Temporary Visitor Center to Dover Hotel During Rehabilitation",
+          "source_url": "https://www.nps.gov/fodo/learn/news/fort-donelson-relocates-temporary-visitor-center-to-dover-hotel-during-rehabilitation.htm"
+        },
+        {
+          "id": "f-20d37110d7442096ad13-0",
+          "text": "News Release Date: December 3, 2026 Contact: e-mail us DOVER, Tenn.",
+          "source_url": "https://www.nps.gov/fodo/learn/news/fort-donelson-relocates-temporary-visitor-center-to-dover-hotel-during-rehabilitation.htm"
+        },
+        {
+          "id": "f-20d37110d7442096ad13-1",
+          "text": "9, Fort Donelson National Battlefield will relocate its temporary visitor center to the historic Dover Hotel while rehabilitation work continues on the park’s Mission 66-era visitor center.",
+          "source_url": "https://www.nps.gov/fodo/learn/news/fort-donelson-relocates-temporary-visitor-center-to-dover-hotel-during-rehabilitation.htm"
+        },
+        {
+          "id": "f-20d37110d7442096ad13-2",
+          "text": "At the Dover Hotel, visitors will be able to obtain park information and trip-planning assistance, view exhibits and explore portions of the historic building that are not normally open to the public.",
+          "source_url": "https://www.nps.gov/fodo/learn/news/fort-donelson-relocates-temporary-visitor-center-to-dover-hotel-during-rehabilitation.htm"
+        },
+        {
+          "id": "f-20d37110d7442096ad13-3",
+          "text": "Also known as the Surrender House, the Dover Hotel accommodated riverboat travelers before and after the Civil War.",
+          "source_url": "https://www.nps.gov/fodo/learn/news/fort-donelson-relocates-temporary-visitor-center-to-dover-hotel-during-rehabilitation.htm"
+        },
+        {
+          "id": "f-20d37110d7442096ad13-4",
+          "text": "During the Battle of Fort Donelson in February 1862, Confederate General Buckner and his staff used the hotel as their headquarters.",
+          "source_url": "https://www.nps.gov/fodo/learn/news/fort-donelson-relocates-temporary-visitor-center-to-dover-hotel-during-rehabilitation.htm"
+        },
+        {
+          "id": "f-20d37110d7442096ad13-5",
+          "text": "Following the Confederate surrender, the hotel served as a Union hospital.",
+          "source_url": "https://www.nps.gov/fodo/learn/news/fort-donelson-relocates-temporary-visitor-center-to-dover-hotel-during-rehabilitation.htm"
+        },
+        {
+          "id": "f-20d37110d7442096ad13-6",
+          "text": "The Dover Hotel is stop 10 on the park’s auto tour route and is located at 101 Petty St., Dover, TN 37058.",
+          "source_url": "https://www.nps.gov/fodo/learn/news/fort-donelson-relocates-temporary-visitor-center-to-dover-hotel-during-rehabilitation.htm"
+        },
+        {
+          "id": "f-20d37110d7442096ad13-7",
+          "text": "The temporary visitor center will be open every day from 8:30 a.m.",
+          "source_url": "https://www.nps.gov/fodo/learn/news/fort-donelson-relocates-temporary-visitor-center-to-dover-hotel-during-rehabilitation.htm"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "f4d494580ad352e5e0f0",
+      "category": "Money & Business",
+      "title": "TRA to investigate imported coated steel products",
+      "summary": "The Trade Remedies Authority has initiated a dumping investigation into coated steel products from India, Taiwan, Turkey and Vietnam. The Trade Remedies Authority (TRA) has launched a new anti-dumping investigation into coated steel products from India, Taiwan, Turkey, and Vietnam. The TRA encourages any business that may be affected by this investigation to participate by registering by 17 December 2026 through the Trade Remedies Service, our online case management platform . The investigation will cover certain flat-rolled products of non-alloy and alloy steel plated or coated with zinc and/ or aluminium. These products are used heavily in such industries as vehicle production and housebuilding.",
+      "why_it_matters": "Understanding money and business can help us make sense of everyday decisions.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/City_skyline_from_London_Bridge_station_-_geograph.org.uk_-_5748816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Money & Business",
+        "credit": "Robin Webster",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:City_skyline_from_London_Bridge_station_-_geograph.org.uk_-_5748816.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/tra-to-investigate-imported-coated-steel-products",
+          "published_at": "2026-12-03T16:38:43Z",
+          "retrieved_at": "2026-12-03T17:15:19.967484Z",
+          "source_title": "TRA to investigate imported coated steel products",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-f4d494580ad352e5e0f0",
+        "f-f4d494580ad352e5e0f0-0",
+        "f-f4d494580ad352e5e0f0-1",
+        "f-f4d494580ad352e5e0f0-2",
+        "f-f4d494580ad352e5e0f0-3",
+        "f-f4d494580ad352e5e0f0-4"
+      ],
+      "facts": [
+        {
+          "id": "f-f4d494580ad352e5e0f0",
+          "text": "TRA to investigate imported coated steel products",
+          "source_url": "https://www.gov.uk/government/news/tra-to-investigate-imported-coated-steel-products"
+        },
+        {
+          "id": "f-f4d494580ad352e5e0f0-0",
+          "text": "The Trade Remedies Authority has initiated a dumping investigation into coated steel products from India, Taiwan, Turkey and Vietnam.",
+          "source_url": "https://www.gov.uk/government/news/tra-to-investigate-imported-coated-steel-products"
+        },
+        {
+          "id": "f-f4d494580ad352e5e0f0-1",
+          "text": "The Trade Remedies Authority (TRA) has launched a new anti-dumping investigation into coated steel products from India, Taiwan, Turkey, and Vietnam.",
+          "source_url": "https://www.gov.uk/government/news/tra-to-investigate-imported-coated-steel-products"
+        },
+        {
+          "id": "f-f4d494580ad352e5e0f0-2",
+          "text": "The TRA encourages any business that may be affected by this investigation to participate by registering by 17 December 2026 through the Trade Remedies Service, our online case management platform .",
+          "source_url": "https://www.gov.uk/government/news/tra-to-investigate-imported-coated-steel-products"
+        },
+        {
+          "id": "f-f4d494580ad352e5e0f0-3",
+          "text": "The investigation will cover certain flat-rolled products of non-alloy and alloy steel plated or coated with zinc and/ or aluminium.",
+          "source_url": "https://www.gov.uk/government/news/tra-to-investigate-imported-coated-steel-products"
+        },
+        {
+          "id": "f-f4d494580ad352e5e0f0-4",
+          "text": "These products are used heavily in such industries as vehicle production and housebuilding.",
+          "source_url": "https://www.gov.uk/government/news/tra-to-investigate-imported-coated-steel-products"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [
+    {
+      "id": "q-35af59e3c242ea73c073",
+      "question": "Complete the headline you read: “UK jobs and security boost as Norway chooses British ____ to hunt Russian submarines”",
+      "choices": [
+        "Center",
+        "Artemis",
+        "helicopters"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “UK jobs and security boost as Norway chooses British helicopters to hunt Russian submarines”.",
+      "story_id": "35af59e3c242ea73c073",
+      "fact_id": "f-35af59e3c242ea73c073"
+    },
+    {
+      "id": "q-f37e457e3be9f3feb415",
+      "question": "Complete the headline you read: “From techno dance parties to podcasting: ____ Cúán de Búrca’s efforts to revitalize the Irish language”",
+      "choices": [
+        "British",
+        "Multitalented",
+        "Artemis"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “From techno dance parties to podcasting: Multitalented Cúán de Búrca’s efforts to revitalize the Irish language”.",
+      "story_id": "f37e457e3be9f3feb415",
+      "fact_id": "f-f37e457e3be9f3feb415"
+    },
+    {
+      "id": "q-3ed3d28979920af9b6f5",
+      "question": "Complete the headline you read: “I Am Artemis: ____ Ortiz”",
+      "choices": [
+        "British",
+        "Center",
+        "Patricia"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “I Am Artemis: Patricia Ortiz”.",
+      "story_id": "3ed3d28979920af9b6f5",
+      "fact_id": "f-3ed3d28979920af9b6f5"
+    },
+    {
+      "id": "q-20d37110d7442096ad13",
+      "question": "Complete the headline you read: “Fort Donelson Relocates Temporary Visitor Center to Dover Hotel During ____”",
+      "choices": [
+        "Rehabilitation",
+        "Artemis",
+        "British"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “Fort Donelson Relocates Temporary Visitor Center to Dover Hotel During Rehabilitation”.",
+      "story_id": "20d37110d7442096ad13",
+      "fact_id": "f-20d37110d7442096ad13"
+    },
+    {
+      "id": "q-f4d494580ad352e5e0f0",
+      "question": "Complete the headline you read: “TRA to ____ imported coated steel products”",
+      "choices": [
+        "British",
+        "Artemis",
+        "investigate"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “TRA to investigate imported coated steel products”.",
+      "story_id": "f4d494580ad352e5e0f0",
+      "fact_id": "f-f4d494580ad352e5e0f0"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
