@@ -1,0 +1,518 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-04-en-GB",
+  "edition_date": "2026-12-04",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-04T16:15:27.796117Z",
+  "mode": "full",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 6,
+  "stories": [
+    {
+      "id": "33ae6edef2e6a5d81e81",
+      "category": "UK",
+      "title": "A joint statement from Downing Street and the Élysée Palace: 4 December 2026",
+      "summary": "A joint statement from Downing Street and the Élysée Palace. The claims made by the Russian Federation, and the subsequent summoning of the British and French Ambassadors in Moscow today, is a new low for the Kremlin and clearly a tactic to distract from our efforts to secure a just and lasting peace in Ukraine and Russia’s ongoing attacks on Ukrainian civilians. We vehemently deny the existence of this call, and all the accusations relating to this crude attempt at disinformation. Our position could not be clearer, we want an immediate ceasefire in Ukraine, an end to Russia’s barbaric invasion, and the cessation of escalation across Europe. We call on Russia to stop their blatant stalling tactics and irresponsible nuclear threats, and to engage seriously in peace talks, including committing to the next round of discussions with Ukraine, the US, and Europe’s negotiating team.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": {
+        "word": "federation",
+        "definition": "A group of states joined under a shared system of government."
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Coal_from_Cwm_Bargoed_heads_down_the_valleys_for_Aberthawe_-_geograph.org.uk_-_841431.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "roger geach",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Coal_from_Cwm_Bargoed_heads_down_the_valleys_for_Aberthawe_-_geograph.org.uk_-_841431.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/a-joint-statement-from-downing-street-and-the-elysee-palace-4-december-2026",
+          "published_at": "2026-12-04T16:03:00Z",
+          "retrieved_at": "2026-12-04T16:15:27.796117Z",
+          "source_title": "A joint statement from Downing Street and the Élysée Palace: 4 December 2026",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-33ae6edef2e6a5d81e81",
+        "f-33ae6edef2e6a5d81e81-0",
+        "f-33ae6edef2e6a5d81e81-1",
+        "f-33ae6edef2e6a5d81e81-2",
+        "f-33ae6edef2e6a5d81e81-3",
+        "f-33ae6edef2e6a5d81e81-4"
+      ],
+      "facts": [
+        {
+          "id": "f-33ae6edef2e6a5d81e81",
+          "text": "A joint statement from Downing Street and the Élysée Palace: 4 December 2026",
+          "source_url": "https://www.gov.uk/government/news/a-joint-statement-from-downing-street-and-the-elysee-palace-4-december-2026"
+        },
+        {
+          "id": "f-33ae6edef2e6a5d81e81-0",
+          "text": "A joint statement from Downing Street and the Élysée Palace.",
+          "source_url": "https://www.gov.uk/government/news/a-joint-statement-from-downing-street-and-the-elysee-palace-4-december-2026"
+        },
+        {
+          "id": "f-33ae6edef2e6a5d81e81-1",
+          "text": "The claims made by the Russian Federation, and the subsequent summoning of the British and French Ambassadors in Moscow today, is a new low for the Kremlin and clearly a tactic to distract from our efforts to secure a just and lasting peace in Ukraine and Russia’s ongoing attacks on Ukrainian civilians.",
+          "source_url": "https://www.gov.uk/government/news/a-joint-statement-from-downing-street-and-the-elysee-palace-4-december-2026"
+        },
+        {
+          "id": "f-33ae6edef2e6a5d81e81-2",
+          "text": "We vehemently deny the existence of this call, and all the accusations relating to this crude attempt at disinformation.",
+          "source_url": "https://www.gov.uk/government/news/a-joint-statement-from-downing-street-and-the-elysee-palace-4-december-2026"
+        },
+        {
+          "id": "f-33ae6edef2e6a5d81e81-3",
+          "text": "Our position could not be clearer, we want an immediate ceasefire in Ukraine, an end to Russia’s barbaric invasion, and the cessation of escalation across Europe.",
+          "source_url": "https://www.gov.uk/government/news/a-joint-statement-from-downing-street-and-the-elysee-palace-4-december-2026"
+        },
+        {
+          "id": "f-33ae6edef2e6a5d81e81-4",
+          "text": "We call on Russia to stop their blatant stalling tactics and irresponsible nuclear threats, and to engage seriously in peace talks, including committing to the next round of discussions with Ukraine, the US, and Europe’s negotiating team.",
+          "source_url": "https://www.gov.uk/government/news/a-joint-statement-from-downing-street-and-the-elysee-palace-4-december-2026"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "bd2ceb45b78c322cd746",
+      "category": "Muslim World",
+      "title": "How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh",
+      "summary": "Used under a Pexels License . Others have been targeted too. An Islamic preacher , a physician , and a kidney surgeon also saw their names, faces, and voices used in advertisements for medicines they had never endorsed. Many of the medicines and supplements being sold are unapproved, meaning their efficacy is questionable at best and possibly dangerous . Police have since arrested at least 14 people, aged 19 to 28, in two fraud cases related to the deepfakes. In the first, they arrested ten suspects in April and two more in May ; in the second, two in August . Behind the arrests lies a harder question: Who is being impacted by these ads, and what can those who fall for them do afterward? The police statements and news reports reviewed for this article quote no buyers.",
+      "why_it_matters": "Learning about daily life, culture and ideas in many communities can broaden our understanding.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh",
+          "published_at": "2026-12-04T08:06:13Z",
+          "retrieved_at": "2026-12-04T16:15:27.796117Z",
+          "source_title": "How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh",
+          "event_date": null,
+          "author": "Masudul Zarif",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-bd2ceb45b78c322cd746",
+        "f-bd2ceb45b78c322cd746-0",
+        "f-bd2ceb45b78c322cd746-1",
+        "f-bd2ceb45b78c322cd746-2",
+        "f-bd2ceb45b78c322cd746-3",
+        "f-bd2ceb45b78c322cd746-4",
+        "f-bd2ceb45b78c322cd746-5",
+        "f-bd2ceb45b78c322cd746-6",
+        "f-bd2ceb45b78c322cd746-7"
+      ],
+      "facts": [
+        {
+          "id": "f-bd2ceb45b78c322cd746",
+          "text": "How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh",
+          "source_url": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh"
+        },
+        {
+          "id": "f-bd2ceb45b78c322cd746-0",
+          "text": "Used under a Pexels License .",
+          "source_url": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh"
+        },
+        {
+          "id": "f-bd2ceb45b78c322cd746-1",
+          "text": "Others have been targeted too.",
+          "source_url": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh"
+        },
+        {
+          "id": "f-bd2ceb45b78c322cd746-2",
+          "text": "An Islamic preacher , a physician , and a kidney surgeon also saw their names, faces, and voices used in advertisements for medicines they had never endorsed.",
+          "source_url": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh"
+        },
+        {
+          "id": "f-bd2ceb45b78c322cd746-3",
+          "text": "Many of the medicines and supplements being sold are unapproved, meaning their efficacy is questionable at best and possibly dangerous .",
+          "source_url": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh"
+        },
+        {
+          "id": "f-bd2ceb45b78c322cd746-4",
+          "text": "Police have since arrested at least 14 people, aged 19 to 28, in two fraud cases related to the deepfakes.",
+          "source_url": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh"
+        },
+        {
+          "id": "f-bd2ceb45b78c322cd746-5",
+          "text": "In the first, they arrested ten suspects in April and two more in May ; in the second, two in August .",
+          "source_url": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh"
+        },
+        {
+          "id": "f-bd2ceb45b78c322cd746-6",
+          "text": "Behind the arrests lies a harder question: Who is being impacted by these ads, and what can those who fall for them do afterward?",
+          "source_url": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh"
+        },
+        {
+          "id": "f-bd2ceb45b78c322cd746-7",
+          "text": "The police statements and news reports reviewed for this article quote no buyers.",
+          "source_url": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "19c03abc2b91a942fc9d",
+      "category": "Science & Tech",
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all times Eastern): This event is in person only with no streaming coverage. Media interested in attending must RSVP no later than 11 a.m. 7, to the Embassy of Italy: stampa.washington@esteri.it . Limited one-on-one interviews are available upon request. NASA is advancing the Moon Base, a long-term lunar exploration and infrastructure initiative designed to establish an enduring human presence and expand scientific and commercial activity on the lunar surface. International partnerships are essential to establishing a strong, sustainable lunar presence by the end of the decade and laying the groundwork for future human missions deeper into the solar system, including Mars.",
+      "why_it_matters": "Science news is a chance to ask what the evidence shows and what is still being studied.",
+      "word_to_know": {
+        "word": "infrastructure",
+        "definition": "The basic systems and structures that a community uses."
+      },
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans",
+          "published_at": "2026-12-04T15:22:27Z",
+          "retrieved_at": "2026-12-04T16:15:27.796117Z",
+          "source_title": "NASA, Italy to Provide Update on Moon Base Plans",
+          "event_date": null,
+          "author": "Lauren E. Low",
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-19c03abc2b91a942fc9d",
+        "f-19c03abc2b91a942fc9d-0",
+        "f-19c03abc2b91a942fc9d-1",
+        "f-19c03abc2b91a942fc9d-2",
+        "f-19c03abc2b91a942fc9d-3",
+        "f-19c03abc2b91a942fc9d-4",
+        "f-19c03abc2b91a942fc9d-5",
+        "f-19c03abc2b91a942fc9d-6",
+        "f-19c03abc2b91a942fc9d-7"
+      ],
+      "facts": [
+        {
+          "id": "f-19c03abc2b91a942fc9d",
+          "text": "NASA, Italy to Provide Update on Moon Base Plans",
+          "source_url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans"
+        },
+        {
+          "id": "f-19c03abc2b91a942fc9d-0",
+          "text": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec.",
+          "source_url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans"
+        },
+        {
+          "id": "f-19c03abc2b91a942fc9d-1",
+          "text": "8, to share progress toward a sustained presence on the lunar surface with international and commercial partners.",
+          "source_url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans"
+        },
+        {
+          "id": "f-19c03abc2b91a942fc9d-2",
+          "text": "The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all times Eastern): This event is in person only with no streaming coverage.",
+          "source_url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans"
+        },
+        {
+          "id": "f-19c03abc2b91a942fc9d-3",
+          "text": "Media interested in attending must RSVP no later than 11 a.m.",
+          "source_url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans"
+        },
+        {
+          "id": "f-19c03abc2b91a942fc9d-4",
+          "text": "7, to the Embassy of Italy: stampa.washington@esteri.it .",
+          "source_url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans"
+        },
+        {
+          "id": "f-19c03abc2b91a942fc9d-5",
+          "text": "Limited one-on-one interviews are available upon request.",
+          "source_url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans"
+        },
+        {
+          "id": "f-19c03abc2b91a942fc9d-6",
+          "text": "NASA is advancing the Moon Base, a long-term lunar exploration and infrastructure initiative designed to establish an enduring human presence and expand scientific and commercial activity on the lunar surface.",
+          "source_url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans"
+        },
+        {
+          "id": "f-19c03abc2b91a942fc9d-7",
+          "text": "International partnerships are essential to establishing a strong, sustainable lunar presence by the end of the decade and laying the groundwork for future human missions deeper into the solar system, including Mars.",
+          "source_url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "ef2bb6e8591481691994",
+      "category": "Environment",
+      "title": "Reconstruction Era National Historical Park to Celebrate 10th Anniversary",
+      "summary": "News Release Date: December 4, 2026 Contact: Reconstruction Era National Historical Park , (843) 962-0039 BEAUFORT, S.C. — Reconstruction Era National Historical Park will celebrate its 10th anniversary on Jan. 12 with a free special event commemorating a decade of preserving and interpreting the story of Reconstruction in Beaufort County. The park was established on Jan. 12, 2017, as a national monument and redesignated as a national historical park in 2019. The park tells the national Reconstruction story through the history of the Port Royal Experiment, an early federal and private effort to support formerly enslaved people through labor reforms, land redistribution, quality education and military service. “For 10 years, we’ve worked alongside community partners and colleagues across the National Park Service and other government agencies to help share the history of the Reconstruction era with thousands of visitors,” said Reconstruction Era National Historical Park Superintendent Laura Waller.",
+      "why_it_matters": "Environmental news can help us learn about the world we share.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/The_Firehouse_%285555968332%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Environment",
+        "credit": "TheDigitel Beaufort from Beaufort, SC, USA",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Firehouse_(5555968332).jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "US National Park Service",
+          "url": "https://www.nps.gov/reer/learn/news/reconstruction-era-national-historical-park-to-celebrate-10th-anniversary.htm",
+          "published_at": "2026-12-04T10:00:00Z",
+          "retrieved_at": "2026-12-04T16:15:27.796117Z",
+          "source_title": "Reconstruction Era National Historical Park to Celebrate 10th Anniversary",
+          "event_date": null,
+          "author": null,
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-ef2bb6e8591481691994",
+        "f-ef2bb6e8591481691994-0",
+        "f-ef2bb6e8591481691994-1",
+        "f-ef2bb6e8591481691994-2",
+        "f-ef2bb6e8591481691994-3",
+        "f-ef2bb6e8591481691994-4",
+        "f-ef2bb6e8591481691994-5"
+      ],
+      "facts": [
+        {
+          "id": "f-ef2bb6e8591481691994",
+          "text": "Reconstruction Era National Historical Park to Celebrate 10th Anniversary",
+          "source_url": "https://www.nps.gov/reer/learn/news/reconstruction-era-national-historical-park-to-celebrate-10th-anniversary.htm"
+        },
+        {
+          "id": "f-ef2bb6e8591481691994-0",
+          "text": "News Release Date: December 4, 2026 Contact: Reconstruction Era National Historical Park , (843) 962-0039 BEAUFORT, S.C. — Reconstruction Era National Historical Park will celebrate its 10th anniversary on Jan.",
+          "source_url": "https://www.nps.gov/reer/learn/news/reconstruction-era-national-historical-park-to-celebrate-10th-anniversary.htm"
+        },
+        {
+          "id": "f-ef2bb6e8591481691994-1",
+          "text": "12 with a free special event commemorating a decade of preserving and interpreting the story of Reconstruction in Beaufort County.",
+          "source_url": "https://www.nps.gov/reer/learn/news/reconstruction-era-national-historical-park-to-celebrate-10th-anniversary.htm"
+        },
+        {
+          "id": "f-ef2bb6e8591481691994-2",
+          "text": "The park was established on Jan.",
+          "source_url": "https://www.nps.gov/reer/learn/news/reconstruction-era-national-historical-park-to-celebrate-10th-anniversary.htm"
+        },
+        {
+          "id": "f-ef2bb6e8591481691994-3",
+          "text": "12, 2017, as a national monument and redesignated as a national historical park in 2019.",
+          "source_url": "https://www.nps.gov/reer/learn/news/reconstruction-era-national-historical-park-to-celebrate-10th-anniversary.htm"
+        },
+        {
+          "id": "f-ef2bb6e8591481691994-4",
+          "text": "The park tells the national Reconstruction story through the history of the Port Royal Experiment, an early federal and private effort to support formerly enslaved people through labor reforms, land redistribution, quality education and military service.",
+          "source_url": "https://www.nps.gov/reer/learn/news/reconstruction-era-national-historical-park-to-celebrate-10th-anniversary.htm"
+        },
+        {
+          "id": "f-ef2bb6e8591481691994-5",
+          "text": "“For 10 years, we’ve worked alongside community partners and colleagues across the National Park Service and other government agencies to help share the history of the Reconstruction era with thousands of visitors,” said Reconstruction Era National Historical Park Superintendent Laura Waller.",
+          "source_url": "https://www.nps.gov/reer/learn/news/reconstruction-era-national-historical-park-to-celebrate-10th-anniversary.htm"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "2c4082b564e158927ff7",
+      "category": "People & Culture",
+      "title": "elebrate Appalachian Holiday Traditions at Great Smoky Mountains National Park",
+      "summary": "News Release Date: December 4, 2026 Contact: Great Smoky Mountains National Park GATLINBURG, Tenn. — Great Smoky Mountains National Park will host two free events in December that celebrate Appalachian holiday traditions through crafts, music and hands-on activities highlighting the cultural heritage of the Smokies. Festival of Christmas Past, Present and Future Location: Sugarlands Visitor Center Saturday, Dec. This event will feature demonstrations of traditional arts and crafts by park rangers, volunteers and artists from Arrowmont School of Arts and Crafts. Visitors can also explore a display of Christmas trees representing different eras and participate in hands-on holiday crafts. Holiday Homecoming Location: Oconaluftee Visitor Center Saturday, Dec. Holiday Homecoming will feature a full day of seasonal activities. Visitors can participate in hands-on traditional crafts from 10 a.m. to noon and enjoy traditional music and caroling from 1 to 3 p.m.",
+      "why_it_matters": "Learning about different ideas and communities can broaden our understanding.",
+      "word_to_know": {
+        "word": "heritage",
+        "definition": "Things from the past that people value and pass on."
+      },
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "US National Park Service",
+          "url": "https://www.nps.gov/grsm/learn/news/celebrate-appalachian-holiday-traditions-at-great-smoky-mountains-national-park.htm",
+          "published_at": "2026-12-04T08:18:00Z",
+          "retrieved_at": "2026-12-04T16:15:27.796117Z",
+          "source_title": "elebrate Appalachian Holiday Traditions at Great Smoky Mountains National Park",
+          "event_date": null,
+          "author": null,
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-2c4082b564e158927ff7",
+        "f-2c4082b564e158927ff7-0",
+        "f-2c4082b564e158927ff7-1",
+        "f-2c4082b564e158927ff7-2",
+        "f-2c4082b564e158927ff7-3",
+        "f-2c4082b564e158927ff7-4",
+        "f-2c4082b564e158927ff7-5",
+        "f-2c4082b564e158927ff7-6",
+        "f-2c4082b564e158927ff7-7",
+        "f-2c4082b564e158927ff7-8"
+      ],
+      "facts": [
+        {
+          "id": "f-2c4082b564e158927ff7",
+          "text": "elebrate Appalachian Holiday Traditions at Great Smoky Mountains National Park",
+          "source_url": "https://www.nps.gov/grsm/learn/news/celebrate-appalachian-holiday-traditions-at-great-smoky-mountains-national-park.htm"
+        },
+        {
+          "id": "f-2c4082b564e158927ff7-0",
+          "text": "News Release Date: December 4, 2026 Contact: Great Smoky Mountains National Park GATLINBURG, Tenn.",
+          "source_url": "https://www.nps.gov/grsm/learn/news/celebrate-appalachian-holiday-traditions-at-great-smoky-mountains-national-park.htm"
+        },
+        {
+          "id": "f-2c4082b564e158927ff7-1",
+          "text": "— Great Smoky Mountains National Park will host two free events in December that celebrate Appalachian holiday traditions through crafts, music and hands-on activities highlighting the cultural heritage of the Smokies.",
+          "source_url": "https://www.nps.gov/grsm/learn/news/celebrate-appalachian-holiday-traditions-at-great-smoky-mountains-national-park.htm"
+        },
+        {
+          "id": "f-2c4082b564e158927ff7-2",
+          "text": "Festival of Christmas Past, Present and Future Location: Sugarlands Visitor Center Saturday, Dec.",
+          "source_url": "https://www.nps.gov/grsm/learn/news/celebrate-appalachian-holiday-traditions-at-great-smoky-mountains-national-park.htm"
+        },
+        {
+          "id": "f-2c4082b564e158927ff7-3",
+          "text": "This event will feature demonstrations of traditional arts and crafts by park rangers, volunteers and artists from Arrowmont School of Arts and Crafts.",
+          "source_url": "https://www.nps.gov/grsm/learn/news/celebrate-appalachian-holiday-traditions-at-great-smoky-mountains-national-park.htm"
+        },
+        {
+          "id": "f-2c4082b564e158927ff7-4",
+          "text": "Visitors can also explore a display of Christmas trees representing different eras and participate in hands-on holiday crafts.",
+          "source_url": "https://www.nps.gov/grsm/learn/news/celebrate-appalachian-holiday-traditions-at-great-smoky-mountains-national-park.htm"
+        },
+        {
+          "id": "f-2c4082b564e158927ff7-5",
+          "text": "Holiday Homecoming Location: Oconaluftee Visitor Center Saturday, Dec.",
+          "source_url": "https://www.nps.gov/grsm/learn/news/celebrate-appalachian-holiday-traditions-at-great-smoky-mountains-national-park.htm"
+        },
+        {
+          "id": "f-2c4082b564e158927ff7-6",
+          "text": "Holiday Homecoming will feature a full day of seasonal activities.",
+          "source_url": "https://www.nps.gov/grsm/learn/news/celebrate-appalachian-holiday-traditions-at-great-smoky-mountains-national-park.htm"
+        },
+        {
+          "id": "f-2c4082b564e158927ff7-7",
+          "text": "Visitors can participate in hands-on traditional crafts from 10 a.m.",
+          "source_url": "https://www.nps.gov/grsm/learn/news/celebrate-appalachian-holiday-traditions-at-great-smoky-mountains-national-park.htm"
+        },
+        {
+          "id": "f-2c4082b564e158927ff7-8",
+          "text": "to noon and enjoy traditional music and caroling from 1 to 3 p.m.",
+          "source_url": "https://www.nps.gov/grsm/learn/news/celebrate-appalachian-holiday-traditions-at-great-smoky-mountains-national-park.htm"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [
+    {
+      "id": "q-33ae6edef2e6a5d81e81",
+      "question": "Complete the headline you read: “A joint ____ from Downing Street and the Élysée Palace: 4 December 2026”",
+      "choices": [
+        "statement",
+        "Appalachian",
+        "Anniversary"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “A joint statement from Downing Street and the Élysée Palace: 4 December 2026”.",
+      "story_id": "33ae6edef2e6a5d81e81",
+      "fact_id": "f-33ae6edef2e6a5d81e81"
+    },
+    {
+      "id": "q-bd2ceb45b78c322cd746",
+      "question": "Complete the headline you read: “How AI deepfakes of trusted figures are being used to promote ____ medicines in Bangladesh”",
+      "choices": [
+        "unapproved",
+        "Anniversary",
+        "Appalachian"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh”.",
+      "story_id": "bd2ceb45b78c322cd746",
+      "fact_id": "f-bd2ceb45b78c322cd746"
+    },
+    {
+      "id": "q-19c03abc2b91a942fc9d",
+      "question": "Complete the headline you read: “NASA, Italy to ____ Update on Moon Base Plans”",
+      "choices": [
+        "Anniversary",
+        "Provide",
+        "Appalachian"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “NASA, Italy to Provide Update on Moon Base Plans”.",
+      "story_id": "19c03abc2b91a942fc9d",
+      "fact_id": "f-19c03abc2b91a942fc9d"
+    },
+    {
+      "id": "q-ef2bb6e8591481691994",
+      "question": "Complete the headline you read: “____ Era National Historical Park to Celebrate 10th Anniversary”",
+      "choices": [
+        "Appalachian",
+        "Bangladesh",
+        "Reconstruction"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Reconstruction Era National Historical Park to Celebrate 10th Anniversary”.",
+      "story_id": "ef2bb6e8591481691994",
+      "fact_id": "f-ef2bb6e8591481691994"
+    },
+    {
+      "id": "q-2c4082b564e158927ff7",
+      "question": "Complete the headline you read: “elebrate ____ Holiday Traditions at Great Smoky Mountains National Park”",
+      "choices": [
+        "Anniversary",
+        "Bangladesh",
+        "Appalachian"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “elebrate Appalachian Holiday Traditions at Great Smoky Mountains National Park”.",
+      "story_id": "2c4082b564e158927ff7",
+      "fact_id": "f-2c4082b564e158927ff7"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
