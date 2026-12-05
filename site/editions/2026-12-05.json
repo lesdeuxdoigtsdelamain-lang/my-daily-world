@@ -1,0 +1,483 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-05-en-GB",
+  "edition_date": "2026-12-05",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-05T15:58:14.878772Z",
+  "mode": "full",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 6,
+  "stories": [
+    {
+      "id": "f1e279e013aa8d308c5c",
+      "category": "UK",
+      "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026",
+      "summary": "Blaise Metreweli, Chief of the Secret Intelligence Service, delivers speech at the 24th Doha Forum in Qatar. It is a privilege to join you in Qatar for the 24th Doha Forum. Thank you to His Highness the Amir and all our hosts for the warmth of your welcome. I spent my formative years in the Middle East; it feels like a second home. Qatar has made itself indispensable to diplomacy because it has earned trust: the scarcest currency we have. This year’s theme – ‘redefining global trust’ couldn’t be more fitting given the state of the world. You’ll hear me touch today on one critical element of trust-building: rediscovering our agency, to make our own choices and shape what comes next. It is now urgent that we do just that.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Countryside_View_-_geograph.org.uk_-_55826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Donald Bain",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_View_-_geograph.org.uk_-_55826.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+          "published_at": "2026-12-05T10:41:00Z",
+          "retrieved_at": "2026-12-05T15:58:14.878772Z",
+          "source_title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-f1e279e013aa8d308c5c",
+        "f-f1e279e013aa8d308c5c-0",
+        "f-f1e279e013aa8d308c5c-1",
+        "f-f1e279e013aa8d308c5c-2",
+        "f-f1e279e013aa8d308c5c-3",
+        "f-f1e279e013aa8d308c5c-4",
+        "f-f1e279e013aa8d308c5c-5",
+        "f-f1e279e013aa8d308c5c-6",
+        "f-f1e279e013aa8d308c5c-7"
+      ],
+      "facts": [
+        {
+          "id": "f-f1e279e013aa8d308c5c",
+          "text": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026",
+          "source_url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+        },
+        {
+          "id": "f-f1e279e013aa8d308c5c-0",
+          "text": "Blaise Metreweli, Chief of the Secret Intelligence Service, delivers speech at the 24th Doha Forum in Qatar.",
+          "source_url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+        },
+        {
+          "id": "f-f1e279e013aa8d308c5c-1",
+          "text": "It is a privilege to join you in Qatar for the 24th Doha Forum.",
+          "source_url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+        },
+        {
+          "id": "f-f1e279e013aa8d308c5c-2",
+          "text": "Thank you to His Highness the Amir and all our hosts for the warmth of your welcome.",
+          "source_url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+        },
+        {
+          "id": "f-f1e279e013aa8d308c5c-3",
+          "text": "I spent my formative years in the Middle East; it feels like a second home.",
+          "source_url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+        },
+        {
+          "id": "f-f1e279e013aa8d308c5c-4",
+          "text": "Qatar has made itself indispensable to diplomacy because it has earned trust: the scarcest currency we have.",
+          "source_url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+        },
+        {
+          "id": "f-f1e279e013aa8d308c5c-5",
+          "text": "This year’s theme – ‘redefining global trust’ couldn’t be more fitting given the state of the world.",
+          "source_url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+        },
+        {
+          "id": "f-f1e279e013aa8d308c5c-6",
+          "text": "You’ll hear me touch today on one critical element of trust-building: rediscovering our agency, to make our own choices and shape what comes next.",
+          "source_url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+        },
+        {
+          "id": "f-f1e279e013aa8d308c5c-7",
+          "text": "It is now urgent that we do just that.",
+          "source_url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "93a22d952542910d3d65",
+      "category": "Sport",
+      "title": "What China’s state media asks a football tournament to prove",
+      "summary": "Screenshot from China National Broadcast’s Livestream of the 4th Xinjiang ‘Atush Cup’ Football Invitational Tournament 2026 opening. In 2017, an eight-year-old boy named Abduhalik from Kargilik County, Xinjiang, saved RMB 39 yuan (USD 6) and asked his teacher to help him buy a football. His story spread online, and that June he met Argentine superstar Lionel Messi in Beijing. The photograph of their embrace made the news . What stays with me is the detail that came before it — Abduhalik saved his money because he wanted to play football. A year earlier, I wrote in Uyghur Post about Uyghur players whose careers had been interrupted by detention or exclusion. This year, I found myself asking a wider question. When officials use a football tournament to tell the world how Uyghurs are doing, which players and business owners appear in that story? What happened to those who are missing from it?",
+      "why_it_matters": "Sport offers opportunities to learn about teamwork, practice and fair play.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Exeter_Arena_Athletics_Stadium_-_geograph.org.uk_-_1126689.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Sport",
+        "credit": "Jan Baker",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Exeter_Arena_Athletics_Stadium_-_geograph.org.uk_-_1126689.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove",
+          "published_at": "2026-12-05T08:03:46Z",
+          "retrieved_at": "2026-12-05T15:58:14.878772Z",
+          "source_title": "What China’s state media asks a football tournament to prove",
+          "event_date": null,
+          "author": "Asiye Uyghur",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-93a22d952542910d3d65",
+        "f-93a22d952542910d3d65-0",
+        "f-93a22d952542910d3d65-1",
+        "f-93a22d952542910d3d65-2",
+        "f-93a22d952542910d3d65-3",
+        "f-93a22d952542910d3d65-4",
+        "f-93a22d952542910d3d65-5",
+        "f-93a22d952542910d3d65-6",
+        "f-93a22d952542910d3d65-7",
+        "f-93a22d952542910d3d65-8"
+      ],
+      "facts": [
+        {
+          "id": "f-93a22d952542910d3d65",
+          "text": "What China’s state media asks a football tournament to prove",
+          "source_url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove"
+        },
+        {
+          "id": "f-93a22d952542910d3d65-0",
+          "text": "Screenshot from China National Broadcast’s Livestream of the 4th Xinjiang ‘Atush Cup’ Football Invitational Tournament 2026 opening.",
+          "source_url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove"
+        },
+        {
+          "id": "f-93a22d952542910d3d65-1",
+          "text": "In 2017, an eight-year-old boy named Abduhalik from Kargilik County, Xinjiang, saved RMB 39 yuan (USD 6) and asked his teacher to help him buy a football.",
+          "source_url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove"
+        },
+        {
+          "id": "f-93a22d952542910d3d65-2",
+          "text": "His story spread online, and that June he met Argentine superstar Lionel Messi in Beijing.",
+          "source_url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove"
+        },
+        {
+          "id": "f-93a22d952542910d3d65-3",
+          "text": "The photograph of their embrace made the news .",
+          "source_url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove"
+        },
+        {
+          "id": "f-93a22d952542910d3d65-4",
+          "text": "What stays with me is the detail that came before it — Abduhalik saved his money because he wanted to play football.",
+          "source_url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove"
+        },
+        {
+          "id": "f-93a22d952542910d3d65-5",
+          "text": "A year earlier, I wrote in Uyghur Post about Uyghur players whose careers had been interrupted by detention or exclusion.",
+          "source_url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove"
+        },
+        {
+          "id": "f-93a22d952542910d3d65-6",
+          "text": "This year, I found myself asking a wider question.",
+          "source_url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove"
+        },
+        {
+          "id": "f-93a22d952542910d3d65-7",
+          "text": "When officials use a football tournament to tell the world how Uyghurs are doing, which players and business owners appear in that story?",
+          "source_url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove"
+        },
+        {
+          "id": "f-93a22d952542910d3d65-8",
+          "text": "What happened to those who are missing from it?",
+          "source_url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "1f444ea8a3e11fed39ce",
+      "category": "UK",
+      "title": "New medal to recognise decades of invaluable service by magistrates",
+      "summary": "New medal approved by His Majesty The King for Magistrates in England and Wales in recognition for their years of dedicated public service. Magistrates in England and Wales will receive formal recognition for their years of dedicated public service through a new medal approved by His Majesty The King. To mark International Volunteer Day (Saturday 5 December), Minister for Courts and Legal Services Sarah Sackman has confirmed that the medal will be awarded to those who have dedicated more than 20 years’ service to their role. For those who serve for 30 and 40 years there will be further recognition through ribbon bars. The medals, which will also be given to volunteer magistrates and Justices of the Peace in Scotland, the Isle of Man, Gibraltar and the Falkland Islands, will recognise the invaluable contribution they make to the administration of justice wherever they serve.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Countryside_-_geograph.org.uk_-_258692.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Paul McIlroy",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_-_geograph.org.uk_-_258692.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/new-medal-to-recognise-decades-of-invaluable-service-by-magistrates",
+          "published_at": "2026-12-05T09:30:00Z",
+          "retrieved_at": "2026-12-05T15:58:14.878772Z",
+          "source_title": "New medal to recognise decades of invaluable service by magistrates",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-1f444ea8a3e11fed39ce",
+        "f-1f444ea8a3e11fed39ce-0",
+        "f-1f444ea8a3e11fed39ce-1",
+        "f-1f444ea8a3e11fed39ce-2",
+        "f-1f444ea8a3e11fed39ce-3",
+        "f-1f444ea8a3e11fed39ce-4"
+      ],
+      "facts": [
+        {
+          "id": "f-1f444ea8a3e11fed39ce",
+          "text": "New medal to recognise decades of invaluable service by magistrates",
+          "source_url": "https://www.gov.uk/government/news/new-medal-to-recognise-decades-of-invaluable-service-by-magistrates"
+        },
+        {
+          "id": "f-1f444ea8a3e11fed39ce-0",
+          "text": "New medal approved by His Majesty The King for Magistrates in England and Wales in recognition for their years of dedicated public service.",
+          "source_url": "https://www.gov.uk/government/news/new-medal-to-recognise-decades-of-invaluable-service-by-magistrates"
+        },
+        {
+          "id": "f-1f444ea8a3e11fed39ce-1",
+          "text": "Magistrates in England and Wales will receive formal recognition for their years of dedicated public service through a new medal approved by His Majesty The King.",
+          "source_url": "https://www.gov.uk/government/news/new-medal-to-recognise-decades-of-invaluable-service-by-magistrates"
+        },
+        {
+          "id": "f-1f444ea8a3e11fed39ce-2",
+          "text": "To mark International Volunteer Day (Saturday 5 December), Minister for Courts and Legal Services Sarah Sackman has confirmed that the medal will be awarded to those who have dedicated more than 20 years’ service to their role.",
+          "source_url": "https://www.gov.uk/government/news/new-medal-to-recognise-decades-of-invaluable-service-by-magistrates"
+        },
+        {
+          "id": "f-1f444ea8a3e11fed39ce-3",
+          "text": "For those who serve for 30 and 40 years there will be further recognition through ribbon bars.",
+          "source_url": "https://www.gov.uk/government/news/new-medal-to-recognise-decades-of-invaluable-service-by-magistrates"
+        },
+        {
+          "id": "f-1f444ea8a3e11fed39ce-4",
+          "text": "The medals, which will also be given to volunteer magistrates and Justices of the Peace in Scotland, the Isle of Man, Gibraltar and the Falkland Islands, will recognise the invaluable contribution they make to the administration of justice wherever they serve.",
+          "source_url": "https://www.gov.uk/government/news/new-medal-to-recognise-decades-of-invaluable-service-by-magistrates"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "0f1f535f85752bf983f9",
+      "category": "Science & Tech",
+      "title": "Sols 5091-5096: The Little Camera That Could",
+      "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the heat shield was ejected to touchdown, MARDI provided ever-improving views of Curiosity’s future area of exploration in Gale. The camera was not intended to operate on the surface and indeed its ability to function under surface conditions had not been verified before landing. The science team, however, recognized the utility of acquiring MARDI images along the rover drive path in systematic fashion, and in turn the engineering team supported the process of approving MARDI for use on the surface.",
+      "why_it_matters": "Science news is a chance to ask what the evidence shows and what is still being studied.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
+          "published_at": "2026-12-05T00:20:06Z",
+          "retrieved_at": "2026-12-05T15:58:14.878772Z",
+          "source_title": "Sols 5091-5096: The Little Camera That Could",
+          "event_date": null,
+          "author": null,
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-0f1f535f85752bf983f9",
+        "f-0f1f535f85752bf983f9-0",
+        "f-0f1f535f85752bf983f9-1",
+        "f-0f1f535f85752bf983f9-2",
+        "f-0f1f535f85752bf983f9-3"
+      ],
+      "facts": [
+        {
+          "id": "f-0f1f535f85752bf983f9",
+          "text": "Sols 5091-5096: The Little Camera That Could",
+          "source_url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could"
+        },
+        {
+          "id": "f-0f1f535f85752bf983f9-0",
+          "text": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent.",
+          "source_url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could"
+        },
+        {
+          "id": "f-0f1f535f85752bf983f9-1",
+          "text": "From the time the heat shield was ejected to touchdown, MARDI provided ever-improving views of Curiosity’s future area of exploration in Gale.",
+          "source_url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could"
+        },
+        {
+          "id": "f-0f1f535f85752bf983f9-2",
+          "text": "The camera was not intended to operate on the surface and indeed its ability to function under surface conditions had not been verified before landing.",
+          "source_url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could"
+        },
+        {
+          "id": "f-0f1f535f85752bf983f9-3",
+          "text": "The science team, however, recognized the utility of acquiring MARDI images along the rover drive path in systematic fashion, and in turn the engineering team supported the process of approving MARDI for use on the surface.",
+          "source_url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "002143678524e847d763",
+      "category": "UK",
+      "title": "Britain's quantum pioneers backed to kickstart new era of reindustrialisation",
+      "summary": "New funding for eleven firms to help turn cutting-edge quantum research into game-changing technology Quantum technology is set to turbocharge reindustrialisation across the UK thanks to new backing for cutting-edge companies to deliver jobs, growth and opportunities. New funding announced today (Saturday 5 December) will back eleven firms with a share of £140 million to help turn cutting-edge quantum research into game-changing technology – growing British companies and supply chains, attracting new investment, and contributing to the 100,000 highly-skilled new jobs the technology is expected to deliver over the next two decades. Few technologies better illustrate the opportunities of a reindustrialised Britain than quantum. With the potential to transform sectors from healthcare to advanced manufacturing, today’s announcement is the first in a series through which the Business Secretary will set out his vision for building the industries of the future in the UK.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Countryside_-_geograph.org.uk_-_284491.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Paul McIlroy",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_-_geograph.org.uk_-_284491.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+          "published_at": "2026-12-05T09:00:03Z",
+          "retrieved_at": "2026-12-05T15:58:14.878772Z",
+          "source_title": "Britain's quantum pioneers backed to kickstart new era of reindustrialisation",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-002143678524e847d763",
+        "f-002143678524e847d763-0",
+        "f-002143678524e847d763-1",
+        "f-002143678524e847d763-2",
+        "f-002143678524e847d763-3"
+      ],
+      "facts": [
+        {
+          "id": "f-002143678524e847d763",
+          "text": "Britain's quantum pioneers backed to kickstart new era of reindustrialisation",
+          "source_url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation"
+        },
+        {
+          "id": "f-002143678524e847d763-0",
+          "text": "New funding for eleven firms to help turn cutting-edge quantum research into game-changing technology Quantum technology is set to turbocharge reindustrialisation across the UK thanks to new backing for cutting-edge companies to deliver jobs, growth and opportunities.",
+          "source_url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation"
+        },
+        {
+          "id": "f-002143678524e847d763-1",
+          "text": "New funding announced today (Saturday 5 December) will back eleven firms with a share of £140 million to help turn cutting-edge quantum research into game-changing technology – growing British companies and supply chains, attracting new investment, and contributing to the 100,000 highly-skilled new jobs the technology is expected to deliver over the next two decades.",
+          "source_url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation"
+        },
+        {
+          "id": "f-002143678524e847d763-2",
+          "text": "Few technologies better illustrate the opportunities of a reindustrialised Britain than quantum.",
+          "source_url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation"
+        },
+        {
+          "id": "f-002143678524e847d763-3",
+          "text": "With the potential to transform sectors from healthcare to advanced manufacturing, today’s announcement is the first in a series through which the Business Secretary will set out his vision for building the industries of the future in the UK.",
+          "source_url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [
+    {
+      "id": "q-f1e279e013aa8d308c5c",
+      "question": "Complete the headline you read: “Speech by Blaise ____, Chief of SIS, 5 December 2026”",
+      "choices": [
+        "Britain",
+        "Metreweli",
+        "Camera"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Speech by Blaise Metreweli, Chief of SIS, 5 December 2026”.",
+      "story_id": "f1e279e013aa8d308c5c",
+      "fact_id": "f-f1e279e013aa8d308c5c"
+    },
+    {
+      "id": "q-93a22d952542910d3d65",
+      "question": "Complete the headline you read: “What China’s state media asks a football ____ to prove”",
+      "choices": [
+        "Britain",
+        "tournament",
+        "Blaise"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “What China’s state media asks a football tournament to prove”.",
+      "story_id": "93a22d952542910d3d65",
+      "fact_id": "f-93a22d952542910d3d65"
+    },
+    {
+      "id": "q-1f444ea8a3e11fed39ce",
+      "question": "Complete the headline you read: “New medal to recognise decades of invaluable service by ____”",
+      "choices": [
+        "Britain",
+        "magistrates",
+        "Blaise"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “New medal to recognise decades of invaluable service by magistrates”.",
+      "story_id": "1f444ea8a3e11fed39ce",
+      "fact_id": "f-1f444ea8a3e11fed39ce"
+    },
+    {
+      "id": "q-0f1f535f85752bf983f9",
+      "question": "Complete the headline you read: “Sols 5091-5096: The ____ Camera That Could”",
+      "choices": [
+        "Britain",
+        "Blaise",
+        "Little"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Sols 5091-5096: The Little Camera That Could”.",
+      "story_id": "0f1f535f85752bf983f9",
+      "fact_id": "f-0f1f535f85752bf983f9"
+    },
+    {
+      "id": "q-002143678524e847d763",
+      "question": "Complete the headline you read: “Britain's quantum pioneers backed to kickstart new era of ____”",
+      "choices": [
+        "reindustrialisation",
+        "Camera",
+        "Blaise"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “Britain's quantum pioneers backed to kickstart new era of reindustrialisation”.",
+      "story_id": "002143678524e847d763",
+      "fact_id": "f-002143678524e847d763"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
