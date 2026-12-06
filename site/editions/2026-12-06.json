@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-06-en-GB",
+  "edition_date": "2026-12-06",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-06T15:58:27.471184Z",
+  "mode": "compact",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 3,
+  "stories": [
+    {
+      "id": "a4d1d72e1ae594630718",
+      "category": "Muslim World",
+      "title": "How Bangladesh’s women fishers are left unprotected by the state",
+      "summary": "Dozens of villagers and fishermen join Bangladesh's traditional fishing festival in knee-deep water, using bamboo tools. Image via Wikipedia by Azim Ronnie . For many families along the Bay of Bengal, fishing is the main source of income. When four different seasonal fishing bans stop them from going to rivers or the sea, government assistance can become an important source of support. But accessing that support is not always straightforward, particularly for women whose work in the fishing sector often goes unrecognized. In September 2025, Department of Fisheries Director General Abdur Rouf said that only around 44,000 of Bangladesh’s 1.7 million registered fishers were women — only 2.5 percent. Although women participate in catching fish, repairing nets, collecting shrimp fry, and processing catches, their representation in official registration remains limited. A 2025 study by Badabon Sangho, a Bangladesh-based women’s rights organization, provides a closer look at the problem.",
+      "why_it_matters": "Learning about daily life, culture and ideas in many communities can broaden our understanding.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/06/how-bangladeshs-women-fishers-are-left-unprotected-by-the-state",
+          "published_at": "2026-12-06T08:42:41Z",
+          "retrieved_at": "2026-12-06T15:58:27.471184Z",
+          "source_title": "How Bangladesh’s women fishers are left unprotected by the state",
+          "event_date": null,
+          "author": "Maksuda Akter",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-a4d1d72e1ae594630718",
+        "f-a4d1d72e1ae594630718-0",
+        "f-a4d1d72e1ae594630718-1",
+        "f-a4d1d72e1ae594630718-2",
+        "f-a4d1d72e1ae594630718-3",
+        "f-a4d1d72e1ae594630718-4",
+        "f-a4d1d72e1ae594630718-5",
+        "f-a4d1d72e1ae594630718-6",
+        "f-a4d1d72e1ae594630718-7"
+      ],
+      "facts": [
+        {
+          "id": "f-a4d1d72e1ae594630718",
+          "text": "How Bangladesh’s women fishers are left unprotected by the state",
+          "source_url": "https://globalvoices.org/2026/12/06/how-bangladeshs-women-fishers-are-left-unprotected-by-the-state"
+        },
+        {
+          "id": "f-a4d1d72e1ae594630718-0",
+          "text": "Dozens of villagers and fishermen join Bangladesh's traditional fishing festival in knee-deep water, using bamboo tools.",
+          "source_url": "https://globalvoices.org/2026/12/06/how-bangladeshs-women-fishers-are-left-unprotected-by-the-state"
+        },
+        {
+          "id": "f-a4d1d72e1ae594630718-1",
+          "text": "Image via Wikipedia by Azim Ronnie .",
+          "source_url": "https://globalvoices.org/2026/12/06/how-bangladeshs-women-fishers-are-left-unprotected-by-the-state"
+        },
+        {
+          "id": "f-a4d1d72e1ae594630718-2",
+          "text": "For many families along the Bay of Bengal, fishing is the main source of income.",
+          "source_url": "https://globalvoices.org/2026/12/06/how-bangladeshs-women-fishers-are-left-unprotected-by-the-state"
+        },
+        {
+          "id": "f-a4d1d72e1ae594630718-3",
+          "text": "When four different seasonal fishing bans stop them from going to rivers or the sea, government assistance can become an important source of support.",
+          "source_url": "https://globalvoices.org/2026/12/06/how-bangladeshs-women-fishers-are-left-unprotected-by-the-state"
+        },
+        {
+          "id": "f-a4d1d72e1ae594630718-4",
+          "text": "But accessing that support is not always straightforward, particularly for women whose work in the fishing sector often goes unrecognized.",
+          "source_url": "https://globalvoices.org/2026/12/06/how-bangladeshs-women-fishers-are-left-unprotected-by-the-state"
+        },
+        {
+          "id": "f-a4d1d72e1ae594630718-5",
+          "text": "In September 2025, Department of Fisheries Director General Abdur Rouf said that only around 44,000 of Bangladesh’s 1.7 million registered fishers were women — only 2.5 percent.",
+          "source_url": "https://globalvoices.org/2026/12/06/how-bangladeshs-women-fishers-are-left-unprotected-by-the-state"
+        },
+        {
+          "id": "f-a4d1d72e1ae594630718-6",
+          "text": "Although women participate in catching fish, repairing nets, collecting shrimp fry, and processing catches, their representation in official registration remains limited.",
+          "source_url": "https://globalvoices.org/2026/12/06/how-bangladeshs-women-fishers-are-left-unprotected-by-the-state"
+        },
+        {
+          "id": "f-a4d1d72e1ae594630718-7",
+          "text": "A 2025 study by Badabon Sangho, a Bangladesh-based women’s rights organization, provides a closer look at the problem.",
+          "source_url": "https://globalvoices.org/2026/12/06/how-bangladeshs-women-fishers-are-left-unprotected-by-the-state"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "286418db5d25dc7c36b9",
+      "category": "Money & Business",
+      "title": "Thousands of new jobs for young people as reindustrialisation to drive opportunity across the country",
+      "summary": "Thousands more young people will get opportunities to build skilled, well-paid careers in growing industries in their areas as the Business Secretary today ramps up the Government’s mission to reindustrialise Britain. Thousands more young people will get opportunities to build skilled, well-paid careers in growing industries in their areas as the Business Secretary today (6 December) ramps up the Government’s mission to reindustrialise Britain. Building on the Milburn review, the Business Secretary has announced a sweeping set of commitments by government and industry to give young people a leg up. For generations, young people left school and found stable, well-paid work in local factories, but deindustrialisation meant these jobs became scarce. The ‘reindustrialisation’ agenda will ensure that young people today can access opportunities to work in high-tech advanced manufacturing sectors in their areas that are a key priority in the Industrial Strategy.",
+      "why_it_matters": "Understanding money and business can help us make sense of everyday decisions.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/City_skyline_from_London_Bridge_station_-_geograph.org.uk_-_5748816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Money & Business",
+        "credit": "Robin Webster",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:City_skyline_from_London_Bridge_station_-_geograph.org.uk_-_5748816.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/thousands-of-new-jobs-for-young-people-as-reindustrialisation-to-drive-opportunity-across-the-country",
+          "published_at": "2026-12-06T00:01:10Z",
+          "retrieved_at": "2026-12-06T15:58:27.471184Z",
+          "source_title": "Thousands of new jobs for young people as reindustrialisation to drive opportunity across the country",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-286418db5d25dc7c36b9",
+        "f-286418db5d25dc7c36b9-0",
+        "f-286418db5d25dc7c36b9-1",
+        "f-286418db5d25dc7c36b9-2",
+        "f-286418db5d25dc7c36b9-3",
+        "f-286418db5d25dc7c36b9-4"
+      ],
+      "facts": [
+        {
+          "id": "f-286418db5d25dc7c36b9",
+          "text": "Thousands of new jobs for young people as reindustrialisation to drive opportunity across the country",
+          "source_url": "https://www.gov.uk/government/news/thousands-of-new-jobs-for-young-people-as-reindustrialisation-to-drive-opportunity-across-the-country"
+        },
+        {
+          "id": "f-286418db5d25dc7c36b9-0",
+          "text": "Thousands more young people will get opportunities to build skilled, well-paid careers in growing industries in their areas as the Business Secretary today ramps up the Government’s mission to reindustrialise Britain.",
+          "source_url": "https://www.gov.uk/government/news/thousands-of-new-jobs-for-young-people-as-reindustrialisation-to-drive-opportunity-across-the-country"
+        },
+        {
+          "id": "f-286418db5d25dc7c36b9-1",
+          "text": "Thousands more young people will get opportunities to build skilled, well-paid careers in growing industries in their areas as the Business Secretary today (6 December) ramps up the Government’s mission to reindustrialise Britain.",
+          "source_url": "https://www.gov.uk/government/news/thousands-of-new-jobs-for-young-people-as-reindustrialisation-to-drive-opportunity-across-the-country"
+        },
+        {
+          "id": "f-286418db5d25dc7c36b9-2",
+          "text": "Building on the Milburn review, the Business Secretary has announced a sweeping set of commitments by government and industry to give young people a leg up.",
+          "source_url": "https://www.gov.uk/government/news/thousands-of-new-jobs-for-young-people-as-reindustrialisation-to-drive-opportunity-across-the-country"
+        },
+        {
+          "id": "f-286418db5d25dc7c36b9-3",
+          "text": "For generations, young people left school and found stable, well-paid work in local factories, but deindustrialisation meant these jobs became scarce.",
+          "source_url": "https://www.gov.uk/government/news/thousands-of-new-jobs-for-young-people-as-reindustrialisation-to-drive-opportunity-across-the-country"
+        },
+        {
+          "id": "f-286418db5d25dc7c36b9-4",
+          "text": "The ‘reindustrialisation’ agenda will ensure that young people today can access opportunities to work in high-tech advanced manufacturing sectors in their areas that are a key priority in the Industrial Strategy.",
+          "source_url": "https://www.gov.uk/government/news/thousands-of-new-jobs-for-young-people-as-reindustrialisation-to-drive-opportunity-across-the-country"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [
+    {
+      "id": "q-a4d1d72e1ae594630718",
+      "question": "Complete the headline you read: “How Bangladesh’s women fishers are left ____ by the state”",
+      "choices": [
+        "across",
+        "Thousands",
+        "unprotected"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “How Bangladesh’s women fishers are left unprotected by the state”.",
+      "story_id": "a4d1d72e1ae594630718",
+      "fact_id": "f-a4d1d72e1ae594630718"
+    },
+    {
+      "id": "q-286418db5d25dc7c36b9",
+      "question": "Complete the headline you read: “Thousands of new jobs for young people as ____ to drive opportunity across the country”",
+      "choices": [
+        "fishers",
+        "reindustrialisation",
+        "Bangladesh"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Thousands of new jobs for young people as reindustrialisation to drive opportunity across the country”.",
+      "story_id": "286418db5d25dc7c36b9",
+      "fact_id": "f-286418db5d25dc7c36b9"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
