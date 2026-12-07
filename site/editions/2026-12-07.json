@@ -1,0 +1,493 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-07-en-GB",
+  "edition_date": "2026-12-07",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-07T16:21:54.112632Z",
+  "mode": "full",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 6,
+  "stories": [
+    {
+      "id": "cf0cb3b79536028db3ae",
+      "category": "UK",
+      "title": "Government launches review of building safety system",
+      "summary": "Resident safety and high building standards to be at the centre of new independent review launched today. An independent review launched today (7th December) will assess whether building safety measures prioritise safety for residents and support efficient housebuilding, forming a key part of the government’s mission to deliver safe homes across the country. The Building Safety Act 2022, brought forward after the Grenfell Tower tragedy, committed the government to reviewing the building safety regime after five years to ensure the legislative and regulatory framework that underpins how buildings are designed, built and managed remains effective and robust. The review launched today marks a key milestone in the government’s mission to ensure that all buildings are safe and when issues do arise, they are identified and addressed effectively. Professor Jennifer Rubin CBE will lead the review and make recommendations for future reform, including practical improvements to ensure residents are safe in their homes and support the delivery of new homes.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Countryside_View_-_geograph.org.uk_-_55826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Donald Bain",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_View_-_geograph.org.uk_-_55826.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/government-launches-review-of-building-safety-system",
+          "published_at": "2026-12-07T14:58:57Z",
+          "retrieved_at": "2026-12-07T16:21:54.112632Z",
+          "source_title": "Government launches review of building safety system",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-cf0cb3b79536028db3ae",
+        "f-cf0cb3b79536028db3ae-0",
+        "f-cf0cb3b79536028db3ae-1",
+        "f-cf0cb3b79536028db3ae-2",
+        "f-cf0cb3b79536028db3ae-3",
+        "f-cf0cb3b79536028db3ae-4"
+      ],
+      "facts": [
+        {
+          "id": "f-cf0cb3b79536028db3ae",
+          "text": "Government launches review of building safety system",
+          "source_url": "https://www.gov.uk/government/news/government-launches-review-of-building-safety-system"
+        },
+        {
+          "id": "f-cf0cb3b79536028db3ae-0",
+          "text": "Resident safety and high building standards to be at the centre of new independent review launched today.",
+          "source_url": "https://www.gov.uk/government/news/government-launches-review-of-building-safety-system"
+        },
+        {
+          "id": "f-cf0cb3b79536028db3ae-1",
+          "text": "An independent review launched today (7th December) will assess whether building safety measures prioritise safety for residents and support efficient housebuilding, forming a key part of the government’s mission to deliver safe homes across the country.",
+          "source_url": "https://www.gov.uk/government/news/government-launches-review-of-building-safety-system"
+        },
+        {
+          "id": "f-cf0cb3b79536028db3ae-2",
+          "text": "The Building Safety Act 2022, brought forward after the Grenfell Tower tragedy, committed the government to reviewing the building safety regime after five years to ensure the legislative and regulatory framework that underpins how buildings are designed, built and managed remains effective and robust.",
+          "source_url": "https://www.gov.uk/government/news/government-launches-review-of-building-safety-system"
+        },
+        {
+          "id": "f-cf0cb3b79536028db3ae-3",
+          "text": "The review launched today marks a key milestone in the government’s mission to ensure that all buildings are safe and when issues do arise, they are identified and addressed effectively.",
+          "source_url": "https://www.gov.uk/government/news/government-launches-review-of-building-safety-system"
+        },
+        {
+          "id": "f-cf0cb3b79536028db3ae-4",
+          "text": "Professor Jennifer Rubin CBE will lead the review and make recommendations for future reform, including practical improvements to ensure residents are safe in their homes and support the delivery of new homes.",
+          "source_url": "https://www.gov.uk/government/news/government-launches-review-of-building-safety-system"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "6373b6cc35667d4af44b",
+      "category": "World",
+      "title": "Capital flows while people are sidelined in China–Africa cooperation",
+      "summary": "Africa covered by a Chinese flag. Screenshot from the YouTube channel L'Express . On December 1, 2026, Mao Ning, spokesperson for China’s Ministry of Foreign Affairs, announced the extension of its unilateral visa exemption policy through December 31, 2028, for 49 countries. Of the countries on the list, 35 are European ; no African nations are included. The contrast is striking. The 2024 FOCAC summit adopted a declaration that describes the China–Africa relationship as a “community for all time.” Yet citizen mobility remains largely absent from concrete cooperation mechanisms. The China–Africa partnership has long been associated with investment and Chinese infrastructure projects in Africa. Yet the Brookings analysis of the 2024 summit notes that China has committed to carrying out only 30 connectivity projects between 2025 and 2027, marking a shift away from megaprojects. In the 2010s, Chinese financiers financed an average of 71 projects per year, according to a report from the China–Africa Research Initiative .",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": {
+        "word": "infrastructure",
+        "definition": "The basic systems and structures that a community uses."
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for World",
+        "credit": "Sam Hood",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation",
+          "published_at": "2026-12-07T08:46:17Z",
+          "retrieved_at": "2026-12-07T16:21:54.112632Z",
+          "source_title": "Capital flows while people are sidelined in China–Africa cooperation",
+          "event_date": null,
+          "author": "Jean Sovon",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-6373b6cc35667d4af44b",
+        "f-6373b6cc35667d4af44b-0",
+        "f-6373b6cc35667d4af44b-1",
+        "f-6373b6cc35667d4af44b-2",
+        "f-6373b6cc35667d4af44b-3",
+        "f-6373b6cc35667d4af44b-4",
+        "f-6373b6cc35667d4af44b-5",
+        "f-6373b6cc35667d4af44b-6",
+        "f-6373b6cc35667d4af44b-7",
+        "f-6373b6cc35667d4af44b-8"
+      ],
+      "facts": [
+        {
+          "id": "f-6373b6cc35667d4af44b",
+          "text": "Capital flows while people are sidelined in China–Africa cooperation",
+          "source_url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation"
+        },
+        {
+          "id": "f-6373b6cc35667d4af44b-0",
+          "text": "Africa covered by a Chinese flag.",
+          "source_url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation"
+        },
+        {
+          "id": "f-6373b6cc35667d4af44b-1",
+          "text": "Screenshot from the YouTube channel L'Express .",
+          "source_url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation"
+        },
+        {
+          "id": "f-6373b6cc35667d4af44b-2",
+          "text": "On December 1, 2026, Mao Ning, spokesperson for China’s Ministry of Foreign Affairs, announced the extension of its unilateral visa exemption policy through December 31, 2028, for 49 countries.",
+          "source_url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation"
+        },
+        {
+          "id": "f-6373b6cc35667d4af44b-3",
+          "text": "Of the countries on the list, 35 are European ; no African nations are included.",
+          "source_url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation"
+        },
+        {
+          "id": "f-6373b6cc35667d4af44b-4",
+          "text": "The contrast is striking.",
+          "source_url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation"
+        },
+        {
+          "id": "f-6373b6cc35667d4af44b-5",
+          "text": "The 2024 FOCAC summit adopted a declaration that describes the China–Africa relationship as a “community for all time.” Yet citizen mobility remains largely absent from concrete cooperation mechanisms.",
+          "source_url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation"
+        },
+        {
+          "id": "f-6373b6cc35667d4af44b-6",
+          "text": "The China–Africa partnership has long been associated with investment and Chinese infrastructure projects in Africa.",
+          "source_url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation"
+        },
+        {
+          "id": "f-6373b6cc35667d4af44b-7",
+          "text": "Yet the Brookings analysis of the 2024 summit notes that China has committed to carrying out only 30 connectivity projects between 2025 and 2027, marking a shift away from megaprojects.",
+          "source_url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation"
+        },
+        {
+          "id": "f-6373b6cc35667d4af44b-8",
+          "text": "In the 2010s, Chinese financiers financed an average of 71 projects per year, according to a report from the China–Africa Research Initiative .",
+          "source_url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "4d8b5c7a61b97c790c80",
+      "category": "Science & Tech",
+      "title": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+      "summary": "The U.S. National Science Foundation today announced the NSF Accelerated Bachelor's to PhD (NSF AccelPhD) program. This pilot initiative will support innovative bachelor's-to-doctorate pathways that enable students to earn both degrees in six years or less while engaging in cutting-edge interdisciplinary research and becoming prepared for research-intensive careers in critical and emerging technologies. The program builds on the NSF October 2026 announcement of new initiatives to support the vision outlined in Science: A New Golden Age and NSF Leadership in a New Golden Age of Science , including investments to expand scientific opportunity, accelerate discovery, and develop the next generation of science, technology, engineering, and mathematics talent. The program, initially announced as NextGen Workforce in October 2026, reflects NSF's commitment to investing in exceptional students and early-career researchers and creating new pathways that prepare talented Americans to contribute to scientific discovery and technological innovation.",
+      "why_it_matters": "Science news is a chance to ask what the evidence shows and what is still being studied.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "US National Science Foundation",
+          "url": "https://www.nsf.gov/news/nsf-launches-accelerated-bachelors-phd-program-fast-track",
+          "published_at": "2026-12-07T13:00:07Z",
+          "retrieved_at": "2026-12-07T16:21:54.112632Z",
+          "source_title": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+          "event_date": null,
+          "author": "NSF",
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-4d8b5c7a61b97c790c80",
+        "f-4d8b5c7a61b97c790c80-0",
+        "f-4d8b5c7a61b97c790c80-1",
+        "f-4d8b5c7a61b97c790c80-2",
+        "f-4d8b5c7a61b97c790c80-3"
+      ],
+      "facts": [
+        {
+          "id": "f-4d8b5c7a61b97c790c80",
+          "text": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+          "source_url": "https://www.nsf.gov/news/nsf-launches-accelerated-bachelors-phd-program-fast-track"
+        },
+        {
+          "id": "f-4d8b5c7a61b97c790c80-0",
+          "text": "The U.S. National Science Foundation today announced the NSF Accelerated Bachelor's to PhD (NSF AccelPhD) program.",
+          "source_url": "https://www.nsf.gov/news/nsf-launches-accelerated-bachelors-phd-program-fast-track"
+        },
+        {
+          "id": "f-4d8b5c7a61b97c790c80-1",
+          "text": "This pilot initiative will support innovative bachelor's-to-doctorate pathways that enable students to earn both degrees in six years or less while engaging in cutting-edge interdisciplinary research and becoming prepared for research-intensive careers in critical and emerging technologies.",
+          "source_url": "https://www.nsf.gov/news/nsf-launches-accelerated-bachelors-phd-program-fast-track"
+        },
+        {
+          "id": "f-4d8b5c7a61b97c790c80-2",
+          "text": "The program builds on the NSF October 2026 announcement of new initiatives to support the vision outlined in Science: A New Golden Age and NSF Leadership in a New Golden Age of Science , including investments to expand scientific opportunity, accelerate discovery, and develop the next generation of science, technology, engineering, and mathematics talent.",
+          "source_url": "https://www.nsf.gov/news/nsf-launches-accelerated-bachelors-phd-program-fast-track"
+        },
+        {
+          "id": "f-4d8b5c7a61b97c790c80-3",
+          "text": "The program, initially announced as NextGen Workforce in October 2026, reflects NSF's commitment to investing in exceptional students and early-career researchers and creating new pathways that prepare talented Americans to contribute to scientific discovery and technological innovation.",
+          "source_url": "https://www.nsf.gov/news/nsf-launches-accelerated-bachelors-phd-program-fast-track"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "9cfeb959a91265ab4437",
+      "category": "Sport",
+      "title": "Board Appointments to The National Lottery Community Fund",
+      "summary": "The Secretary of State for Digital, Culture, Media & Sport has appointed Dr Kenny Imafidon MBE and Louise Macdonald OBE and extended the terms of Dame Helen Stephenson CBE and Richard Collier-Keywood. Second term extended from 01 January 2028 to 31 December 2028. Richard Collier-Keywood is Executive Chair of Era4 Holdings plc, New Forest Care, Chair of the School for Social Entrepreneurs and Fair4All Finance. He is also a Board Member and Chair of the Finance Committee at the Women of the World Foundation and St George’s House, Windsor Castle, and a Non-Executive Director on the international board of Eversheds Sutherland LLP. Mr Collier-Keywood previously served as Global Vice-Chairman of PwC from 2011 to 2017 and as Managing Partner of PwC UK from 2008 to 2011. He is a barrister and a Fellow of the Institute of Chartered Accountants in England and Wales. Appointed from 11 February 2027 to 10 February 2031.",
+      "why_it_matters": "Sport offers opportunities to learn about teamwork, practice and fair play.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Exeter_Arena_Athletics_Stadium_-_geograph.org.uk_-_1126689.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Sport",
+        "credit": "Jan Baker",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Exeter_Arena_Athletics_Stadium_-_geograph.org.uk_-_1126689.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/board-appointments-to-the-national-lottery-community-fund",
+          "published_at": "2026-12-07T12:00:01Z",
+          "retrieved_at": "2026-12-07T16:21:54.112632Z",
+          "source_title": "Board Appointments to The National Lottery Community Fund",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-9cfeb959a91265ab4437",
+        "f-9cfeb959a91265ab4437-0",
+        "f-9cfeb959a91265ab4437-1",
+        "f-9cfeb959a91265ab4437-2",
+        "f-9cfeb959a91265ab4437-3",
+        "f-9cfeb959a91265ab4437-4",
+        "f-9cfeb959a91265ab4437-5",
+        "f-9cfeb959a91265ab4437-6"
+      ],
+      "facts": [
+        {
+          "id": "f-9cfeb959a91265ab4437",
+          "text": "Board Appointments to The National Lottery Community Fund",
+          "source_url": "https://www.gov.uk/government/news/board-appointments-to-the-national-lottery-community-fund"
+        },
+        {
+          "id": "f-9cfeb959a91265ab4437-0",
+          "text": "The Secretary of State for Digital, Culture, Media & Sport has appointed Dr Kenny Imafidon MBE and Louise Macdonald OBE and extended the terms of Dame Helen Stephenson CBE and Richard Collier-Keywood.",
+          "source_url": "https://www.gov.uk/government/news/board-appointments-to-the-national-lottery-community-fund"
+        },
+        {
+          "id": "f-9cfeb959a91265ab4437-1",
+          "text": "Second term extended from 01 January 2028 to 31 December 2028.",
+          "source_url": "https://www.gov.uk/government/news/board-appointments-to-the-national-lottery-community-fund"
+        },
+        {
+          "id": "f-9cfeb959a91265ab4437-2",
+          "text": "Richard Collier-Keywood is Executive Chair of Era4 Holdings plc, New Forest Care, Chair of the School for Social Entrepreneurs and Fair4All Finance.",
+          "source_url": "https://www.gov.uk/government/news/board-appointments-to-the-national-lottery-community-fund"
+        },
+        {
+          "id": "f-9cfeb959a91265ab4437-3",
+          "text": "He is also a Board Member and Chair of the Finance Committee at the Women of the World Foundation and St George’s House, Windsor Castle, and a Non-Executive Director on the international board of Eversheds Sutherland LLP.",
+          "source_url": "https://www.gov.uk/government/news/board-appointments-to-the-national-lottery-community-fund"
+        },
+        {
+          "id": "f-9cfeb959a91265ab4437-4",
+          "text": "Mr Collier-Keywood previously served as Global Vice-Chairman of PwC from 2011 to 2017 and as Managing Partner of PwC UK from 2008 to 2011.",
+          "source_url": "https://www.gov.uk/government/news/board-appointments-to-the-national-lottery-community-fund"
+        },
+        {
+          "id": "f-9cfeb959a91265ab4437-5",
+          "text": "He is a barrister and a Fellow of the Institute of Chartered Accountants in England and Wales.",
+          "source_url": "https://www.gov.uk/government/news/board-appointments-to-the-national-lottery-community-fund"
+        },
+        {
+          "id": "f-9cfeb959a91265ab4437-6",
+          "text": "Appointed from 11 February 2027 to 10 February 2031.",
+          "source_url": "https://www.gov.uk/government/news/board-appointments-to-the-national-lottery-community-fund"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "7aff6561b16c8817cf3c",
+      "category": "People & Culture",
+      "title": "British Museum Trustee - Society of Antiquaries Appointment",
+      "summary": "The Secretary of State has appointed Professor Robert Bewley as a Trustee of the British Museum for a term of four years, from 2 December 2026 to 1 December 2030, on the nomination of the Society of Antiquaries of London. Professor Bewley is an archaeologist with experience in heritage, landscape archaeology and the protection of cultural heritage. He was Director of the Endangered Archaeology in the Middle East and North Africa project at the University of Oxford from 2015 to 2020. He has been Co-Director of the Aerial Archaeology in Jordan project since 1998 and established the Aerial Archaeology in Oman project in 2018. He has previously held roles at English Heritage, including Regional Director and Head of Survey, the Royal Commission on the Historical Monuments of England, and the Heritage Lottery Fund. He is President of the Prehistoric Society and a former Vice-President of the Society of Antiquaries of London, where he has been a Fellow since 1984.",
+      "why_it_matters": "Learning about different ideas and communities can broaden our understanding.",
+      "word_to_know": {
+        "word": "heritage",
+        "definition": "Things from the past that people value and pass on."
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Thomas_Lawrence_%281769-1830%29_-_Sir_Joseph_Banks_%281743%E2%80%931820%29%2C_President_of_the_Royal_Society%2C_Trustee_of_the_British_Museum_-_Painting.28_-_British_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for People & Culture",
+        "credit": "Thomas Lawrence",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Thomas_Lawrence_(1769-1830)_-_Sir_Joseph_Banks_(1743%E2%80%931820)%2C_President_of_the_Royal_Society%2C_Trustee_of_the_British_Museum_-_Painting.28_-_British_Museum.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Thomas_Lawrence_(1769-1830)_-_Sir_Joseph_Banks_(1743%E2%80%931820)%2C_President_of_the_Royal_Society%2C_Trustee_of_the_British_Museum_-_Painting.28_-_British_Museum.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/british-museum-trustee-society-of-antiquaries-appointment",
+          "published_at": "2026-12-07T12:00:01Z",
+          "retrieved_at": "2026-12-07T16:21:54.112632Z",
+          "source_title": "British Museum Trustee - Society of Antiquaries Appointment",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-7aff6561b16c8817cf3c",
+        "f-7aff6561b16c8817cf3c-0",
+        "f-7aff6561b16c8817cf3c-1",
+        "f-7aff6561b16c8817cf3c-2",
+        "f-7aff6561b16c8817cf3c-3",
+        "f-7aff6561b16c8817cf3c-4",
+        "f-7aff6561b16c8817cf3c-5"
+      ],
+      "facts": [
+        {
+          "id": "f-7aff6561b16c8817cf3c",
+          "text": "British Museum Trustee - Society of Antiquaries Appointment",
+          "source_url": "https://www.gov.uk/government/news/british-museum-trustee-society-of-antiquaries-appointment"
+        },
+        {
+          "id": "f-7aff6561b16c8817cf3c-0",
+          "text": "The Secretary of State has appointed Professor Robert Bewley as a Trustee of the British Museum for a term of four years, from 2 December 2026 to 1 December 2030, on the nomination of the Society of Antiquaries of London.",
+          "source_url": "https://www.gov.uk/government/news/british-museum-trustee-society-of-antiquaries-appointment"
+        },
+        {
+          "id": "f-7aff6561b16c8817cf3c-1",
+          "text": "Professor Bewley is an archaeologist with experience in heritage, landscape archaeology and the protection of cultural heritage.",
+          "source_url": "https://www.gov.uk/government/news/british-museum-trustee-society-of-antiquaries-appointment"
+        },
+        {
+          "id": "f-7aff6561b16c8817cf3c-2",
+          "text": "He was Director of the Endangered Archaeology in the Middle East and North Africa project at the University of Oxford from 2015 to 2020.",
+          "source_url": "https://www.gov.uk/government/news/british-museum-trustee-society-of-antiquaries-appointment"
+        },
+        {
+          "id": "f-7aff6561b16c8817cf3c-3",
+          "text": "He has been Co-Director of the Aerial Archaeology in Jordan project since 1998 and established the Aerial Archaeology in Oman project in 2018.",
+          "source_url": "https://www.gov.uk/government/news/british-museum-trustee-society-of-antiquaries-appointment"
+        },
+        {
+          "id": "f-7aff6561b16c8817cf3c-4",
+          "text": "He has previously held roles at English Heritage, including Regional Director and Head of Survey, the Royal Commission on the Historical Monuments of England, and the Heritage Lottery Fund.",
+          "source_url": "https://www.gov.uk/government/news/british-museum-trustee-society-of-antiquaries-appointment"
+        },
+        {
+          "id": "f-7aff6561b16c8817cf3c-5",
+          "text": "He is President of the Prehistoric Society and a former Vice-President of the Society of Antiquaries of London, where he has been a Fellow since 1984.",
+          "source_url": "https://www.gov.uk/government/news/british-museum-trustee-society-of-antiquaries-appointment"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [
+    {
+      "id": "q-cf0cb3b79536028db3ae",
+      "question": "Complete the headline you read: “____ launches review of building safety system”",
+      "choices": [
+        "Accelerated",
+        "Africa",
+        "Government"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Government launches review of building safety system”.",
+      "story_id": "cf0cb3b79536028db3ae",
+      "fact_id": "f-cf0cb3b79536028db3ae"
+    },
+    {
+      "id": "q-6373b6cc35667d4af44b",
+      "question": "Complete the headline you read: “Capital flows while people are sidelined in China–Africa ____”",
+      "choices": [
+        "America",
+        "cooperation",
+        "Accelerated"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Capital flows while people are sidelined in China–Africa cooperation”.",
+      "story_id": "6373b6cc35667d4af44b",
+      "fact_id": "f-6373b6cc35667d4af44b"
+    },
+    {
+      "id": "q-4d8b5c7a61b97c790c80",
+      "question": "Complete the headline you read: “NSF launches ____ Bachelor's to PhD program to fast-track the development of America's advanced STEM talent”",
+      "choices": [
+        "Antiquaries",
+        "Africa",
+        "Accelerated"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent”.",
+      "story_id": "4d8b5c7a61b97c790c80",
+      "fact_id": "f-4d8b5c7a61b97c790c80"
+    },
+    {
+      "id": "q-9cfeb959a91265ab4437",
+      "question": "Complete the headline you read: “Board ____ to The National Lottery Community Fund”",
+      "choices": [
+        "Accelerated",
+        "Appointments",
+        "Africa"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Board Appointments to The National Lottery Community Fund”.",
+      "story_id": "9cfeb959a91265ab4437",
+      "fact_id": "f-9cfeb959a91265ab4437"
+    },
+    {
+      "id": "q-7aff6561b16c8817cf3c",
+      "question": "Complete the headline you read: “British Museum Trustee - Society of ____ Appointment”",
+      "choices": [
+        "Antiquaries",
+        "Africa",
+        "Accelerated"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “British Museum Trustee - Society of Antiquaries Appointment”.",
+      "story_id": "7aff6561b16c8817cf3c",
+      "fact_id": "f-7aff6561b16c8817cf3c"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
