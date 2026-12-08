@@ -1,0 +1,472 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-08-en-GB",
+  "edition_date": "2026-12-08",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-08T16:19:57.800235Z",
+  "mode": "full",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 6,
+  "stories": [
+    {
+      "id": "2ed5189091b5d6c3d77f",
+      "category": "UK",
+      "title": "Immigration and Housing – Licensed fee uplift",
+      "summary": "Fees for civil legal aid providers in housing and debt and immigration and asylum cases will rise from 18 January 2027. Fees for civil legal aid providers in housing and debt (“housing”), and immigration and asylum (“immigration”) cases will rise from 18 January 2027. Legal aid providers will receive higher fees for licensed work in housing and immigration, completing the Government’s £20 million investment. Preparation and attendance fees for housing and immigration licensed work will rise to a minimum hourly rate of: Where this would not raise a fee by at least 10%, the fee will go up by 10% instead. Overall, spending on housing legal aid is expected to rise by around 25%, and spending on immigration legal aid is expected to rise by around 29%. The Statutory Instrument (SI) will take effect on 18 January and the uplifts will apply prospectively The increases follow the government’s earlier uplift to controlled work fees.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Countryside_View_-_geograph.org.uk_-_55826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Donald Bain",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_View_-_geograph.org.uk_-_55826.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/immigration-and-housing-licensed-fee-uplift",
+          "published_at": "2026-12-08T16:09:17Z",
+          "retrieved_at": "2026-12-08T16:19:57.800235Z",
+          "source_title": "Immigration and Housing – Licensed fee uplift",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-2ed5189091b5d6c3d77f",
+        "f-2ed5189091b5d6c3d77f-0",
+        "f-2ed5189091b5d6c3d77f-1",
+        "f-2ed5189091b5d6c3d77f-2",
+        "f-2ed5189091b5d6c3d77f-3",
+        "f-2ed5189091b5d6c3d77f-4",
+        "f-2ed5189091b5d6c3d77f-5"
+      ],
+      "facts": [
+        {
+          "id": "f-2ed5189091b5d6c3d77f",
+          "text": "Immigration and Housing – Licensed fee uplift",
+          "source_url": "https://www.gov.uk/government/news/immigration-and-housing-licensed-fee-uplift"
+        },
+        {
+          "id": "f-2ed5189091b5d6c3d77f-0",
+          "text": "Fees for civil legal aid providers in housing and debt and immigration and asylum cases will rise from 18 January 2027.",
+          "source_url": "https://www.gov.uk/government/news/immigration-and-housing-licensed-fee-uplift"
+        },
+        {
+          "id": "f-2ed5189091b5d6c3d77f-1",
+          "text": "Fees for civil legal aid providers in housing and debt (“housing”), and immigration and asylum (“immigration”) cases will rise from 18 January 2027.",
+          "source_url": "https://www.gov.uk/government/news/immigration-and-housing-licensed-fee-uplift"
+        },
+        {
+          "id": "f-2ed5189091b5d6c3d77f-2",
+          "text": "Legal aid providers will receive higher fees for licensed work in housing and immigration, completing the Government’s £20 million investment.",
+          "source_url": "https://www.gov.uk/government/news/immigration-and-housing-licensed-fee-uplift"
+        },
+        {
+          "id": "f-2ed5189091b5d6c3d77f-3",
+          "text": "Preparation and attendance fees for housing and immigration licensed work will rise to a minimum hourly rate of: Where this would not raise a fee by at least 10%, the fee will go up by 10% instead.",
+          "source_url": "https://www.gov.uk/government/news/immigration-and-housing-licensed-fee-uplift"
+        },
+        {
+          "id": "f-2ed5189091b5d6c3d77f-4",
+          "text": "Overall, spending on housing legal aid is expected to rise by around 25%, and spending on immigration legal aid is expected to rise by around 29%.",
+          "source_url": "https://www.gov.uk/government/news/immigration-and-housing-licensed-fee-uplift"
+        },
+        {
+          "id": "f-2ed5189091b5d6c3d77f-5",
+          "text": "The Statutory Instrument (SI) will take effect on 18 January and the uplifts will apply prospectively The increases follow the government’s earlier uplift to controlled work fees.",
+          "source_url": "https://www.gov.uk/government/news/immigration-and-housing-licensed-fee-uplift"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "652965ad9bc589fbf7c6",
+      "category": "World",
+      "title": "Bahrain’s Nabeel Rajab: Milestones in a remarkable human rights career and a transnational legacy",
+      "summary": "The career of prominent Bahraini human rights defender Nabeel Rajab is one of the richest in the world, spanning more than three decades and continuing until he died in exile in Istanbul, Turkey, on November 17 at the age of 62. Born in Bahrain in 1964, Nabeel Ahmed Abdulrasool Rajab began his human rights activism in the late 1980s and 1990s. In September 2000, he co-founded the Bahrain Human Rights Society . He also co-founded the Bahrain Center for Human Rights (BCHR) with prominent human rights defender Abdulhadi Al-Khawaja in June 2002. He served as deputy secretary-general of the International Federation for Human Rights (FIDH) and was a member of the Middle East and North Africa Advisory Committee of Human Rights Watch (HRW) . He also founded the Migrant Workers Protection Society in 2003. In October 2009, he was elected president of the Caram Asia Network, which focused on the rights of migrant workers.",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": {
+        "word": "federation",
+        "definition": "A group of states joined under a shared system of government."
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for World",
+        "credit": "Sam Hood",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/08/bahrains-nabeel-rajab-milestones-in-a-remarkable-human-rights-career-and-a-transnational-legacy",
+          "published_at": "2026-12-08T15:16:13Z",
+          "retrieved_at": "2026-12-08T16:19:57.800235Z",
+          "source_title": "Bahrain’s Nabeel Rajab: Milestones in a remarkable human rights career and a transnational legacy",
+          "event_date": null,
+          "author": "Khalid Ibrahim",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-652965ad9bc589fbf7c6",
+        "f-652965ad9bc589fbf7c6-0",
+        "f-652965ad9bc589fbf7c6-1",
+        "f-652965ad9bc589fbf7c6-2",
+        "f-652965ad9bc589fbf7c6-3",
+        "f-652965ad9bc589fbf7c6-4",
+        "f-652965ad9bc589fbf7c6-5",
+        "f-652965ad9bc589fbf7c6-6"
+      ],
+      "facts": [
+        {
+          "id": "f-652965ad9bc589fbf7c6",
+          "text": "Bahrain’s Nabeel Rajab: Milestones in a remarkable human rights career and a transnational legacy",
+          "source_url": "https://globalvoices.org/2026/12/08/bahrains-nabeel-rajab-milestones-in-a-remarkable-human-rights-career-and-a-transnational-legacy"
+        },
+        {
+          "id": "f-652965ad9bc589fbf7c6-0",
+          "text": "The career of prominent Bahraini human rights defender Nabeel Rajab is one of the richest in the world, spanning more than three decades and continuing until he died in exile in Istanbul, Turkey, on November 17 at the age of 62.",
+          "source_url": "https://globalvoices.org/2026/12/08/bahrains-nabeel-rajab-milestones-in-a-remarkable-human-rights-career-and-a-transnational-legacy"
+        },
+        {
+          "id": "f-652965ad9bc589fbf7c6-1",
+          "text": "Born in Bahrain in 1964, Nabeel Ahmed Abdulrasool Rajab began his human rights activism in the late 1980s and 1990s.",
+          "source_url": "https://globalvoices.org/2026/12/08/bahrains-nabeel-rajab-milestones-in-a-remarkable-human-rights-career-and-a-transnational-legacy"
+        },
+        {
+          "id": "f-652965ad9bc589fbf7c6-2",
+          "text": "In September 2000, he co-founded the Bahrain Human Rights Society .",
+          "source_url": "https://globalvoices.org/2026/12/08/bahrains-nabeel-rajab-milestones-in-a-remarkable-human-rights-career-and-a-transnational-legacy"
+        },
+        {
+          "id": "f-652965ad9bc589fbf7c6-3",
+          "text": "He also co-founded the Bahrain Center for Human Rights (BCHR) with prominent human rights defender Abdulhadi Al-Khawaja in June 2002.",
+          "source_url": "https://globalvoices.org/2026/12/08/bahrains-nabeel-rajab-milestones-in-a-remarkable-human-rights-career-and-a-transnational-legacy"
+        },
+        {
+          "id": "f-652965ad9bc589fbf7c6-4",
+          "text": "He served as deputy secretary-general of the International Federation for Human Rights (FIDH) and was a member of the Middle East and North Africa Advisory Committee of Human Rights Watch (HRW) .",
+          "source_url": "https://globalvoices.org/2026/12/08/bahrains-nabeel-rajab-milestones-in-a-remarkable-human-rights-career-and-a-transnational-legacy"
+        },
+        {
+          "id": "f-652965ad9bc589fbf7c6-5",
+          "text": "He also founded the Migrant Workers Protection Society in 2003.",
+          "source_url": "https://globalvoices.org/2026/12/08/bahrains-nabeel-rajab-milestones-in-a-remarkable-human-rights-career-and-a-transnational-legacy"
+        },
+        {
+          "id": "f-652965ad9bc589fbf7c6-6",
+          "text": "In October 2009, he was elected president of the Caram Asia Network, which focused on the rights of migrant workers.",
+          "source_url": "https://globalvoices.org/2026/12/08/bahrains-nabeel-rajab-milestones-in-a-remarkable-human-rights-career-and-a-transnational-legacy"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "a9226c072f5ac954780d",
+      "category": "Science & Tech",
+      "title": "NSF launches Quantum+X Grand Research Challenge, a $33M national competition to put quantum computing to work",
+      "summary": "The U.S. National Science Foundation today launched the Quantum+X Grand Research Challenge, a three-year, $33 million national prize competition designed to close the large gap between rapidly advancing quantum computing hardware and the algorithms and applications needed to make that hardware useful. Quantum computers have the potential to execute calculations and model complex systems that are impractical or effectively unsolvable with classical computing. While quantum hardware has advanced significantly in recent years, new types of algorithms are needed to make future quantum computers useful for practical applications. Quantum+X is built to accelerate that work — starting with high-value use cases in three sectors: energy, biotechnology, and financial services and payments. Quantum+X is part of the NSF Project Triad initiative , which seeks to demonstrate capabilities beyond any current technology by unifying quantum computers, sensors, and networks in a single operational system.",
+      "why_it_matters": "Science news is a chance to ask what the evidence shows and what is still being studied.",
+      "word_to_know": {
+        "word": "algorithm",
+        "definition": "A set of steps for solving a problem or doing a task."
+      },
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "US National Science Foundation",
+          "url": "https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national",
+          "published_at": "2026-12-08T16:00:06Z",
+          "retrieved_at": "2026-12-08T16:19:57.800235Z",
+          "source_title": "NSF launches Quantum+X Grand Research Challenge, a $33M national competition to put quantum computing to work",
+          "event_date": null,
+          "author": "NSF",
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-a9226c072f5ac954780d",
+        "f-a9226c072f5ac954780d-0",
+        "f-a9226c072f5ac954780d-1",
+        "f-a9226c072f5ac954780d-2",
+        "f-a9226c072f5ac954780d-3",
+        "f-a9226c072f5ac954780d-4"
+      ],
+      "facts": [
+        {
+          "id": "f-a9226c072f5ac954780d",
+          "text": "NSF launches Quantum+X Grand Research Challenge, a $33M national competition to put quantum computing to work",
+          "source_url": "https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national"
+        },
+        {
+          "id": "f-a9226c072f5ac954780d-0",
+          "text": "The U.S. National Science Foundation today launched the Quantum+X Grand Research Challenge, a three-year, $33 million national prize competition designed to close the large gap between rapidly advancing quantum computing hardware and the algorithms and applications needed to make that hardware useful.",
+          "source_url": "https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national"
+        },
+        {
+          "id": "f-a9226c072f5ac954780d-1",
+          "text": "Quantum computers have the potential to execute calculations and model complex systems that are impractical or effectively unsolvable with classical computing.",
+          "source_url": "https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national"
+        },
+        {
+          "id": "f-a9226c072f5ac954780d-2",
+          "text": "While quantum hardware has advanced significantly in recent years, new types of algorithms are needed to make future quantum computers useful for practical applications.",
+          "source_url": "https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national"
+        },
+        {
+          "id": "f-a9226c072f5ac954780d-3",
+          "text": "Quantum+X is built to accelerate that work — starting with high-value use cases in three sectors: energy, biotechnology, and financial services and payments.",
+          "source_url": "https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national"
+        },
+        {
+          "id": "f-a9226c072f5ac954780d-4",
+          "text": "Quantum+X is part of the NSF Project Triad initiative , which seeks to demonstrate capabilities beyond any current technology by unifying quantum computers, sensors, and networks in a single operational system.",
+          "source_url": "https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "21e63cb292383cb272f9",
+      "category": "Sport",
+      "title": "Lisa Nandy's statement on social media regulations to raise the age of social media access to 16",
+      "summary": "Secretary of State for Digital, Culture, Media and Sport Lisa Nandy's oral statement to the House of Commons on Tuesday 8th December. With permission, Mr Speaker, I would like to make a statement on the next steps this government is taking to protect children online. Today marks a turning point in how this country approaches the digital world, and how we uphold a simple, foundational truth: every child in Britain deserves the chance to grow up safe, confident, and rooted in a community that has their back. Our online spaces are not a separate realm. They are part of our public life. They are where children across this country go to learn, build friendships, ignite their creativity and discover what they are capable of.",
+      "why_it_matters": "Sport offers opportunities to learn about teamwork, practice and fair play.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Exeter_Arena_Athletics_Stadium_-_geograph.org.uk_-_1126689.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Sport",
+        "credit": "Jan Baker",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Exeter_Arena_Athletics_Stadium_-_geograph.org.uk_-_1126689.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/speeches/lisa-nandys-statement-on-social-media-regulations-to-raise-the-age-of-social-media-access-to-16",
+          "published_at": "2026-12-08T15:24:26Z",
+          "retrieved_at": "2026-12-08T16:19:57.800235Z",
+          "source_title": "Lisa Nandy's statement on social media regulations to raise the age of social media access to 16",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-21e63cb292383cb272f9",
+        "f-21e63cb292383cb272f9-0",
+        "f-21e63cb292383cb272f9-1",
+        "f-21e63cb292383cb272f9-2",
+        "f-21e63cb292383cb272f9-3",
+        "f-21e63cb292383cb272f9-4",
+        "f-21e63cb292383cb272f9-5"
+      ],
+      "facts": [
+        {
+          "id": "f-21e63cb292383cb272f9",
+          "text": "Lisa Nandy's statement on social media regulations to raise the age of social media access to 16",
+          "source_url": "https://www.gov.uk/government/speeches/lisa-nandys-statement-on-social-media-regulations-to-raise-the-age-of-social-media-access-to-16"
+        },
+        {
+          "id": "f-21e63cb292383cb272f9-0",
+          "text": "Secretary of State for Digital, Culture, Media and Sport Lisa Nandy's oral statement to the House of Commons on Tuesday 8th December.",
+          "source_url": "https://www.gov.uk/government/speeches/lisa-nandys-statement-on-social-media-regulations-to-raise-the-age-of-social-media-access-to-16"
+        },
+        {
+          "id": "f-21e63cb292383cb272f9-1",
+          "text": "With permission, Mr Speaker, I would like to make a statement on the next steps this government is taking to protect children online.",
+          "source_url": "https://www.gov.uk/government/speeches/lisa-nandys-statement-on-social-media-regulations-to-raise-the-age-of-social-media-access-to-16"
+        },
+        {
+          "id": "f-21e63cb292383cb272f9-2",
+          "text": "Today marks a turning point in how this country approaches the digital world, and how we uphold a simple, foundational truth: every child in Britain deserves the chance to grow up safe, confident, and rooted in a community that has their back.",
+          "source_url": "https://www.gov.uk/government/speeches/lisa-nandys-statement-on-social-media-regulations-to-raise-the-age-of-social-media-access-to-16"
+        },
+        {
+          "id": "f-21e63cb292383cb272f9-3",
+          "text": "Our online spaces are not a separate realm.",
+          "source_url": "https://www.gov.uk/government/speeches/lisa-nandys-statement-on-social-media-regulations-to-raise-the-age-of-social-media-access-to-16"
+        },
+        {
+          "id": "f-21e63cb292383cb272f9-4",
+          "text": "They are part of our public life.",
+          "source_url": "https://www.gov.uk/government/speeches/lisa-nandys-statement-on-social-media-regulations-to-raise-the-age-of-social-media-access-to-16"
+        },
+        {
+          "id": "f-21e63cb292383cb272f9-5",
+          "text": "They are where children across this country go to learn, build friendships, ignite their creativity and discover what they are capable of.",
+          "source_url": "https://www.gov.uk/government/speeches/lisa-nandys-statement-on-social-media-regulations-to-raise-the-age-of-social-media-access-to-16"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "3d7f0c56ef61b2ca57c8",
+      "category": "World",
+      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
+      "summary": "Screenshot: The West Report YouTube video – Australia’s Digital Duty of Care Laws: ‘Censorship or Safety?’ After months of negotiations with the Greens Party, the Australian Labor government has passed a digital duty of care bill that makes global tech companies legally responsible for safeguarding users. However, the bill is drawing controversy and criticism from US observers and Australian conservatives. Greens leader David Shoebridge, one of the key figures pushing the bill forward, explained why he was advocating for the bill and shed some light on the US response. “If you sell a car in Australia, if you sell cornflakes in Australia, you have to make sure that the product is safe, that it doesn’t cause serious harm. Some social media personalities, such as TikTok user Nick Slater, a content creator with over 200,000 followers, voiced concerns about potential state interference on their feeds: The Trump administration was also unimpressed with the legislation.",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/08/australias-digital-duty-of-care-laws-censorship-or-safety",
+          "published_at": "2026-12-08T00:00:00Z",
+          "retrieved_at": "2026-12-08T16:19:57.800235Z",
+          "source_title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
+          "event_date": null,
+          "author": "Kevin Rennie",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-3d7f0c56ef61b2ca57c8",
+        "f-3d7f0c56ef61b2ca57c8-0",
+        "f-3d7f0c56ef61b2ca57c8-1",
+        "f-3d7f0c56ef61b2ca57c8-2",
+        "f-3d7f0c56ef61b2ca57c8-3",
+        "f-3d7f0c56ef61b2ca57c8-4"
+      ],
+      "facts": [
+        {
+          "id": "f-3d7f0c56ef61b2ca57c8",
+          "text": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
+          "source_url": "https://globalvoices.org/2026/12/08/australias-digital-duty-of-care-laws-censorship-or-safety"
+        },
+        {
+          "id": "f-3d7f0c56ef61b2ca57c8-0",
+          "text": "Screenshot: The West Report YouTube video – Australia’s Digital Duty of Care Laws: ‘Censorship or Safety?’ After months of negotiations with the Greens Party, the Australian Labor government has passed a digital duty of care bill that makes global tech companies legally responsible for safeguarding users.",
+          "source_url": "https://globalvoices.org/2026/12/08/australias-digital-duty-of-care-laws-censorship-or-safety"
+        },
+        {
+          "id": "f-3d7f0c56ef61b2ca57c8-1",
+          "text": "However, the bill is drawing controversy and criticism from US observers and Australian conservatives.",
+          "source_url": "https://globalvoices.org/2026/12/08/australias-digital-duty-of-care-laws-censorship-or-safety"
+        },
+        {
+          "id": "f-3d7f0c56ef61b2ca57c8-2",
+          "text": "Greens leader David Shoebridge, one of the key figures pushing the bill forward, explained why he was advocating for the bill and shed some light on the US response.",
+          "source_url": "https://globalvoices.org/2026/12/08/australias-digital-duty-of-care-laws-censorship-or-safety"
+        },
+        {
+          "id": "f-3d7f0c56ef61b2ca57c8-3",
+          "text": "“If you sell a car in Australia, if you sell cornflakes in Australia, you have to make sure that the product is safe, that it doesn’t cause serious harm.",
+          "source_url": "https://globalvoices.org/2026/12/08/australias-digital-duty-of-care-laws-censorship-or-safety"
+        },
+        {
+          "id": "f-3d7f0c56ef61b2ca57c8-4",
+          "text": "Some social media personalities, such as TikTok user Nick Slater, a content creator with over 200,000 followers, voiced concerns about potential state interference on their feeds: The Trump administration was also unimpressed with the legislation.",
+          "source_url": "https://globalvoices.org/2026/12/08/australias-digital-duty-of-care-laws-censorship-or-safety"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [
+    {
+      "id": "q-2ed5189091b5d6c3d77f",
+      "question": "Complete the headline you read: “____ and Housing – Licensed fee uplift”",
+      "choices": [
+        "Australia",
+        "Immigration",
+        "Bahrain"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Immigration and Housing – Licensed fee uplift”.",
+      "story_id": "2ed5189091b5d6c3d77f",
+      "fact_id": "f-2ed5189091b5d6c3d77f"
+    },
+    {
+      "id": "q-652965ad9bc589fbf7c6",
+      "question": "Complete the headline you read: “Bahrain’s Nabeel Rajab: Milestones in a remarkable human rights career and a ____ legacy”",
+      "choices": [
+        "Australia",
+        "transnational",
+        "Censorship"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Bahrain’s Nabeel Rajab: Milestones in a remarkable human rights career and a transnational legacy”.",
+      "story_id": "652965ad9bc589fbf7c6",
+      "fact_id": "f-652965ad9bc589fbf7c6"
+    },
+    {
+      "id": "q-a9226c072f5ac954780d",
+      "question": "Complete the headline you read: “NSF launches Quantum+X Grand Research Challenge, a $33M national ____ to put quantum computing to work”",
+      "choices": [
+        "competition",
+        "Australia",
+        "Bahrain"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “NSF launches Quantum+X Grand Research Challenge, a $33M national competition to put quantum computing to work”.",
+      "story_id": "a9226c072f5ac954780d",
+      "fact_id": "f-a9226c072f5ac954780d"
+    },
+    {
+      "id": "q-21e63cb292383cb272f9",
+      "question": "Complete the headline you read: “Lisa Nandy's statement on social media ____ to raise the age of social media access to 16”",
+      "choices": [
+        "Australia",
+        "Bahrain",
+        "regulations"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Lisa Nandy's statement on social media regulations to raise the age of social media access to 16”.",
+      "story_id": "21e63cb292383cb272f9",
+      "fact_id": "f-21e63cb292383cb272f9"
+    },
+    {
+      "id": "q-3d7f0c56ef61b2ca57c8",
+      "question": "Complete the headline you read: “Australia’s digital duty of care laws: ‘____ or safety?’”",
+      "choices": [
+        "Bahrain",
+        "Censorship",
+        "Challenge"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Australia’s digital duty of care laws: ‘Censorship or safety?’”.",
+      "story_id": "3d7f0c56ef61b2ca57c8",
+      "fact_id": "f-3d7f0c56ef61b2ca57c8"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
