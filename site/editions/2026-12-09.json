@@ -1,0 +1,503 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-09-en-GB",
+  "edition_date": "2026-12-09",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-09T16:55:32.322855Z",
+  "mode": "full",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 6,
+  "stories": [
+    {
+      "id": "7c48927ca439b8ba86cb",
+      "category": "UK",
+      "title": "How to submit applications and complaints to the CAC",
+      "summary": "We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional cookies. You can change your cookie settings at any time. You have rejected additional cookies. To help us improve GOV.UK, we’d like to know more about your visit today. Please fill in this survey (opens in a new tab ) .",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Countryside_View_-_geograph.org.uk_-_55826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Donald Bain",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_View_-_geograph.org.uk_-_55826.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/applications-and-complaints",
+          "published_at": "2026-12-09T16:31:48Z",
+          "retrieved_at": "2026-12-09T16:55:32.322855Z",
+          "source_title": "How to submit applications and complaints to the CAC",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-7c48927ca439b8ba86cb",
+        "f-7c48927ca439b8ba86cb-0",
+        "f-7c48927ca439b8ba86cb-1",
+        "f-7c48927ca439b8ba86cb-2",
+        "f-7c48927ca439b8ba86cb-3",
+        "f-7c48927ca439b8ba86cb-4",
+        "f-7c48927ca439b8ba86cb-5",
+        "f-7c48927ca439b8ba86cb-6",
+        "f-7c48927ca439b8ba86cb-7"
+      ],
+      "facts": [
+        {
+          "id": "f-7c48927ca439b8ba86cb",
+          "text": "How to submit applications and complaints to the CAC",
+          "source_url": "https://www.gov.uk/government/news/applications-and-complaints"
+        },
+        {
+          "id": "f-7c48927ca439b8ba86cb-0",
+          "text": "We use some essential cookies to make this website work.",
+          "source_url": "https://www.gov.uk/government/news/applications-and-complaints"
+        },
+        {
+          "id": "f-7c48927ca439b8ba86cb-1",
+          "text": "We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services.",
+          "source_url": "https://www.gov.uk/government/news/applications-and-complaints"
+        },
+        {
+          "id": "f-7c48927ca439b8ba86cb-2",
+          "text": "We also use cookies set by other sites to help us deliver content from their services.",
+          "source_url": "https://www.gov.uk/government/news/applications-and-complaints"
+        },
+        {
+          "id": "f-7c48927ca439b8ba86cb-3",
+          "text": "You have accepted additional cookies.",
+          "source_url": "https://www.gov.uk/government/news/applications-and-complaints"
+        },
+        {
+          "id": "f-7c48927ca439b8ba86cb-4",
+          "text": "You can change your cookie settings at any time.",
+          "source_url": "https://www.gov.uk/government/news/applications-and-complaints"
+        },
+        {
+          "id": "f-7c48927ca439b8ba86cb-5",
+          "text": "You have rejected additional cookies.",
+          "source_url": "https://www.gov.uk/government/news/applications-and-complaints"
+        },
+        {
+          "id": "f-7c48927ca439b8ba86cb-6",
+          "text": "To help us improve GOV.UK, we’d like to know more about your visit today.",
+          "source_url": "https://www.gov.uk/government/news/applications-and-complaints"
+        },
+        {
+          "id": "f-7c48927ca439b8ba86cb-7",
+          "text": "Please fill in this survey (opens in a new tab ) .",
+          "source_url": "https://www.gov.uk/government/news/applications-and-complaints"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "7388896f93bcf915e139",
+      "category": "World",
+      "title": "Our shores, our stories: Caribbean people’s right to land, sea, knowledge and their own futures",
+      "summary": "A fisherman pulls his pirogue onto the shore of Jamaica’s Blue lagoon in Portland. What does it mean to reclaim generations of relationships with an island’s shores, only to find yourself increasingly unable to reach them? This question stayed with me after watching Beach Inna Bondage: The Fight for Jamaica’s Coastline . For many of us across the Caribbean, the beach is where we first learned to swim, where we gathered with family and friends, where we worked, worshipped, grieved, and found enjoyment being in community. What is being taken away when people are denied access is not merely a recreational facility. It is part of the world we have made together. The documentary, directed by Dutch filmmakers Emiel Martens and Elsie Vermeer in collaboration with the Jamaica Beach Birthright Environmental Movement (JaBBEM) and Grammy-winning Jamaican reggae artist Keznamdi , is a meaningful contribution to this ongoing struggle in Jamaica and across the Caribbean.",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for World",
+        "credit": "Sam Hood",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/09/our-shores-our-stories-caribbean-peoples-right-to-land-sea-knowledge-and-their-own-futures",
+          "published_at": "2026-12-09T14:25:47Z",
+          "retrieved_at": "2026-12-09T16:55:32.322855Z",
+          "source_title": "Our shores, our stories: Caribbean people’s right to land, sea, knowledge and their own futures",
+          "event_date": null,
+          "author": "Guest Contributor",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-7388896f93bcf915e139",
+        "f-7388896f93bcf915e139-0",
+        "f-7388896f93bcf915e139-1",
+        "f-7388896f93bcf915e139-2",
+        "f-7388896f93bcf915e139-3",
+        "f-7388896f93bcf915e139-4",
+        "f-7388896f93bcf915e139-5",
+        "f-7388896f93bcf915e139-6"
+      ],
+      "facts": [
+        {
+          "id": "f-7388896f93bcf915e139",
+          "text": "Our shores, our stories: Caribbean people’s right to land, sea, knowledge and their own futures",
+          "source_url": "https://globalvoices.org/2026/12/09/our-shores-our-stories-caribbean-peoples-right-to-land-sea-knowledge-and-their-own-futures"
+        },
+        {
+          "id": "f-7388896f93bcf915e139-0",
+          "text": "A fisherman pulls his pirogue onto the shore of Jamaica’s Blue lagoon in Portland.",
+          "source_url": "https://globalvoices.org/2026/12/09/our-shores-our-stories-caribbean-peoples-right-to-land-sea-knowledge-and-their-own-futures"
+        },
+        {
+          "id": "f-7388896f93bcf915e139-1",
+          "text": "What does it mean to reclaim generations of relationships with an island’s shores, only to find yourself increasingly unable to reach them?",
+          "source_url": "https://globalvoices.org/2026/12/09/our-shores-our-stories-caribbean-peoples-right-to-land-sea-knowledge-and-their-own-futures"
+        },
+        {
+          "id": "f-7388896f93bcf915e139-2",
+          "text": "This question stayed with me after watching Beach Inna Bondage: The Fight for Jamaica’s Coastline .",
+          "source_url": "https://globalvoices.org/2026/12/09/our-shores-our-stories-caribbean-peoples-right-to-land-sea-knowledge-and-their-own-futures"
+        },
+        {
+          "id": "f-7388896f93bcf915e139-3",
+          "text": "For many of us across the Caribbean, the beach is where we first learned to swim, where we gathered with family and friends, where we worked, worshipped, grieved, and found enjoyment being in community.",
+          "source_url": "https://globalvoices.org/2026/12/09/our-shores-our-stories-caribbean-peoples-right-to-land-sea-knowledge-and-their-own-futures"
+        },
+        {
+          "id": "f-7388896f93bcf915e139-4",
+          "text": "What is being taken away when people are denied access is not merely a recreational facility.",
+          "source_url": "https://globalvoices.org/2026/12/09/our-shores-our-stories-caribbean-peoples-right-to-land-sea-knowledge-and-their-own-futures"
+        },
+        {
+          "id": "f-7388896f93bcf915e139-5",
+          "text": "It is part of the world we have made together.",
+          "source_url": "https://globalvoices.org/2026/12/09/our-shores-our-stories-caribbean-peoples-right-to-land-sea-knowledge-and-their-own-futures"
+        },
+        {
+          "id": "f-7388896f93bcf915e139-6",
+          "text": "The documentary, directed by Dutch filmmakers Emiel Martens and Elsie Vermeer in collaboration with the Jamaica Beach Birthright Environmental Movement (JaBBEM) and Grammy-winning Jamaican reggae artist Keznamdi , is a meaningful contribution to this ongoing struggle in Jamaica and across the Caribbean.",
+          "source_url": "https://globalvoices.org/2026/12/09/our-shores-our-stories-caribbean-peoples-right-to-land-sea-knowledge-and-their-own-futures"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "6e89715455dfb8bb3ac5",
+      "category": "Science & Tech",
+      "title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
+      "summary": "NASA’s EXCITE (EXoplanet Climate Infrared TElescope) scientific balloon mission has completed preparations for a multiday flight from Antarctica to study the atmospheres of exoplanets, or worlds beyond our solar system. It will launch during NASA’s austral summer 2026-2027 Antarctica Long-Duration Balloon campaign , near McMurdo Station, which is operated by the National Science Foundation . “The EXCITE mission is designed to watch a planet the entire time it orbits its star,” said Peter Nagler, EXCITE’s principal investigator at NASA’s Goddard Space Flight Center in Greenbelt, Maryland. “The infrared data it collects can help us construct a three-dimensional picture of the world’s temperature and atmosphere. The EXCITE payload will observe how heat is distributed across a planet, from the scalding dayside to the relatively cooler nightside. It also will determine how molecules in a world’s atmosphere absorb and emit light over the entire orbit, a process called phase-resolved spectroscopy .",
+      "why_it_matters": "Science news is a chance to ask what the evidence shows and what is still being studied.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight",
+          "published_at": "2026-12-09T15:37:07Z",
+          "retrieved_at": "2026-12-09T16:55:32.322855Z",
+          "source_title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
+          "event_date": null,
+          "author": null,
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-6e89715455dfb8bb3ac5",
+        "f-6e89715455dfb8bb3ac5-0",
+        "f-6e89715455dfb8bb3ac5-1",
+        "f-6e89715455dfb8bb3ac5-2",
+        "f-6e89715455dfb8bb3ac5-3",
+        "f-6e89715455dfb8bb3ac5-4",
+        "f-6e89715455dfb8bb3ac5-5"
+      ],
+      "facts": [
+        {
+          "id": "f-6e89715455dfb8bb3ac5",
+          "text": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
+          "source_url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight"
+        },
+        {
+          "id": "f-6e89715455dfb8bb3ac5-0",
+          "text": "NASA’s EXCITE (EXoplanet Climate Infrared TElescope) scientific balloon mission has completed preparations for a multiday flight from Antarctica to study the atmospheres of exoplanets, or worlds beyond our solar system.",
+          "source_url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight"
+        },
+        {
+          "id": "f-6e89715455dfb8bb3ac5-1",
+          "text": "It will launch during NASA’s austral summer 2026-2027 Antarctica Long-Duration Balloon campaign , near McMurdo Station, which is operated by the National Science Foundation .",
+          "source_url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight"
+        },
+        {
+          "id": "f-6e89715455dfb8bb3ac5-2",
+          "text": "“The EXCITE mission is designed to watch a planet the entire time it orbits its star,” said Peter Nagler, EXCITE’s principal investigator at NASA’s Goddard Space Flight Center in Greenbelt, Maryland.",
+          "source_url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight"
+        },
+        {
+          "id": "f-6e89715455dfb8bb3ac5-3",
+          "text": "“The infrared data it collects can help us construct a three-dimensional picture of the world’s temperature and atmosphere.",
+          "source_url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight"
+        },
+        {
+          "id": "f-6e89715455dfb8bb3ac5-4",
+          "text": "The EXCITE payload will observe how heat is distributed across a planet, from the scalding dayside to the relatively cooler nightside.",
+          "source_url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight"
+        },
+        {
+          "id": "f-6e89715455dfb8bb3ac5-5",
+          "text": "It also will determine how molecules in a world’s atmosphere absorb and emit light over the entire orbit, a process called phase-resolved spectroscopy .",
+          "source_url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "478a57572d1d26e8ceee",
+      "category": "Environment",
+      "title": "CNC and Thames Valley Police join forces in Harwell Exercise",
+      "summary": "The CNC and Thames Valley Police have tested their joint response for the final time in an exercise at Nuclear Restoration Services’ Harwell site. An officer responding during the Regulator Evaluated Demonstration Exercise. Officers from Civil Nuclear Constabulary’s ( CNC ’s) Harwell Operational Policing Unit also worked with personnel from other emergency service agencies to successfully complete the complex exercise, codenamed Operation Dreadnought, at the former atomic energy research site near Didcot. The nuclear licensed site went into lockdown as police, paramedics and military bomb disposal officers responded to simulated threats. It was the site’s final Regulator Evaluated Demonstration Exercise ( REDE ) before it is fully decommissioned next year. Planned by the exercise team at Nuclear Restoration Services ( NRS ), each development of the scenario ensured every aspect of their emergency response arrangements were tested in full view of observers from the regulator, the Office for Nuclear Regulation ( ONR ).",
+      "why_it_matters": "Environmental news can help us learn about the world we share.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Environment",
+        "credit": "Unknown author Unknown author",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/cnc-and-thames-valley-police-join-forces-in-harwell-exercise",
+          "published_at": "2026-12-09T14:25:00Z",
+          "retrieved_at": "2026-12-09T16:55:32.322855Z",
+          "source_title": "CNC and Thames Valley Police join forces in Harwell Exercise",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-478a57572d1d26e8ceee",
+        "f-478a57572d1d26e8ceee-0",
+        "f-478a57572d1d26e8ceee-1",
+        "f-478a57572d1d26e8ceee-2",
+        "f-478a57572d1d26e8ceee-3",
+        "f-478a57572d1d26e8ceee-4",
+        "f-478a57572d1d26e8ceee-5"
+      ],
+      "facts": [
+        {
+          "id": "f-478a57572d1d26e8ceee",
+          "text": "CNC and Thames Valley Police join forces in Harwell Exercise",
+          "source_url": "https://www.gov.uk/government/news/cnc-and-thames-valley-police-join-forces-in-harwell-exercise"
+        },
+        {
+          "id": "f-478a57572d1d26e8ceee-0",
+          "text": "The CNC and Thames Valley Police have tested their joint response for the final time in an exercise at Nuclear Restoration Services’ Harwell site.",
+          "source_url": "https://www.gov.uk/government/news/cnc-and-thames-valley-police-join-forces-in-harwell-exercise"
+        },
+        {
+          "id": "f-478a57572d1d26e8ceee-1",
+          "text": "An officer responding during the Regulator Evaluated Demonstration Exercise.",
+          "source_url": "https://www.gov.uk/government/news/cnc-and-thames-valley-police-join-forces-in-harwell-exercise"
+        },
+        {
+          "id": "f-478a57572d1d26e8ceee-2",
+          "text": "Officers from Civil Nuclear Constabulary’s ( CNC ’s) Harwell Operational Policing Unit also worked with personnel from other emergency service agencies to successfully complete the complex exercise, codenamed Operation Dreadnought, at the former atomic energy research site near Didcot.",
+          "source_url": "https://www.gov.uk/government/news/cnc-and-thames-valley-police-join-forces-in-harwell-exercise"
+        },
+        {
+          "id": "f-478a57572d1d26e8ceee-3",
+          "text": "The nuclear licensed site went into lockdown as police, paramedics and military bomb disposal officers responded to simulated threats.",
+          "source_url": "https://www.gov.uk/government/news/cnc-and-thames-valley-police-join-forces-in-harwell-exercise"
+        },
+        {
+          "id": "f-478a57572d1d26e8ceee-4",
+          "text": "It was the site’s final Regulator Evaluated Demonstration Exercise ( REDE ) before it is fully decommissioned next year.",
+          "source_url": "https://www.gov.uk/government/news/cnc-and-thames-valley-police-join-forces-in-harwell-exercise"
+        },
+        {
+          "id": "f-478a57572d1d26e8ceee-5",
+          "text": "Planned by the exercise team at Nuclear Restoration Services ( NRS ), each development of the scenario ensured every aspect of their emergency response arrangements were tested in full view of observers from the regulator, the Office for Nuclear Regulation ( ONR ).",
+          "source_url": "https://www.gov.uk/government/news/cnc-and-thames-valley-police-join-forces-in-harwell-exercise"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "1b04e2933cf2ce7f9449",
+      "category": "UK",
+      "title": "MHRA Advice to parents: Do not use heated or frozen tummy belts on babies",
+      "summary": "Parents and caregivers should not use heated or frozen tummy belts and wraps on babies following reports of serious burns, tissue injury or hypothermia. The Medicines and Healthcare products Regulatory Agency (MHRA) is urging parents and caregivers not to use heated or frozen tummy belts or wraps on their babies under any circumstances, including products that are marketed to relieve colic or wind. The safety warning follows reports of babies requiring hospital treatment for burns associated with these products. Other potential risks include tissue injury, hyperthermia and hypothermia. These products are designed to be placed around a baby’s tummy and usually contain a gel or clay insert which can be heated in a microwave or cooled in a freezer before using. They are commonly advertised to relieve symptoms of colic, wind, or reflux. After an urgent review of the available evidence, we have concluded that these products are unsafe for babies and should not be used or sold.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Countryside_-_geograph.org.uk_-_205780.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Paul McIlroy",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_-_geograph.org.uk_-_205780.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/mhra-advice-to-parents-do-not-use-heated-or-frozen-tummy-belts-on-babies",
+          "published_at": "2026-12-09T16:29:57Z",
+          "retrieved_at": "2026-12-09T16:55:32.322855Z",
+          "source_title": "MHRA Advice to parents: Do not use heated or frozen tummy belts on babies",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-1b04e2933cf2ce7f9449",
+        "f-1b04e2933cf2ce7f9449-0",
+        "f-1b04e2933cf2ce7f9449-1",
+        "f-1b04e2933cf2ce7f9449-2",
+        "f-1b04e2933cf2ce7f9449-3",
+        "f-1b04e2933cf2ce7f9449-4",
+        "f-1b04e2933cf2ce7f9449-5",
+        "f-1b04e2933cf2ce7f9449-6"
+      ],
+      "facts": [
+        {
+          "id": "f-1b04e2933cf2ce7f9449",
+          "text": "MHRA Advice to parents: Do not use heated or frozen tummy belts on babies",
+          "source_url": "https://www.gov.uk/government/news/mhra-advice-to-parents-do-not-use-heated-or-frozen-tummy-belts-on-babies"
+        },
+        {
+          "id": "f-1b04e2933cf2ce7f9449-0",
+          "text": "Parents and caregivers should not use heated or frozen tummy belts and wraps on babies following reports of serious burns, tissue injury or hypothermia.",
+          "source_url": "https://www.gov.uk/government/news/mhra-advice-to-parents-do-not-use-heated-or-frozen-tummy-belts-on-babies"
+        },
+        {
+          "id": "f-1b04e2933cf2ce7f9449-1",
+          "text": "The Medicines and Healthcare products Regulatory Agency (MHRA) is urging parents and caregivers not to use heated or frozen tummy belts or wraps on their babies under any circumstances, including products that are marketed to relieve colic or wind.",
+          "source_url": "https://www.gov.uk/government/news/mhra-advice-to-parents-do-not-use-heated-or-frozen-tummy-belts-on-babies"
+        },
+        {
+          "id": "f-1b04e2933cf2ce7f9449-2",
+          "text": "The safety warning follows reports of babies requiring hospital treatment for burns associated with these products.",
+          "source_url": "https://www.gov.uk/government/news/mhra-advice-to-parents-do-not-use-heated-or-frozen-tummy-belts-on-babies"
+        },
+        {
+          "id": "f-1b04e2933cf2ce7f9449-3",
+          "text": "Other potential risks include tissue injury, hyperthermia and hypothermia.",
+          "source_url": "https://www.gov.uk/government/news/mhra-advice-to-parents-do-not-use-heated-or-frozen-tummy-belts-on-babies"
+        },
+        {
+          "id": "f-1b04e2933cf2ce7f9449-4",
+          "text": "These products are designed to be placed around a baby’s tummy and usually contain a gel or clay insert which can be heated in a microwave or cooled in a freezer before using.",
+          "source_url": "https://www.gov.uk/government/news/mhra-advice-to-parents-do-not-use-heated-or-frozen-tummy-belts-on-babies"
+        },
+        {
+          "id": "f-1b04e2933cf2ce7f9449-5",
+          "text": "They are commonly advertised to relieve symptoms of colic, wind, or reflux.",
+          "source_url": "https://www.gov.uk/government/news/mhra-advice-to-parents-do-not-use-heated-or-frozen-tummy-belts-on-babies"
+        },
+        {
+          "id": "f-1b04e2933cf2ce7f9449-6",
+          "text": "After an urgent review of the available evidence, we have concluded that these products are unsafe for babies and should not be used or sold.",
+          "source_url": "https://www.gov.uk/government/news/mhra-advice-to-parents-do-not-use-heated-or-frozen-tummy-belts-on-babies"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [
+    {
+      "id": "q-7c48927ca439b8ba86cb",
+      "question": "Complete the headline you read: “How to submit ____ and complaints to the CAC”",
+      "choices": [
+        "applications",
+        "Antarctic",
+        "Advice"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “How to submit applications and complaints to the CAC”.",
+      "story_id": "7c48927ca439b8ba86cb",
+      "fact_id": "f-7c48927ca439b8ba86cb"
+    },
+    {
+      "id": "q-7388896f93bcf915e139",
+      "question": "Complete the headline you read: “Our shores, our stories: ____ people’s right to land, sea, knowledge and their own futures”",
+      "choices": [
+        "Caribbean",
+        "Advice",
+        "Antarctic"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “Our shores, our stories: Caribbean people’s right to land, sea, knowledge and their own futures”.",
+      "story_id": "7388896f93bcf915e139",
+      "fact_id": "f-7388896f93bcf915e139"
+    },
+    {
+      "id": "q-6e89715455dfb8bb3ac5",
+      "question": "Complete the headline you read: “NASA’s EXCITE Balloon Mission Ready for ____ Flight”",
+      "choices": [
+        "Caribbean",
+        "Antarctic",
+        "Advice"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “NASA’s EXCITE Balloon Mission Ready for Antarctic Flight”.",
+      "story_id": "6e89715455dfb8bb3ac5",
+      "fact_id": "f-6e89715455dfb8bb3ac5"
+    },
+    {
+      "id": "q-478a57572d1d26e8ceee",
+      "question": "Complete the headline you read: “CNC and Thames Valley Police join forces in Harwell ____”",
+      "choices": [
+        "Antarctic",
+        "Advice",
+        "Exercise"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “CNC and Thames Valley Police join forces in Harwell Exercise”.",
+      "story_id": "478a57572d1d26e8ceee",
+      "fact_id": "f-478a57572d1d26e8ceee"
+    },
+    {
+      "id": "q-1b04e2933cf2ce7f9449",
+      "question": "Complete the headline you read: “MHRA Advice to ____: Do not use heated or frozen tummy belts on babies”",
+      "choices": [
+        "Balloon",
+        "Antarctic",
+        "parents"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “MHRA Advice to parents: Do not use heated or frozen tummy belts on babies”.",
+      "story_id": "1b04e2933cf2ce7f9449",
+      "fact_id": "f-1b04e2933cf2ce7f9449"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
