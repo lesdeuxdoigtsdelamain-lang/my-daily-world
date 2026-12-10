@@ -1,0 +1,485 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-10-en-GB",
+  "edition_date": "2026-12-10",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-10T16:50:14.850114Z",
+  "mode": "full",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 6,
+  "stories": [
+    {
+      "id": "4bdba86ba690f03e4594",
+      "category": "World",
+      "title": "New UK-India mayoral partnership for West Midlands to bring investment and growth",
+      "summary": "First ever partnership between The West Midlands and Gujarat announced during Chancellor’s visit as devolution plays key role in international diplomacy. The new partnerships will unlock opportunities for investment in each other’s industries, delivering jobs and growth back home. Comes during the Chancellor’s visit to India that will boost trade and cooperation between the two countries, adding billions to the UK economy. The centuries long relationship between the West Midlands and Commonwealth partner India has taken another step closer together this week which will deliver fresh investment, jobs and growth. The mayor has secured a partnership with Gujarat as part of a deal struck by the Chancellor where John Healey is unlocking major investment and jobs for the UK as part of the 14th Economic and Financial Dialogue between the two nations. It follows a similar partnership agreed in October between Liverpool City Region and Bengaluru which will unlock opportunities for mutual growth.",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for World",
+        "credit": "Sam Hood",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/new-uk-india-mayoral-partnership-for-west-midlands-to-bring-investment-and-growth",
+          "published_at": "2026-12-10T16:14:58Z",
+          "retrieved_at": "2026-12-10T16:50:14.850114Z",
+          "source_title": "New UK-India mayoral partnership for West Midlands to bring investment and growth",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-4bdba86ba690f03e4594",
+        "f-4bdba86ba690f03e4594-0",
+        "f-4bdba86ba690f03e4594-1",
+        "f-4bdba86ba690f03e4594-2",
+        "f-4bdba86ba690f03e4594-3",
+        "f-4bdba86ba690f03e4594-4",
+        "f-4bdba86ba690f03e4594-5"
+      ],
+      "facts": [
+        {
+          "id": "f-4bdba86ba690f03e4594",
+          "text": "New UK-India mayoral partnership for West Midlands to bring investment and growth",
+          "source_url": "https://www.gov.uk/government/news/new-uk-india-mayoral-partnership-for-west-midlands-to-bring-investment-and-growth"
+        },
+        {
+          "id": "f-4bdba86ba690f03e4594-0",
+          "text": "First ever partnership between The West Midlands and Gujarat announced during Chancellor’s visit as devolution plays key role in international diplomacy.",
+          "source_url": "https://www.gov.uk/government/news/new-uk-india-mayoral-partnership-for-west-midlands-to-bring-investment-and-growth"
+        },
+        {
+          "id": "f-4bdba86ba690f03e4594-1",
+          "text": "The new partnerships will unlock opportunities for investment in each other’s industries, delivering jobs and growth back home.",
+          "source_url": "https://www.gov.uk/government/news/new-uk-india-mayoral-partnership-for-west-midlands-to-bring-investment-and-growth"
+        },
+        {
+          "id": "f-4bdba86ba690f03e4594-2",
+          "text": "Comes during the Chancellor’s visit to India that will boost trade and cooperation between the two countries, adding billions to the UK economy.",
+          "source_url": "https://www.gov.uk/government/news/new-uk-india-mayoral-partnership-for-west-midlands-to-bring-investment-and-growth"
+        },
+        {
+          "id": "f-4bdba86ba690f03e4594-3",
+          "text": "The centuries long relationship between the West Midlands and Commonwealth partner India has taken another step closer together this week which will deliver fresh investment, jobs and growth.",
+          "source_url": "https://www.gov.uk/government/news/new-uk-india-mayoral-partnership-for-west-midlands-to-bring-investment-and-growth"
+        },
+        {
+          "id": "f-4bdba86ba690f03e4594-4",
+          "text": "The mayor has secured a partnership with Gujarat as part of a deal struck by the Chancellor where John Healey is unlocking major investment and jobs for the UK as part of the 14th Economic and Financial Dialogue between the two nations.",
+          "source_url": "https://www.gov.uk/government/news/new-uk-india-mayoral-partnership-for-west-midlands-to-bring-investment-and-growth"
+        },
+        {
+          "id": "f-4bdba86ba690f03e4594-5",
+          "text": "It follows a similar partnership agreed in October between Liverpool City Region and Bengaluru which will unlock opportunities for mutual growth.",
+          "source_url": "https://www.gov.uk/government/news/new-uk-india-mayoral-partnership-for-west-midlands-to-bring-investment-and-growth"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "a17395c822889107b388",
+      "category": "UK",
+      "title": "Human Rights Day: Joint statement to the OSCE, December 2026",
+      "summary": "The UK and others recall that human rights and fundamental freedoms are essential for lasting peace and security in the OSCE region. Thank you Mr Chair, I am delivering this statement on behalf of Canada, Iceland, Liechtenstein, Norway and my own country, the United Kingdom. Human Rights Day is an opportunity to remember a simple truth: human rights belong to people. They protect the ability to speak freely, to practise a religion or belief, to gather peacefully, to participate in public life, and to live without arbitrary interference, discrimination or fear. Participating States have agreed and subsequently reaffirmed that the respect for human rights and fundamental freedoms is a matter of direct and legitimate concern to all participating States, not solely a question of internal policy. We know that where independent voices are silenced, institutions hollowed out and state power left unchecked, our common security is weakened.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Countryside_View_-_geograph.org.uk_-_55826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Donald Bain",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_View_-_geograph.org.uk_-_55826.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/speeches/human-rights-day-joint-statement-to-the-osce-december-2026",
+          "published_at": "2026-12-10T16:04:02Z",
+          "retrieved_at": "2026-12-10T16:50:14.850114Z",
+          "source_title": "Human Rights Day: Joint statement to the OSCE, December 2026",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-a17395c822889107b388",
+        "f-a17395c822889107b388-0",
+        "f-a17395c822889107b388-1",
+        "f-a17395c822889107b388-2",
+        "f-a17395c822889107b388-3",
+        "f-a17395c822889107b388-4",
+        "f-a17395c822889107b388-5"
+      ],
+      "facts": [
+        {
+          "id": "f-a17395c822889107b388",
+          "text": "Human Rights Day: Joint statement to the OSCE, December 2026",
+          "source_url": "https://www.gov.uk/government/speeches/human-rights-day-joint-statement-to-the-osce-december-2026"
+        },
+        {
+          "id": "f-a17395c822889107b388-0",
+          "text": "The UK and others recall that human rights and fundamental freedoms are essential for lasting peace and security in the OSCE region.",
+          "source_url": "https://www.gov.uk/government/speeches/human-rights-day-joint-statement-to-the-osce-december-2026"
+        },
+        {
+          "id": "f-a17395c822889107b388-1",
+          "text": "Thank you Mr Chair, I am delivering this statement on behalf of Canada, Iceland, Liechtenstein, Norway and my own country, the United Kingdom.",
+          "source_url": "https://www.gov.uk/government/speeches/human-rights-day-joint-statement-to-the-osce-december-2026"
+        },
+        {
+          "id": "f-a17395c822889107b388-2",
+          "text": "Human Rights Day is an opportunity to remember a simple truth: human rights belong to people.",
+          "source_url": "https://www.gov.uk/government/speeches/human-rights-day-joint-statement-to-the-osce-december-2026"
+        },
+        {
+          "id": "f-a17395c822889107b388-3",
+          "text": "They protect the ability to speak freely, to practise a religion or belief, to gather peacefully, to participate in public life, and to live without arbitrary interference, discrimination or fear.",
+          "source_url": "https://www.gov.uk/government/speeches/human-rights-day-joint-statement-to-the-osce-december-2026"
+        },
+        {
+          "id": "f-a17395c822889107b388-4",
+          "text": "Participating States have agreed and subsequently reaffirmed that the respect for human rights and fundamental freedoms is a matter of direct and legitimate concern to all participating States, not solely a question of internal policy.",
+          "source_url": "https://www.gov.uk/government/speeches/human-rights-day-joint-statement-to-the-osce-december-2026"
+        },
+        {
+          "id": "f-a17395c822889107b388-5",
+          "text": "We know that where independent voices are silenced, institutions hollowed out and state power left unchecked, our common security is weakened.",
+          "source_url": "https://www.gov.uk/government/speeches/human-rights-day-joint-statement-to-the-osce-december-2026"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "1e23924855ec3f113a99",
+      "category": "Money & Business",
+      "title": "How Ueno Bank’s collapse triggered the downfall of Paraguay’s Peña government",
+      "summary": "Used with permission. This article by Josué Congo, written in collaboration with Romina Cáceres, Jazmín Troche, Jazmín Acuña, Juan Heilborn, and Alejandro Valdez, first appeared in the El Surti newsletter on November 6, 2026. An edited version is being republished on Global Voices under a content partnership agreement. On November 3, 2026, nearly three million Paraguayans — almost half the country's population — woke up unable to access their money. local time, the Central Bank of Paraguay (BCP) announced on X that Ueno Bank, a digital bank linked to President Santiago Peña, was being taken over due to solvency problems. Thousands of families had their savings deposited there, along with USD 800 million in public funds. That same day, the Prosecutor’s Office issued arrest warrants for eight bank executives following a complaint filed by the BCP.",
+      "why_it_matters": "Understanding money and business can help us make sense of everyday decisions.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/City_skyline_from_London_Bridge_station_-_geograph.org.uk_-_5748816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Money & Business",
+        "credit": "Robin Webster",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:City_skyline_from_London_Bridge_station_-_geograph.org.uk_-_5748816.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/10/how-ueno-banks-collapse-triggered-the-downfall-of-paraguays-pena-government",
+          "published_at": "2026-12-10T16:30:46Z",
+          "retrieved_at": "2026-12-10T16:50:14.850114Z",
+          "source_title": "How Ueno Bank’s collapse triggered the downfall of Paraguay’s Peña government",
+          "event_date": null,
+          "author": "El Surti",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-1e23924855ec3f113a99",
+        "f-1e23924855ec3f113a99-0",
+        "f-1e23924855ec3f113a99-1",
+        "f-1e23924855ec3f113a99-2",
+        "f-1e23924855ec3f113a99-3",
+        "f-1e23924855ec3f113a99-4",
+        "f-1e23924855ec3f113a99-5",
+        "f-1e23924855ec3f113a99-6"
+      ],
+      "facts": [
+        {
+          "id": "f-1e23924855ec3f113a99",
+          "text": "How Ueno Bank’s collapse triggered the downfall of Paraguay’s Peña government",
+          "source_url": "https://globalvoices.org/2026/12/10/how-ueno-banks-collapse-triggered-the-downfall-of-paraguays-pena-government"
+        },
+        {
+          "id": "f-1e23924855ec3f113a99-0",
+          "text": "Used with permission.",
+          "source_url": "https://globalvoices.org/2026/12/10/how-ueno-banks-collapse-triggered-the-downfall-of-paraguays-pena-government"
+        },
+        {
+          "id": "f-1e23924855ec3f113a99-1",
+          "text": "This article by Josué Congo, written in collaboration with Romina Cáceres, Jazmín Troche, Jazmín Acuña, Juan Heilborn, and Alejandro Valdez, first appeared in the El Surti newsletter on November 6, 2026.",
+          "source_url": "https://globalvoices.org/2026/12/10/how-ueno-banks-collapse-triggered-the-downfall-of-paraguays-pena-government"
+        },
+        {
+          "id": "f-1e23924855ec3f113a99-2",
+          "text": "An edited version is being republished on Global Voices under a content partnership agreement.",
+          "source_url": "https://globalvoices.org/2026/12/10/how-ueno-banks-collapse-triggered-the-downfall-of-paraguays-pena-government"
+        },
+        {
+          "id": "f-1e23924855ec3f113a99-3",
+          "text": "On November 3, 2026, nearly three million Paraguayans — almost half the country's population — woke up unable to access their money.",
+          "source_url": "https://globalvoices.org/2026/12/10/how-ueno-banks-collapse-triggered-the-downfall-of-paraguays-pena-government"
+        },
+        {
+          "id": "f-1e23924855ec3f113a99-4",
+          "text": "local time, the Central Bank of Paraguay (BCP) announced on X that Ueno Bank, a digital bank linked to President Santiago Peña, was being taken over due to solvency problems.",
+          "source_url": "https://globalvoices.org/2026/12/10/how-ueno-banks-collapse-triggered-the-downfall-of-paraguays-pena-government"
+        },
+        {
+          "id": "f-1e23924855ec3f113a99-5",
+          "text": "Thousands of families had their savings deposited there, along with USD 800 million in public funds.",
+          "source_url": "https://globalvoices.org/2026/12/10/how-ueno-banks-collapse-triggered-the-downfall-of-paraguays-pena-government"
+        },
+        {
+          "id": "f-1e23924855ec3f113a99-6",
+          "text": "That same day, the Prosecutor’s Office issued arrest warrants for eight bank executives following a complaint filed by the BCP.",
+          "source_url": "https://globalvoices.org/2026/12/10/how-ueno-banks-collapse-triggered-the-downfall-of-paraguays-pena-government"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "ca23d8c99c434355ba17",
+      "category": "Environment",
+      "title": "Ancient Clovis Point Discovered in Arches National Park After Visitor Report",
+      "summary": "News Release Date: December 10, 2026 Contact: IMRnews@nps.gov MOAB, Utah — A projectile point dating to the late Ice Age has been documented for the first time in Arches National Park, offering new evidence of human activity in southeast Utah approximately 12,000 to 13,000 years ago. A park visitor found the stone tool, left it in place and undisturbed and reported its location through the Arches Contact Info Portal . Park archaeologists later identified it as a Clovis projectile point, the first documented find of its kind within the park. “This is the first Clovis point ever recorded in Arches National Park, making it an exceptionally rare and significant find for the park,” said Juan Carlos Jarquin, archeologist for the Southeast Utah Group, which includes Arches . “Equally important is that the visitor left it undisturbed and reported it to the park staff.",
+      "why_it_matters": "Environmental news can help us learn about the world we share.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Environment",
+        "credit": "Unknown author Unknown author",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "US National Park Service",
+          "url": "https://www.nps.gov/arch/learn/news/news12102026.htm",
+          "published_at": "2026-12-10T08:11:00Z",
+          "retrieved_at": "2026-12-10T16:50:14.850114Z",
+          "source_title": "Ancient Clovis Point Discovered in Arches National Park After Visitor Report",
+          "event_date": null,
+          "author": null,
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-ca23d8c99c434355ba17",
+        "f-ca23d8c99c434355ba17-0",
+        "f-ca23d8c99c434355ba17-1",
+        "f-ca23d8c99c434355ba17-2",
+        "f-ca23d8c99c434355ba17-3",
+        "f-ca23d8c99c434355ba17-4"
+      ],
+      "facts": [
+        {
+          "id": "f-ca23d8c99c434355ba17",
+          "text": "Ancient Clovis Point Discovered in Arches National Park After Visitor Report",
+          "source_url": "https://www.nps.gov/arch/learn/news/news12102026.htm"
+        },
+        {
+          "id": "f-ca23d8c99c434355ba17-0",
+          "text": "News Release Date: December 10, 2026 Contact: IMRnews@nps.gov MOAB, Utah — A projectile point dating to the late Ice Age has been documented for the first time in Arches National Park, offering new evidence of human activity in southeast Utah approximately 12,000 to 13,000 years ago.",
+          "source_url": "https://www.nps.gov/arch/learn/news/news12102026.htm"
+        },
+        {
+          "id": "f-ca23d8c99c434355ba17-1",
+          "text": "A park visitor found the stone tool, left it in place and undisturbed and reported its location through the Arches Contact Info Portal .",
+          "source_url": "https://www.nps.gov/arch/learn/news/news12102026.htm"
+        },
+        {
+          "id": "f-ca23d8c99c434355ba17-2",
+          "text": "Park archaeologists later identified it as a Clovis projectile point, the first documented find of its kind within the park.",
+          "source_url": "https://www.nps.gov/arch/learn/news/news12102026.htm"
+        },
+        {
+          "id": "f-ca23d8c99c434355ba17-3",
+          "text": "“This is the first Clovis point ever recorded in Arches National Park, making it an exceptionally rare and significant find for the park,” said Juan Carlos Jarquin, archeologist for the Southeast Utah Group, which includes Arches .",
+          "source_url": "https://www.nps.gov/arch/learn/news/news12102026.htm"
+        },
+        {
+          "id": "f-ca23d8c99c434355ba17-4",
+          "text": "“Equally important is that the visitor left it undisturbed and reported it to the park staff.",
+          "source_url": "https://www.nps.gov/arch/learn/news/news12102026.htm"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "311a8bf1318f45b2bef0",
+      "category": "World",
+      "title": "CPHIA 2026: Budgets ultimately determine African health sovereignty",
+      "summary": "Heads of State and government officials at the opening ceremony of CPHIA 2026; Screenshot from the Africa CDC YouTube channel . As external aid declines internationally, the Bundibugyo Ebola virus epidemic continues to plague the Democratic Republic of the Congo (DRC). Held in Addis Ababa, Ethiopia, from November 23 to 27, 2026, the fifth International Conference on Public Health in Africa (CPHIA 2026) delivered a clear message : Health sovereignty cannot be declared; it must be budgeted. Behind this message lies Africa’s public health reality. While the Africa Centers for Disease Control and Prevention (Africa CDC) projected that external health funding would fall by around 70 percent between 2021 and 2025, public health emergencies surged by 41 percent, climbing from 152 in 2022 to 213 in 2024.",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/10/cphia-2026-budgets-ultimately-determine-african-health-sovereignty",
+          "published_at": "2026-12-10T08:29:59Z",
+          "retrieved_at": "2026-12-10T16:50:14.850114Z",
+          "source_title": "CPHIA 2026: Budgets ultimately determine African health sovereignty",
+          "event_date": null,
+          "author": "Laura",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-311a8bf1318f45b2bef0",
+        "f-311a8bf1318f45b2bef0-0",
+        "f-311a8bf1318f45b2bef0-1",
+        "f-311a8bf1318f45b2bef0-2",
+        "f-311a8bf1318f45b2bef0-3",
+        "f-311a8bf1318f45b2bef0-4"
+      ],
+      "facts": [
+        {
+          "id": "f-311a8bf1318f45b2bef0",
+          "text": "CPHIA 2026: Budgets ultimately determine African health sovereignty",
+          "source_url": "https://globalvoices.org/2026/12/10/cphia-2026-budgets-ultimately-determine-african-health-sovereignty"
+        },
+        {
+          "id": "f-311a8bf1318f45b2bef0-0",
+          "text": "Heads of State and government officials at the opening ceremony of CPHIA 2026; Screenshot from the Africa CDC YouTube channel .",
+          "source_url": "https://globalvoices.org/2026/12/10/cphia-2026-budgets-ultimately-determine-african-health-sovereignty"
+        },
+        {
+          "id": "f-311a8bf1318f45b2bef0-1",
+          "text": "As external aid declines internationally, the Bundibugyo Ebola virus epidemic continues to plague the Democratic Republic of the Congo (DRC).",
+          "source_url": "https://globalvoices.org/2026/12/10/cphia-2026-budgets-ultimately-determine-african-health-sovereignty"
+        },
+        {
+          "id": "f-311a8bf1318f45b2bef0-2",
+          "text": "Held in Addis Ababa, Ethiopia, from November 23 to 27, 2026, the fifth International Conference on Public Health in Africa (CPHIA 2026) delivered a clear message : Health sovereignty cannot be declared; it must be budgeted.",
+          "source_url": "https://globalvoices.org/2026/12/10/cphia-2026-budgets-ultimately-determine-african-health-sovereignty"
+        },
+        {
+          "id": "f-311a8bf1318f45b2bef0-3",
+          "text": "Behind this message lies Africa’s public health reality.",
+          "source_url": "https://globalvoices.org/2026/12/10/cphia-2026-budgets-ultimately-determine-african-health-sovereignty"
+        },
+        {
+          "id": "f-311a8bf1318f45b2bef0-4",
+          "text": "While the Africa Centers for Disease Control and Prevention (Africa CDC) projected that external health funding would fall by around 70 percent between 2021 and 2025, public health emergencies surged by 41 percent, climbing from 152 in 2022 to 213 in 2024.",
+          "source_url": "https://globalvoices.org/2026/12/10/cphia-2026-budgets-ultimately-determine-african-health-sovereignty"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    }
+  ],
+  "on_this_day": {
+    "month_day": "12-10",
+    "year": 1948,
+    "title": "The Universal Declaration of Human Rights",
+    "summary": "The United Nations General Assembly adopted the Universal Declaration of Human Rights on 10 December 1948. The document sets out rights and freedoms intended for everyone. It is a declaration rather than a treaty, an important distinction when learning about international law. Human Rights Day is observed on its anniversary. Reading the declaration can help us discuss dignity, equality and responsibilities using a shared set of ideas.",
+    "sources": [
+      {
+        "publisher": "Wikipedia (references linked in article)",
+        "url": "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights"
+      }
+    ],
+    "verified_on": "2026-11-16"
+  },
+  "quiz": [
+    {
+      "id": "q-4bdba86ba690f03e4594",
+      "question": "Complete the headline you read: “New UK-India mayoral ____ for West Midlands to bring investment and growth”",
+      "choices": [
+        "African",
+        "Ancient",
+        "partnership"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “New UK-India mayoral partnership for West Midlands to bring investment and growth”.",
+      "story_id": "4bdba86ba690f03e4594",
+      "fact_id": "f-4bdba86ba690f03e4594"
+    },
+    {
+      "id": "q-a17395c822889107b388",
+      "question": "Complete the headline you read: “Human Rights Day: Joint ____ to the OSCE, December 2026”",
+      "choices": [
+        "African",
+        "Ancient",
+        "statement"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Human Rights Day: Joint statement to the OSCE, December 2026”.",
+      "story_id": "a17395c822889107b388",
+      "fact_id": "f-a17395c822889107b388"
+    },
+    {
+      "id": "q-1e23924855ec3f113a99",
+      "question": "Complete the headline you read: “How Ueno Bank’s collapse triggered the downfall of Paraguay’s Peña ____”",
+      "choices": [
+        "African",
+        "Ancient",
+        "government"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “How Ueno Bank’s collapse triggered the downfall of Paraguay’s Peña government”.",
+      "story_id": "1e23924855ec3f113a99",
+      "fact_id": "f-1e23924855ec3f113a99"
+    },
+    {
+      "id": "q-ca23d8c99c434355ba17",
+      "question": "Complete the headline you read: “Ancient Clovis Point ____ in Arches National Park After Visitor Report”",
+      "choices": [
+        "Budgets",
+        "Discovered",
+        "African"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Ancient Clovis Point Discovered in Arches National Park After Visitor Report”.",
+      "story_id": "ca23d8c99c434355ba17",
+      "fact_id": "f-ca23d8c99c434355ba17"
+    },
+    {
+      "id": "q-311a8bf1318f45b2bef0",
+      "question": "Complete the headline you read: “CPHIA 2026: Budgets ultimately determine African health ____”",
+      "choices": [
+        "sovereignty",
+        "Ancient",
+        "Arches"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “CPHIA 2026: Budgets ultimately determine African health sovereignty”.",
+      "story_id": "311a8bf1318f45b2bef0",
+      "fact_id": "f-311a8bf1318f45b2bef0"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
