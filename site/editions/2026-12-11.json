@@ -1,0 +1,494 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-11-en-GB",
+  "edition_date": "2026-12-11",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-11T16:44:33.285805Z",
+  "mode": "full",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 6,
+  "stories": [
+    {
+      "id": "8f15f9dccbff3832ee23",
+      "category": "UK",
+      "title": "Nearly £400 million paid to future-proof farms, nature and food security",
+      "summary": "£392.7 million has been paid out through popular environmental schemes to protect national food security and nature since the payment window opened on 1 December Farmers have received £392.7 million through environmental funds in just one week, helping them to future-proof their businesses and protect profits, national food security and nature. The payment window for the Countryside Stewardship and Environmental Stewardship schemes opened on 1 December. Both schemes reward caring for and improving land while producing the food the country relies on in a sustainable way. This is made even more crucial after this year’s drought and repeated heatwaves, which have hit wildlife, water supplies and harvests across the UK, with farmers on the front line. The Rural Payments Agency (RPA) confirmed today (11 December) that 21,965 eligible farmers and land managers have received £295.9 million in Countryside Stewardship payments and 4,778 have received Environmental Stewardship payments totalling £96.8 million since 1 December.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Countryside_View_-_geograph.org.uk_-_55826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Donald Bain",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_View_-_geograph.org.uk_-_55826.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/nearly-400-million-paid-to-future-proof-farms-nature-and-food-security",
+          "published_at": "2026-12-11T15:50:38Z",
+          "retrieved_at": "2026-12-11T16:44:33.285805Z",
+          "source_title": "Nearly £400 million paid to future-proof farms, nature and food security",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-8f15f9dccbff3832ee23",
+        "f-8f15f9dccbff3832ee23-0",
+        "f-8f15f9dccbff3832ee23-1",
+        "f-8f15f9dccbff3832ee23-2",
+        "f-8f15f9dccbff3832ee23-3",
+        "f-8f15f9dccbff3832ee23-4"
+      ],
+      "facts": [
+        {
+          "id": "f-8f15f9dccbff3832ee23",
+          "text": "Nearly £400 million paid to future-proof farms, nature and food security",
+          "source_url": "https://www.gov.uk/government/news/nearly-400-million-paid-to-future-proof-farms-nature-and-food-security"
+        },
+        {
+          "id": "f-8f15f9dccbff3832ee23-0",
+          "text": "£392.7 million has been paid out through popular environmental schemes to protect national food security and nature since the payment window opened on 1 December Farmers have received £392.7 million through environmental funds in just one week, helping them to future-proof their businesses and protect profits, national food security and nature.",
+          "source_url": "https://www.gov.uk/government/news/nearly-400-million-paid-to-future-proof-farms-nature-and-food-security"
+        },
+        {
+          "id": "f-8f15f9dccbff3832ee23-1",
+          "text": "The payment window for the Countryside Stewardship and Environmental Stewardship schemes opened on 1 December.",
+          "source_url": "https://www.gov.uk/government/news/nearly-400-million-paid-to-future-proof-farms-nature-and-food-security"
+        },
+        {
+          "id": "f-8f15f9dccbff3832ee23-2",
+          "text": "Both schemes reward caring for and improving land while producing the food the country relies on in a sustainable way.",
+          "source_url": "https://www.gov.uk/government/news/nearly-400-million-paid-to-future-proof-farms-nature-and-food-security"
+        },
+        {
+          "id": "f-8f15f9dccbff3832ee23-3",
+          "text": "This is made even more crucial after this year’s drought and repeated heatwaves, which have hit wildlife, water supplies and harvests across the UK, with farmers on the front line.",
+          "source_url": "https://www.gov.uk/government/news/nearly-400-million-paid-to-future-proof-farms-nature-and-food-security"
+        },
+        {
+          "id": "f-8f15f9dccbff3832ee23-4",
+          "text": "The Rural Payments Agency (RPA) confirmed today (11 December) that 21,965 eligible farmers and land managers have received £295.9 million in Countryside Stewardship payments and 4,778 have received Environmental Stewardship payments totalling £96.8 million since 1 December.",
+          "source_url": "https://www.gov.uk/government/news/nearly-400-million-paid-to-future-proof-farms-nature-and-food-security"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "20a4a50b58ba3e36ad52",
+      "category": "Environment",
+      "title": "Prescribed Fire Operations Planned Along Natchez Trace Parkway Through May 2027",
+      "summary": "— Natchez Trace Parkway, working with the U.S. Wildland Fire Service, will conduct prescribed fires operations at selected locations in Mississippi and Alabama from December 2026 through May 2027. Visitors may encounter smoke, temporary traffic delays or short-term closures near active burn areas. The timing and location of burns will depend on weather and operational conditions and may change as needed. The National Park Service and the U.S. Wildland Fire Service carefully plan and execute prescribed fires under specific weather and safety conditions. Fire managers evaluate weather, fuel moisture, smoke dispersion and staffing before approving any operation. All activities will align with the park’s fire management plan. “Prescribed fire is a critical land management tool used to reduce hazardous fuel accumulations and decrease the risk of damaging wildfires,” said Natchez Trace Parkway Superintendent Wendy Hart Ross . “Fire restores native plant communities and improves wildlife habitat.",
+      "why_it_matters": "Environmental news can help us learn about the world we share.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Environment",
+        "credit": "Unknown author Unknown author",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "US National Park Service",
+          "url": "https://www.nps.gov/natr/learn/news/prescribed-fire-operations-may-2027.htm",
+          "published_at": "2026-12-11T08:29:00Z",
+          "retrieved_at": "2026-12-11T16:44:33.285805Z",
+          "source_title": "Prescribed Fire Operations Planned Along Natchez Trace Parkway Through May 2027",
+          "event_date": null,
+          "author": null,
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-20a4a50b58ba3e36ad52",
+        "f-20a4a50b58ba3e36ad52-0",
+        "f-20a4a50b58ba3e36ad52-1",
+        "f-20a4a50b58ba3e36ad52-2",
+        "f-20a4a50b58ba3e36ad52-3",
+        "f-20a4a50b58ba3e36ad52-4",
+        "f-20a4a50b58ba3e36ad52-5",
+        "f-20a4a50b58ba3e36ad52-6",
+        "f-20a4a50b58ba3e36ad52-7"
+      ],
+      "facts": [
+        {
+          "id": "f-20a4a50b58ba3e36ad52",
+          "text": "Prescribed Fire Operations Planned Along Natchez Trace Parkway Through May 2027",
+          "source_url": "https://www.nps.gov/natr/learn/news/prescribed-fire-operations-may-2027.htm"
+        },
+        {
+          "id": "f-20a4a50b58ba3e36ad52-0",
+          "text": "— Natchez Trace Parkway, working with the U.S. Wildland Fire Service, will conduct prescribed fires operations at selected locations in Mississippi and Alabama from December 2026 through May 2027.",
+          "source_url": "https://www.nps.gov/natr/learn/news/prescribed-fire-operations-may-2027.htm"
+        },
+        {
+          "id": "f-20a4a50b58ba3e36ad52-1",
+          "text": "Visitors may encounter smoke, temporary traffic delays or short-term closures near active burn areas.",
+          "source_url": "https://www.nps.gov/natr/learn/news/prescribed-fire-operations-may-2027.htm"
+        },
+        {
+          "id": "f-20a4a50b58ba3e36ad52-2",
+          "text": "The timing and location of burns will depend on weather and operational conditions and may change as needed.",
+          "source_url": "https://www.nps.gov/natr/learn/news/prescribed-fire-operations-may-2027.htm"
+        },
+        {
+          "id": "f-20a4a50b58ba3e36ad52-3",
+          "text": "The National Park Service and the U.S. Wildland Fire Service carefully plan and execute prescribed fires under specific weather and safety conditions.",
+          "source_url": "https://www.nps.gov/natr/learn/news/prescribed-fire-operations-may-2027.htm"
+        },
+        {
+          "id": "f-20a4a50b58ba3e36ad52-4",
+          "text": "Fire managers evaluate weather, fuel moisture, smoke dispersion and staffing before approving any operation.",
+          "source_url": "https://www.nps.gov/natr/learn/news/prescribed-fire-operations-may-2027.htm"
+        },
+        {
+          "id": "f-20a4a50b58ba3e36ad52-5",
+          "text": "All activities will align with the park’s fire management plan.",
+          "source_url": "https://www.nps.gov/natr/learn/news/prescribed-fire-operations-may-2027.htm"
+        },
+        {
+          "id": "f-20a4a50b58ba3e36ad52-6",
+          "text": "“Prescribed fire is a critical land management tool used to reduce hazardous fuel accumulations and decrease the risk of damaging wildfires,” said Natchez Trace Parkway Superintendent Wendy Hart Ross .",
+          "source_url": "https://www.nps.gov/natr/learn/news/prescribed-fire-operations-may-2027.htm"
+        },
+        {
+          "id": "f-20a4a50b58ba3e36ad52-7",
+          "text": "“Fire restores native plant communities and improves wildlife habitat.",
+          "source_url": "https://www.nps.gov/natr/learn/news/prescribed-fire-operations-may-2027.htm"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "417124e6458960114a32",
+      "category": "Money & Business",
+      "title": "Firm is first recipient of fund to drive jobs and investment in Tata Steel supply chain",
+      "summary": "A family-run business based in Neath Port Talbot has become the first recipient of a development fund set up to support local firms while Tata Steel Port Talbot transitions to electric arc steelmaking. A family-run third generation business based in Neath Port Talbot has become the first recipient of a development fund set up to support local firms while the transition of Tata Steel Port Talbot to electric arc steelmaking takes place, Secretary of State for Wales Stephen Kinnock has today (10 December) announced. Chairing the Transition Board in Port Talbot, the Welsh Secretary told members – which include representatives from the UK and Welsh Governments, local authorities, trade unions and business – that I&G Engineering, based in Neath, was the first successful applicant to the Board’s Economic Growth and Investment Fund. The £380,000 grant will help the firm invest in new machinery, creating and safeguarding skilled jobs.",
+      "why_it_matters": "Understanding money and business can help us make sense of everyday decisions.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/City_skyline_from_London_Bridge_station_-_geograph.org.uk_-_5748816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Money & Business",
+        "credit": "Robin Webster",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:City_skyline_from_London_Bridge_station_-_geograph.org.uk_-_5748816.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/firm-is-first-recipient-of-fund-to-drive-jobs-and-investment-in-tata-steel-supply-chain",
+          "published_at": "2026-12-11T14:45:21Z",
+          "retrieved_at": "2026-12-11T16:44:33.285805Z",
+          "source_title": "Firm is first recipient of fund to drive jobs and investment in Tata Steel supply chain",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-417124e6458960114a32",
+        "f-417124e6458960114a32-0",
+        "f-417124e6458960114a32-1",
+        "f-417124e6458960114a32-2",
+        "f-417124e6458960114a32-3"
+      ],
+      "facts": [
+        {
+          "id": "f-417124e6458960114a32",
+          "text": "Firm is first recipient of fund to drive jobs and investment in Tata Steel supply chain",
+          "source_url": "https://www.gov.uk/government/news/firm-is-first-recipient-of-fund-to-drive-jobs-and-investment-in-tata-steel-supply-chain"
+        },
+        {
+          "id": "f-417124e6458960114a32-0",
+          "text": "A family-run business based in Neath Port Talbot has become the first recipient of a development fund set up to support local firms while Tata Steel Port Talbot transitions to electric arc steelmaking.",
+          "source_url": "https://www.gov.uk/government/news/firm-is-first-recipient-of-fund-to-drive-jobs-and-investment-in-tata-steel-supply-chain"
+        },
+        {
+          "id": "f-417124e6458960114a32-1",
+          "text": "A family-run third generation business based in Neath Port Talbot has become the first recipient of a development fund set up to support local firms while the transition of Tata Steel Port Talbot to electric arc steelmaking takes place, Secretary of State for Wales Stephen Kinnock has today (10 December) announced.",
+          "source_url": "https://www.gov.uk/government/news/firm-is-first-recipient-of-fund-to-drive-jobs-and-investment-in-tata-steel-supply-chain"
+        },
+        {
+          "id": "f-417124e6458960114a32-2",
+          "text": "Chairing the Transition Board in Port Talbot, the Welsh Secretary told members – which include representatives from the UK and Welsh Governments, local authorities, trade unions and business – that I&G Engineering, based in Neath, was the first successful applicant to the Board’s Economic Growth and Investment Fund.",
+          "source_url": "https://www.gov.uk/government/news/firm-is-first-recipient-of-fund-to-drive-jobs-and-investment-in-tata-steel-supply-chain"
+        },
+        {
+          "id": "f-417124e6458960114a32-3",
+          "text": "The £380,000 grant will help the firm invest in new machinery, creating and safeguarding skilled jobs.",
+          "source_url": "https://www.gov.uk/government/news/firm-is-first-recipient-of-fund-to-drive-jobs-and-investment-in-tata-steel-supply-chain"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "00c7c99df325e2295037",
+      "category": "UK",
+      "title": "UK joins nine other nations in Norway to discuss space security",
+      "summary": "Combined Space Operations Initiative partners met in Oslo, Norway, to enhance space security. Defence space leaders from allied nations around the world met for the Principals’ Board of the Combined Space Operations (CSpO) Initiative. The principals convened in Oslo, Norway, from 1 to 3 December 2026, to progress efforts to deter hostile action, prevent conflict, and if necessary, be ready to fight and protect shared interests in space. The UK, represented by Air Marshal Mark Flewin, the Royal Air Force’s Air and Space Commander, and Dr Tasha Grayson, Head of MOD Strategic Effects Policy, discussed strengthening allied resilience and interoperability to defend against emerging threats, preserve access to space, and counter hostile activities. Space systems, both on the ground and in orbit, face unprecedented threat. In these times, our greatest strength is our international partnerships. Our likeminded allies in the CSpO Initiative span the world, in a coalition that can’t be matched.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Countryside_-_geograph.org.uk_-_258692.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Paul McIlroy",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_-_geograph.org.uk_-_258692.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/uk-joins-nine-other-nations-in-norway-to-discuss-space-security",
+          "published_at": "2026-12-11T14:57:11Z",
+          "retrieved_at": "2026-12-11T16:44:33.285805Z",
+          "source_title": "UK joins nine other nations in Norway to discuss space security",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-00c7c99df325e2295037",
+        "f-00c7c99df325e2295037-0",
+        "f-00c7c99df325e2295037-1",
+        "f-00c7c99df325e2295037-2",
+        "f-00c7c99df325e2295037-3",
+        "f-00c7c99df325e2295037-4",
+        "f-00c7c99df325e2295037-5",
+        "f-00c7c99df325e2295037-6"
+      ],
+      "facts": [
+        {
+          "id": "f-00c7c99df325e2295037",
+          "text": "UK joins nine other nations in Norway to discuss space security",
+          "source_url": "https://www.gov.uk/government/news/uk-joins-nine-other-nations-in-norway-to-discuss-space-security"
+        },
+        {
+          "id": "f-00c7c99df325e2295037-0",
+          "text": "Combined Space Operations Initiative partners met in Oslo, Norway, to enhance space security.",
+          "source_url": "https://www.gov.uk/government/news/uk-joins-nine-other-nations-in-norway-to-discuss-space-security"
+        },
+        {
+          "id": "f-00c7c99df325e2295037-1",
+          "text": "Defence space leaders from allied nations around the world met for the Principals’ Board of the Combined Space Operations (CSpO) Initiative.",
+          "source_url": "https://www.gov.uk/government/news/uk-joins-nine-other-nations-in-norway-to-discuss-space-security"
+        },
+        {
+          "id": "f-00c7c99df325e2295037-2",
+          "text": "The principals convened in Oslo, Norway, from 1 to 3 December 2026, to progress efforts to deter hostile action, prevent conflict, and if necessary, be ready to fight and protect shared interests in space.",
+          "source_url": "https://www.gov.uk/government/news/uk-joins-nine-other-nations-in-norway-to-discuss-space-security"
+        },
+        {
+          "id": "f-00c7c99df325e2295037-3",
+          "text": "The UK, represented by Air Marshal Mark Flewin, the Royal Air Force’s Air and Space Commander, and Dr Tasha Grayson, Head of MOD Strategic Effects Policy, discussed strengthening allied resilience and interoperability to defend against emerging threats, preserve access to space, and counter hostile activities.",
+          "source_url": "https://www.gov.uk/government/news/uk-joins-nine-other-nations-in-norway-to-discuss-space-security"
+        },
+        {
+          "id": "f-00c7c99df325e2295037-4",
+          "text": "Space systems, both on the ground and in orbit, face unprecedented threat.",
+          "source_url": "https://www.gov.uk/government/news/uk-joins-nine-other-nations-in-norway-to-discuss-space-security"
+        },
+        {
+          "id": "f-00c7c99df325e2295037-5",
+          "text": "In these times, our greatest strength is our international partnerships.",
+          "source_url": "https://www.gov.uk/government/news/uk-joins-nine-other-nations-in-norway-to-discuss-space-security"
+        },
+        {
+          "id": "f-00c7c99df325e2295037-6",
+          "text": "Our likeminded allies in the CSpO Initiative span the world, in a coalition that can’t be matched.",
+          "source_url": "https://www.gov.uk/government/news/uk-joins-nine-other-nations-in-norway-to-discuss-space-security"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "bbfd3eb04ecebbc4cee9",
+      "category": "Science & Tech",
+      "title": "Specific Fuel Consumption",
+      "summary": "Senior Workforce Dev & Stakeholder Specialist To move an airplane through the air, a propulsion system is used to generate thrust. The amount of thrust an engine generates is important. But the amount of fuel used to generate that thrust is sometimes more important, because the airplane has to lift and carry the fuel throughout the flight. Engineers use an efficiency factor, called thrust specific fuel consumption, to characterize an engine’s fuel efficiency. “Thrust specific fuel consumption” is quite a mouthful, so engineers usually just call it the engine’s TSFC . What does TSFC mean? The fuel consumption of TSFC is “how much fuel the engine burns each hour.” The specific of TSFC is a scientific term meaning “divided by mass or weight.” In this case, specific means “per pound (Newton) of thrust.” The thrust of TSFC is included to indicate that we are talking about gas turbine engines.",
+      "why_it_matters": "Science news is a chance to ask what the evidence shows and what is still being studied.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Specific_fuel_consumption.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Science & Tech",
+        "credit": "Almighty3691",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Specific_fuel_consumption.png"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/specific-fuel-consumption",
+          "published_at": "2026-12-11T16:16:03Z",
+          "retrieved_at": "2026-12-11T16:44:33.285805Z",
+          "source_title": "Specific Fuel Consumption",
+          "event_date": null,
+          "author": "Nancy Hall",
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-bbfd3eb04ecebbc4cee9",
+        "f-bbfd3eb04ecebbc4cee9-0",
+        "f-bbfd3eb04ecebbc4cee9-1",
+        "f-bbfd3eb04ecebbc4cee9-2",
+        "f-bbfd3eb04ecebbc4cee9-3",
+        "f-bbfd3eb04ecebbc4cee9-4",
+        "f-bbfd3eb04ecebbc4cee9-5",
+        "f-bbfd3eb04ecebbc4cee9-6"
+      ],
+      "facts": [
+        {
+          "id": "f-bbfd3eb04ecebbc4cee9",
+          "text": "Specific Fuel Consumption",
+          "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/specific-fuel-consumption"
+        },
+        {
+          "id": "f-bbfd3eb04ecebbc4cee9-0",
+          "text": "Senior Workforce Dev & Stakeholder Specialist To move an airplane through the air, a propulsion system is used to generate thrust.",
+          "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/specific-fuel-consumption"
+        },
+        {
+          "id": "f-bbfd3eb04ecebbc4cee9-1",
+          "text": "The amount of thrust an engine generates is important.",
+          "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/specific-fuel-consumption"
+        },
+        {
+          "id": "f-bbfd3eb04ecebbc4cee9-2",
+          "text": "But the amount of fuel used to generate that thrust is sometimes more important, because the airplane has to lift and carry the fuel throughout the flight.",
+          "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/specific-fuel-consumption"
+        },
+        {
+          "id": "f-bbfd3eb04ecebbc4cee9-3",
+          "text": "Engineers use an efficiency factor, called thrust specific fuel consumption, to characterize an engine’s fuel efficiency.",
+          "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/specific-fuel-consumption"
+        },
+        {
+          "id": "f-bbfd3eb04ecebbc4cee9-4",
+          "text": "“Thrust specific fuel consumption” is quite a mouthful, so engineers usually just call it the engine’s TSFC .",
+          "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/specific-fuel-consumption"
+        },
+        {
+          "id": "f-bbfd3eb04ecebbc4cee9-5",
+          "text": "What does TSFC mean?",
+          "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/specific-fuel-consumption"
+        },
+        {
+          "id": "f-bbfd3eb04ecebbc4cee9-6",
+          "text": "The fuel consumption of TSFC is “how much fuel the engine burns each hour.” The specific of TSFC is a scientific term meaning “divided by mass or weight.” In this case, specific means “per pound (Newton) of thrust.” The thrust of TSFC is included to indicate that we are talking about gas turbine engines.",
+          "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/specific-fuel-consumption"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [
+    {
+      "id": "q-8f15f9dccbff3832ee23",
+      "question": "Complete the headline you read: “Nearly £400 million paid to future-proof farms, nature and food ____”",
+      "choices": [
+        "security",
+        "Consumption",
+        "Along"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “Nearly £400 million paid to future-proof farms, nature and food security”.",
+      "story_id": "8f15f9dccbff3832ee23",
+      "fact_id": "f-8f15f9dccbff3832ee23"
+    },
+    {
+      "id": "q-20a4a50b58ba3e36ad52",
+      "question": "Complete the headline you read: “____ Fire Operations Planned Along Natchez Trace Parkway Through May 2027”",
+      "choices": [
+        "Prescribed",
+        "Nearly",
+        "Consumption"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “Prescribed Fire Operations Planned Along Natchez Trace Parkway Through May 2027”.",
+      "story_id": "20a4a50b58ba3e36ad52",
+      "fact_id": "f-20a4a50b58ba3e36ad52"
+    },
+    {
+      "id": "q-417124e6458960114a32",
+      "question": "Complete the headline you read: “Firm is first recipient of fund to drive jobs and ____ in Tata Steel supply chain”",
+      "choices": [
+        "investment",
+        "Along",
+        "Consumption"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “Firm is first recipient of fund to drive jobs and investment in Tata Steel supply chain”.",
+      "story_id": "417124e6458960114a32",
+      "fact_id": "f-417124e6458960114a32"
+    },
+    {
+      "id": "q-00c7c99df325e2295037",
+      "question": "Complete the headline you read: “UK joins nine other nations in Norway to discuss space ____”",
+      "choices": [
+        "Consumption",
+        "Along",
+        "security"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “UK joins nine other nations in Norway to discuss space security”.",
+      "story_id": "00c7c99df325e2295037",
+      "fact_id": "f-00c7c99df325e2295037"
+    },
+    {
+      "id": "q-bbfd3eb04ecebbc4cee9",
+      "question": "Complete the headline you read: “Specific Fuel ____”",
+      "choices": [
+        "Natchez",
+        "Consumption",
+        "Along"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Specific Fuel Consumption”.",
+      "story_id": "bbfd3eb04ecebbc4cee9",
+      "fact_id": "f-bbfd3eb04ecebbc4cee9"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
