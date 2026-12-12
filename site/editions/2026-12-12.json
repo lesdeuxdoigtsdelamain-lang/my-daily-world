@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-12-en-GB",
+  "edition_date": "2026-12-12",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-12T16:21:58.378728Z",
+  "mode": "compact",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 2,
+  "stories": [
+    {
+      "id": "cfce7b45b1cd34658a3c",
+      "category": "World",
+      "title": "Q&A: Meet Kambai Akau, Tyap Language Activist",
+      "summary": "This interview is part of the African Languages Digital Activism series by Rising Voices, highlighting the personal journeys of activists working to preserve, promote, and revitalise African languages. Through their stories, the series explores the role of digital platforms, community initiatives, and local knowledge in strengthening the presence of African languages both online and offline. In this edition, Umasoye speaks with Kambai Akau, a language activist from Nigeria working to promote the Tyap Language . He co-founded the Tyap Wikimedians User Group, registered in Nigeria as the Tyap Wikimedians Organisation, and established the Tyap Language Institute of Nigeria (TyaLIN). Through these initiatives, he advances language development, open knowledge, literacy, mentorship, community building, and cultural advocacy through online and in-person programs. He sees himself as an ambassador for the Middle Belt’s linguistic and cultural heritage.",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": {
+        "word": "heritage",
+        "definition": "Things from the past that people value and pass on."
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for World",
+        "credit": "Sam Hood",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/12/qa-meet-kambai-akau-tyap-language-activist",
+          "published_at": "2026-12-12T01:37:10Z",
+          "retrieved_at": "2026-12-12T16:21:58.378728Z",
+          "source_title": "Q&A: Meet Kambai Akau, Tyap Language Activist",
+          "event_date": null,
+          "author": "Franca Umasoye Igwe",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-cfce7b45b1cd34658a3c",
+        "f-cfce7b45b1cd34658a3c-0",
+        "f-cfce7b45b1cd34658a3c-1",
+        "f-cfce7b45b1cd34658a3c-2",
+        "f-cfce7b45b1cd34658a3c-3",
+        "f-cfce7b45b1cd34658a3c-4",
+        "f-cfce7b45b1cd34658a3c-5"
+      ],
+      "facts": [
+        {
+          "id": "f-cfce7b45b1cd34658a3c",
+          "text": "Q&A: Meet Kambai Akau, Tyap Language Activist",
+          "source_url": "https://globalvoices.org/2026/12/12/qa-meet-kambai-akau-tyap-language-activist"
+        },
+        {
+          "id": "f-cfce7b45b1cd34658a3c-0",
+          "text": "This interview is part of the African Languages Digital Activism series by Rising Voices, highlighting the personal journeys of activists working to preserve, promote, and revitalise African languages.",
+          "source_url": "https://globalvoices.org/2026/12/12/qa-meet-kambai-akau-tyap-language-activist"
+        },
+        {
+          "id": "f-cfce7b45b1cd34658a3c-1",
+          "text": "Through their stories, the series explores the role of digital platforms, community initiatives, and local knowledge in strengthening the presence of African languages both online and offline.",
+          "source_url": "https://globalvoices.org/2026/12/12/qa-meet-kambai-akau-tyap-language-activist"
+        },
+        {
+          "id": "f-cfce7b45b1cd34658a3c-2",
+          "text": "In this edition, Umasoye speaks with Kambai Akau, a language activist from Nigeria working to promote the Tyap Language .",
+          "source_url": "https://globalvoices.org/2026/12/12/qa-meet-kambai-akau-tyap-language-activist"
+        },
+        {
+          "id": "f-cfce7b45b1cd34658a3c-3",
+          "text": "He co-founded the Tyap Wikimedians User Group, registered in Nigeria as the Tyap Wikimedians Organisation, and established the Tyap Language Institute of Nigeria (TyaLIN).",
+          "source_url": "https://globalvoices.org/2026/12/12/qa-meet-kambai-akau-tyap-language-activist"
+        },
+        {
+          "id": "f-cfce7b45b1cd34658a3c-4",
+          "text": "Through these initiatives, he advances language development, open knowledge, literacy, mentorship, community building, and cultural advocacy through online and in-person programs.",
+          "source_url": "https://globalvoices.org/2026/12/12/qa-meet-kambai-akau-tyap-language-activist"
+        },
+        {
+          "id": "f-cfce7b45b1cd34658a3c-5",
+          "text": "He sees himself as an ambassador for the Middle Belt’s linguistic and cultural heritage.",
+          "source_url": "https://globalvoices.org/2026/12/12/qa-meet-kambai-akau-tyap-language-activist"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [],
+  "sample": false,
+  "sample_label": null
+}
