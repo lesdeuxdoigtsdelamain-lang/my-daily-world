@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-13-en-GB",
+  "edition_date": "2026-12-13",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-13T17:16:45.258773Z",
+  "mode": "compact",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 2,
+  "stories": [
+    {
+      "id": "8822a347b120b1eb71f5",
+      "category": "Science & Tech",
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakhstan Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development Zhaslan Madiyev signed the accords in Miami Beach on the sidelines of the Group of 20 Leaders’ Summit. NASA Administrator Jared Isaacman and State Department Assistant Secretary for South and Central Asian Affairs S. Paul Kapur were also present. “Kazakhstan has been at the center of humanity’s journey into space from the very beginning, and today we are proud to welcome them to the Artemis Accords and the growing coalition helping shape the future of exploration,” said Isaacman.",
+      "why_it_matters": "Science news is a chance to ask what the evidence shows and what is still being studied.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year",
+          "published_at": "2026-12-13T16:59:26Z",
+          "retrieved_at": "2026-12-13T17:16:45.258773Z",
+          "source_title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+          "event_date": null,
+          "author": "Elizabeth Shaw",
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-8822a347b120b1eb71f5",
+        "f-8822a347b120b1eb71f5-0",
+        "f-8822a347b120b1eb71f5-1",
+        "f-8822a347b120b1eb71f5-2",
+        "f-8822a347b120b1eb71f5-3",
+        "f-8822a347b120b1eb71f5-4"
+      ],
+      "facts": [
+        {
+          "id": "f-8822a347b120b1eb71f5",
+          "text": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+          "source_url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year"
+        },
+        {
+          "id": "f-8822a347b120b1eb71f5-0",
+          "text": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration.",
+          "source_url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year"
+        },
+        {
+          "id": "f-8822a347b120b1eb71f5-1",
+          "text": "This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.",
+          "source_url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year"
+        },
+        {
+          "id": "f-8822a347b120b1eb71f5-2",
+          "text": "Kazakhstan Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development Zhaslan Madiyev signed the accords in Miami Beach on the sidelines of the Group of 20 Leaders’ Summit.",
+          "source_url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year"
+        },
+        {
+          "id": "f-8822a347b120b1eb71f5-3",
+          "text": "NASA Administrator Jared Isaacman and State Department Assistant Secretary for South and Central Asian Affairs S. Paul Kapur were also present.",
+          "source_url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year"
+        },
+        {
+          "id": "f-8822a347b120b1eb71f5-4",
+          "text": "“Kazakhstan has been at the center of humanity’s journey into space from the very beginning, and today we are proud to welcome them to the Artemis Accords and the growing coalition helping shape the future of exploration,” said Isaacman.",
+          "source_url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [],
+  "sample": false,
+  "sample_label": null
+}
