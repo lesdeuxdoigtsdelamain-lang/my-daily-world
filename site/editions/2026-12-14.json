@@ -1,0 +1,458 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-14-en-GB",
+  "edition_date": "2026-12-14",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-14T16:52:40.296157Z",
+  "mode": "full",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 6,
+  "stories": [
+    {
+      "id": "5a97f7e6e90c7cb10c00",
+      "category": "World",
+      "title": "Learning lessons from international skills systems",
+      "summary": "A new study of how countries across the world track and respond to workforce skills challenges has been published by Skills England. This International Approaches to Addressing Skills Needs report presents findings from Korea, Germany, Australia, Florida (USA), Denmark, Estonia, the Netherlands and Singapore. For example, the Korean system features strong national coordination, sector skills councils, and the systematic use of employer-defined competency standards to inform training and qualifications. Most schemes to redress skills mismatches in Germany are targeted at employers. This includes tailored training, subsidies to businesses, and support for smaller to medium-size enterprises to fill vacancies with suitable young people. Australia uses monthly vacancy data and employer surveys to produce reports that inform both skills and immigration policy. And the system in Florida, USA, devolves responsibility to sub-regional Local Workforce Development Boards.",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/learning-lessons-from-international-skills-systems",
+          "published_at": "2026-12-14T16:50:40Z",
+          "retrieved_at": "2026-12-14T16:52:40.296157Z",
+          "source_title": "Learning lessons from international skills systems",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-5a97f7e6e90c7cb10c00",
+        "f-5a97f7e6e90c7cb10c00-0",
+        "f-5a97f7e6e90c7cb10c00-1",
+        "f-5a97f7e6e90c7cb10c00-2",
+        "f-5a97f7e6e90c7cb10c00-3",
+        "f-5a97f7e6e90c7cb10c00-4",
+        "f-5a97f7e6e90c7cb10c00-5",
+        "f-5a97f7e6e90c7cb10c00-6"
+      ],
+      "facts": [
+        {
+          "id": "f-5a97f7e6e90c7cb10c00",
+          "text": "Learning lessons from international skills systems",
+          "source_url": "https://www.gov.uk/government/news/learning-lessons-from-international-skills-systems"
+        },
+        {
+          "id": "f-5a97f7e6e90c7cb10c00-0",
+          "text": "A new study of how countries across the world track and respond to workforce skills challenges has been published by Skills England.",
+          "source_url": "https://www.gov.uk/government/news/learning-lessons-from-international-skills-systems"
+        },
+        {
+          "id": "f-5a97f7e6e90c7cb10c00-1",
+          "text": "This International Approaches to Addressing Skills Needs report presents findings from Korea, Germany, Australia, Florida (USA), Denmark, Estonia, the Netherlands and Singapore.",
+          "source_url": "https://www.gov.uk/government/news/learning-lessons-from-international-skills-systems"
+        },
+        {
+          "id": "f-5a97f7e6e90c7cb10c00-2",
+          "text": "For example, the Korean system features strong national coordination, sector skills councils, and the systematic use of employer-defined competency standards to inform training and qualifications.",
+          "source_url": "https://www.gov.uk/government/news/learning-lessons-from-international-skills-systems"
+        },
+        {
+          "id": "f-5a97f7e6e90c7cb10c00-3",
+          "text": "Most schemes to redress skills mismatches in Germany are targeted at employers.",
+          "source_url": "https://www.gov.uk/government/news/learning-lessons-from-international-skills-systems"
+        },
+        {
+          "id": "f-5a97f7e6e90c7cb10c00-4",
+          "text": "This includes tailored training, subsidies to businesses, and support for smaller to medium-size enterprises to fill vacancies with suitable young people.",
+          "source_url": "https://www.gov.uk/government/news/learning-lessons-from-international-skills-systems"
+        },
+        {
+          "id": "f-5a97f7e6e90c7cb10c00-5",
+          "text": "Australia uses monthly vacancy data and employer surveys to produce reports that inform both skills and immigration policy.",
+          "source_url": "https://www.gov.uk/government/news/learning-lessons-from-international-skills-systems"
+        },
+        {
+          "id": "f-5a97f7e6e90c7cb10c00-6",
+          "text": "And the system in Florida, USA, devolves responsibility to sub-regional Local Workforce Development Boards.",
+          "source_url": "https://www.gov.uk/government/news/learning-lessons-from-international-skills-systems"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "02a91bedc515f4b95898",
+      "category": "UK",
+      "title": "New powers to detect, deter and defeat hostile drones",
+      "summary": "New powers to tackle hostile drones, strengthen security at defence sites, and improve support for Service personnel and their families New powers to tackle hostile drones, strengthen security at defence sites, and improve support for Service personnel and their families have today (14 December) become law, following Royal Assent for the Armed Forces Act. The Armed Forces Act 2026 introduces new powers to detect, deter and defeat hostile drones targeting defence sites, property and activities across the UK, strengthening the military’s ability to respond to increasingly sophisticated threats. The measures will allow defence personnel to use approved counter-drone equipment against threatening uncrewed systems, including drones operating in the air, on water and underwater. The legislation comes as defence strengthens protection around military establishments, with restricted drone airspace being extended to a further 155 defence sites by the end of the year, building on restrictions introduced at 44 sites in February.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Countryside_View_-_geograph.org.uk_-_55826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Donald Bain",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_View_-_geograph.org.uk_-_55826.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones",
+          "published_at": "2026-12-14T16:11:59Z",
+          "retrieved_at": "2026-12-14T16:52:40.296157Z",
+          "source_title": "New powers to detect, deter and defeat hostile drones",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-02a91bedc515f4b95898",
+        "f-02a91bedc515f4b95898-0",
+        "f-02a91bedc515f4b95898-1",
+        "f-02a91bedc515f4b95898-2",
+        "f-02a91bedc515f4b95898-3"
+      ],
+      "facts": [
+        {
+          "id": "f-02a91bedc515f4b95898",
+          "text": "New powers to detect, deter and defeat hostile drones",
+          "source_url": "https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones"
+        },
+        {
+          "id": "f-02a91bedc515f4b95898-0",
+          "text": "New powers to tackle hostile drones, strengthen security at defence sites, and improve support for Service personnel and their families New powers to tackle hostile drones, strengthen security at defence sites, and improve support for Service personnel and their families have today (14 December) become law, following Royal Assent for the Armed Forces Act.",
+          "source_url": "https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones"
+        },
+        {
+          "id": "f-02a91bedc515f4b95898-1",
+          "text": "The Armed Forces Act 2026 introduces new powers to detect, deter and defeat hostile drones targeting defence sites, property and activities across the UK, strengthening the military’s ability to respond to increasingly sophisticated threats.",
+          "source_url": "https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones"
+        },
+        {
+          "id": "f-02a91bedc515f4b95898-2",
+          "text": "The measures will allow defence personnel to use approved counter-drone equipment against threatening uncrewed systems, including drones operating in the air, on water and underwater.",
+          "source_url": "https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones"
+        },
+        {
+          "id": "f-02a91bedc515f4b95898-3",
+          "text": "The legislation comes as defence strengthens protection around military establishments, with restricted drone airspace being extended to a further 155 defence sites by the end of the year, building on restrictions introduced at 44 sites in February.",
+          "source_url": "https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "b37ec0a4d28f2b958662",
+      "category": "Environment",
+      "title": "Record Heat in California’s Coastal Waters",
+      "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs. The waters off the coast of California are running hot. The effects of a strengthening El Niño, stacked on top of an existing marine heat wave and long-term ocean warming, pushed sea surface temperatures into record-breaking territory in autumn 2026. What’s more, the thermal expansion of water has led to significant temporary rises in sea level along the coast, and the prolonged stretch of unusual ocean heat is disrupting fisheries and marine ecosystems. This map shows sea surface temperature anomalies on December 9, 2026, when many areas were more than 9 degrees Fahrenheit (5 degrees Celsius) warmer than average (darkest red).",
+      "why_it_matters": "Environmental news can help us learn about the world we share.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Environment",
+        "credit": "Unknown author Unknown author",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters",
+          "published_at": "2026-12-14T05:01:00Z",
+          "retrieved_at": "2026-12-14T16:52:40.296157Z",
+          "source_title": "Record Heat in California’s Coastal Waters",
+          "event_date": null,
+          "author": null,
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-b37ec0a4d28f2b958662",
+        "f-b37ec0a4d28f2b958662-0",
+        "f-b37ec0a4d28f2b958662-1",
+        "f-b37ec0a4d28f2b958662-2",
+        "f-b37ec0a4d28f2b958662-3",
+        "f-b37ec0a4d28f2b958662-4"
+      ],
+      "facts": [
+        {
+          "id": "f-b37ec0a4d28f2b958662",
+          "text": "Record Heat in California’s Coastal Waters",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters"
+        },
+        {
+          "id": "f-b37ec0a4d28f2b958662-0",
+          "text": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters"
+        },
+        {
+          "id": "f-b37ec0a4d28f2b958662-1",
+          "text": "The waters off the coast of California are running hot.",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters"
+        },
+        {
+          "id": "f-b37ec0a4d28f2b958662-2",
+          "text": "The effects of a strengthening El Niño, stacked on top of an existing marine heat wave and long-term ocean warming, pushed sea surface temperatures into record-breaking territory in autumn 2026.",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters"
+        },
+        {
+          "id": "f-b37ec0a4d28f2b958662-3",
+          "text": "What’s more, the thermal expansion of water has led to significant temporary rises in sea level along the coast, and the prolonged stretch of unusual ocean heat is disrupting fisheries and marine ecosystems.",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters"
+        },
+        {
+          "id": "f-b37ec0a4d28f2b958662-4",
+          "text": "This map shows sea surface temperature anomalies on December 9, 2026, when many areas were more than 9 degrees Fahrenheit (5 degrees Celsius) warmer than average (darkest red).",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "857fca0def6a8fe5e264",
+      "category": "Sport",
+      "title": "Sporting Events Act becomes law, helping UK bid for and host Major Events",
+      "summary": "The Sporting Events Act has received Royal Assent and is now law, giving the UK new powers to help bid for and host major international sporting events. The UK is in the best position yet to host the world’s biggest sporting events, as the Sporting Events Act receives Royal Assent and becomes law. Just weeks ago the UK was awarded the FIFA Women’s World Cup in 2035, and with UEFA EURO 2028 coming to the UK and Ireland in just 18 months’ time, the government has further cemented the UK’s position as a world-leading host. The new Sporting Events Act will make it easier to bid for, secure and deliver major sporting events in the future, with UEFA EURO 2028 the first major event to benefit from the new legislation.",
+      "why_it_matters": "Sport offers opportunities to learn about teamwork, practice and fair play.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Exeter_Arena_Athletics_Stadium_-_geograph.org.uk_-_1126689.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Sport",
+        "credit": "Jan Baker",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Exeter_Arena_Athletics_Stadium_-_geograph.org.uk_-_1126689.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/sporting-events-act-becomes-law-helping-uk-bid-for-and-host-major-events",
+          "published_at": "2026-12-14T16:08:54Z",
+          "retrieved_at": "2026-12-14T16:52:40.296157Z",
+          "source_title": "Sporting Events Act becomes law, helping UK bid for and host Major Events",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-857fca0def6a8fe5e264",
+        "f-857fca0def6a8fe5e264-0",
+        "f-857fca0def6a8fe5e264-1",
+        "f-857fca0def6a8fe5e264-2",
+        "f-857fca0def6a8fe5e264-3"
+      ],
+      "facts": [
+        {
+          "id": "f-857fca0def6a8fe5e264",
+          "text": "Sporting Events Act becomes law, helping UK bid for and host Major Events",
+          "source_url": "https://www.gov.uk/government/news/sporting-events-act-becomes-law-helping-uk-bid-for-and-host-major-events"
+        },
+        {
+          "id": "f-857fca0def6a8fe5e264-0",
+          "text": "The Sporting Events Act has received Royal Assent and is now law, giving the UK new powers to help bid for and host major international sporting events.",
+          "source_url": "https://www.gov.uk/government/news/sporting-events-act-becomes-law-helping-uk-bid-for-and-host-major-events"
+        },
+        {
+          "id": "f-857fca0def6a8fe5e264-1",
+          "text": "The UK is in the best position yet to host the world’s biggest sporting events, as the Sporting Events Act receives Royal Assent and becomes law.",
+          "source_url": "https://www.gov.uk/government/news/sporting-events-act-becomes-law-helping-uk-bid-for-and-host-major-events"
+        },
+        {
+          "id": "f-857fca0def6a8fe5e264-2",
+          "text": "Just weeks ago the UK was awarded the FIFA Women’s World Cup in 2035, and with UEFA EURO 2028 coming to the UK and Ireland in just 18 months’ time, the government has further cemented the UK’s position as a world-leading host.",
+          "source_url": "https://www.gov.uk/government/news/sporting-events-act-becomes-law-helping-uk-bid-for-and-host-major-events"
+        },
+        {
+          "id": "f-857fca0def6a8fe5e264-3",
+          "text": "The new Sporting Events Act will make it easier to bid for, secure and deliver major sporting events in the future, with UEFA EURO 2028 the first major event to benefit from the new legislation.",
+          "source_url": "https://www.gov.uk/government/news/sporting-events-act-becomes-law-helping-uk-bid-for-and-host-major-events"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "9c853770a0a2ce364be5",
+      "category": "Science & Tech",
+      "title": "NASA Data to Discovery Challenge",
+      "summary": "NASA’s Open Science Data Repository (OSDR) holds biological and environmental data from experiments in spaceflight and in simulated space conditions, covering mice, fruit flies, plants, humans, and microbes. While each study was designed to address its own unique question, together the studies could yield more insights than anticipated. Because OSDR records follow shared ontologies and metadata formats, data from different studies can be compared, combined, and reanalyzed to reveal findings that no single experiment was built to find. The NASA Data to Discovery Challenge invites researchers to put that data to work. Participants will mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions. The challenge is open to researchers at any career stage and in any relevant field, as well as independent and citizen scientists. The challenge has two tracks.",
+      "why_it_matters": "Science news is a chance to ask what the evidence shows and what is still being studied.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge",
+          "published_at": "2026-12-14T14:44:48Z",
+          "retrieved_at": "2026-12-14T16:52:40.296157Z",
+          "source_title": "NASA Data to Discovery Challenge",
+          "event_date": null,
+          "author": "Bailey Light",
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-9c853770a0a2ce364be5",
+        "f-9c853770a0a2ce364be5-0",
+        "f-9c853770a0a2ce364be5-1",
+        "f-9c853770a0a2ce364be5-2",
+        "f-9c853770a0a2ce364be5-3",
+        "f-9c853770a0a2ce364be5-4",
+        "f-9c853770a0a2ce364be5-5",
+        "f-9c853770a0a2ce364be5-6"
+      ],
+      "facts": [
+        {
+          "id": "f-9c853770a0a2ce364be5",
+          "text": "NASA Data to Discovery Challenge",
+          "source_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge"
+        },
+        {
+          "id": "f-9c853770a0a2ce364be5-0",
+          "text": "NASA’s Open Science Data Repository (OSDR) holds biological and environmental data from experiments in spaceflight and in simulated space conditions, covering mice, fruit flies, plants, humans, and microbes.",
+          "source_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge"
+        },
+        {
+          "id": "f-9c853770a0a2ce364be5-1",
+          "text": "While each study was designed to address its own unique question, together the studies could yield more insights than anticipated.",
+          "source_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge"
+        },
+        {
+          "id": "f-9c853770a0a2ce364be5-2",
+          "text": "Because OSDR records follow shared ontologies and metadata formats, data from different studies can be compared, combined, and reanalyzed to reveal findings that no single experiment was built to find.",
+          "source_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge"
+        },
+        {
+          "id": "f-9c853770a0a2ce364be5-3",
+          "text": "The NASA Data to Discovery Challenge invites researchers to put that data to work.",
+          "source_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge"
+        },
+        {
+          "id": "f-9c853770a0a2ce364be5-4",
+          "text": "Participants will mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+          "source_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge"
+        },
+        {
+          "id": "f-9c853770a0a2ce364be5-5",
+          "text": "The challenge is open to researchers at any career stage and in any relevant field, as well as independent and citizen scientists.",
+          "source_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge"
+        },
+        {
+          "id": "f-9c853770a0a2ce364be5-6",
+          "text": "The challenge has two tracks.",
+          "source_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [
+    {
+      "id": "q-5a97f7e6e90c7cb10c00",
+      "question": "Complete the headline you read: “Learning lessons from ____ skills systems”",
+      "choices": [
+        "California",
+        "international",
+        "Challenge"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Learning lessons from international skills systems”.",
+      "story_id": "5a97f7e6e90c7cb10c00",
+      "fact_id": "f-5a97f7e6e90c7cb10c00"
+    },
+    {
+      "id": "q-02a91bedc515f4b95898",
+      "question": "Complete the headline you read: “New powers to detect, deter and defeat ____ drones”",
+      "choices": [
+        "California",
+        "hostile",
+        "Challenge"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “New powers to detect, deter and defeat hostile drones”.",
+      "story_id": "02a91bedc515f4b95898",
+      "fact_id": "f-02a91bedc515f4b95898"
+    },
+    {
+      "id": "q-b37ec0a4d28f2b958662",
+      "question": "Complete the headline you read: “Record Heat in ____’s Coastal Waters”",
+      "choices": [
+        "Challenge",
+        "California",
+        "Discovery"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Record Heat in California’s Coastal Waters”.",
+      "story_id": "b37ec0a4d28f2b958662",
+      "fact_id": "f-b37ec0a4d28f2b958662"
+    },
+    {
+      "id": "q-857fca0def6a8fe5e264",
+      "question": "Complete the headline you read: “____ Events Act becomes law, helping UK bid for and host Major Events”",
+      "choices": [
+        "California",
+        "Challenge",
+        "Sporting"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Sporting Events Act becomes law, helping UK bid for and host Major Events”.",
+      "story_id": "857fca0def6a8fe5e264",
+      "fact_id": "f-857fca0def6a8fe5e264"
+    },
+    {
+      "id": "q-9c853770a0a2ce364be5",
+      "question": "Complete the headline you read: “NASA Data to ____ Challenge”",
+      "choices": [
+        "Coastal",
+        "Discovery",
+        "California"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “NASA Data to Discovery Challenge”.",
+      "story_id": "9c853770a0a2ce364be5",
+      "fact_id": "f-9c853770a0a2ce364be5"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
