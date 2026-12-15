@@ -1,0 +1,485 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-15-en-GB",
+  "edition_date": "2026-12-15",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-15T16:51:30.426019Z",
+  "mode": "full",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 6,
+  "stories": [
+    {
+      "id": "4fae273354dafa229c28",
+      "category": "UK",
+      "title": "Member appointed to the Independent Advisory Panel on Deaths in Detention",
+      "summary": "The Lord Chancellor has approved Sarah Cooke OBE’s appointment as a member of the Independent Advisory Panel on Deaths in Detention. The Lord Chancellor has approved the appointment of Sarah Cooke OBE as a member of the Independent Advisory Panel on Deaths in Detention for a period of 3 years from 4 January 2027. Established in 2009, the Independent Advisory Panel on Deaths in Detention (IAPDD) forms part of the Ministerial Council on Deaths in Detention in England and Wales. The IAPDD provides expert advice and challenge to Ministers, departments, and agencies with the central aim of preventing deaths in detention. This appointment is made by the Secretary of State for Justice in consultation with the Department of Health and Social Care and the Home Office, who co-sponsor and co-fund the IAPDD. Appointments are regulated by the Commissioner for Public Appointments and recruitment processes comply with the Governance Code on Public Appointments.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Countryside_View_-_geograph.org.uk_-_55826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Donald Bain",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_View_-_geograph.org.uk_-_55826.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/member-appointed-to-the-independent-advisory-panel-on-deaths-in-detention",
+          "published_at": "2026-12-15T16:42:42Z",
+          "retrieved_at": "2026-12-15T16:51:30.426019Z",
+          "source_title": "Member appointed to the Independent Advisory Panel on Deaths in Detention",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-4fae273354dafa229c28",
+        "f-4fae273354dafa229c28-0",
+        "f-4fae273354dafa229c28-1",
+        "f-4fae273354dafa229c28-2",
+        "f-4fae273354dafa229c28-3",
+        "f-4fae273354dafa229c28-4",
+        "f-4fae273354dafa229c28-5"
+      ],
+      "facts": [
+        {
+          "id": "f-4fae273354dafa229c28",
+          "text": "Member appointed to the Independent Advisory Panel on Deaths in Detention",
+          "source_url": "https://www.gov.uk/government/news/member-appointed-to-the-independent-advisory-panel-on-deaths-in-detention"
+        },
+        {
+          "id": "f-4fae273354dafa229c28-0",
+          "text": "The Lord Chancellor has approved Sarah Cooke OBE’s appointment as a member of the Independent Advisory Panel on Deaths in Detention.",
+          "source_url": "https://www.gov.uk/government/news/member-appointed-to-the-independent-advisory-panel-on-deaths-in-detention"
+        },
+        {
+          "id": "f-4fae273354dafa229c28-1",
+          "text": "The Lord Chancellor has approved the appointment of Sarah Cooke OBE as a member of the Independent Advisory Panel on Deaths in Detention for a period of 3 years from 4 January 2027.",
+          "source_url": "https://www.gov.uk/government/news/member-appointed-to-the-independent-advisory-panel-on-deaths-in-detention"
+        },
+        {
+          "id": "f-4fae273354dafa229c28-2",
+          "text": "Established in 2009, the Independent Advisory Panel on Deaths in Detention (IAPDD) forms part of the Ministerial Council on Deaths in Detention in England and Wales.",
+          "source_url": "https://www.gov.uk/government/news/member-appointed-to-the-independent-advisory-panel-on-deaths-in-detention"
+        },
+        {
+          "id": "f-4fae273354dafa229c28-3",
+          "text": "The IAPDD provides expert advice and challenge to Ministers, departments, and agencies with the central aim of preventing deaths in detention.",
+          "source_url": "https://www.gov.uk/government/news/member-appointed-to-the-independent-advisory-panel-on-deaths-in-detention"
+        },
+        {
+          "id": "f-4fae273354dafa229c28-4",
+          "text": "This appointment is made by the Secretary of State for Justice in consultation with the Department of Health and Social Care and the Home Office, who co-sponsor and co-fund the IAPDD.",
+          "source_url": "https://www.gov.uk/government/news/member-appointed-to-the-independent-advisory-panel-on-deaths-in-detention"
+        },
+        {
+          "id": "f-4fae273354dafa229c28-5",
+          "text": "Appointments are regulated by the Commissioner for Public Appointments and recruitment processes comply with the Governance Code on Public Appointments.",
+          "source_url": "https://www.gov.uk/government/news/member-appointed-to-the-independent-advisory-panel-on-deaths-in-detention"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "f3e2b03ce8c2b41bd1a9",
+      "category": "World",
+      "title": "How Filipino internet users pushed back against the Discord platform ban",
+      "summary": "Students and educators use the internet in schools. CC BY-SA 4.0 This post is part of Global Voices’ December 2026 Spotlight series, “ Digital communities .” In this Spotlight, Global Voices, in partnership with Ranking Digital Rights , will explore the multiverse of digital communities — starting with our own. You can support this coverage by donating here . Philippine authorities blocked Discord on the evening of September 23, 2026, to pressure the platform to comply with new government regulations requiring tech companies to establish a local presence in the country. While the move was supposedly meant to apprehend violent extremists and online predators, the people who actually lost access were night-shift remote workers, freelancers, students, gamers, and faith communities. The ban drew widespread backlash from users and was lifted less than a day later, after the tech company pledged to improve child safety mechanisms.",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/15/how-filipino-internet-users-pushed-back-against-the-discord-platform-ban",
+          "published_at": "2026-12-15T08:27:37Z",
+          "retrieved_at": "2026-12-15T16:51:30.426019Z",
+          "source_title": "How Filipino internet users pushed back against the Discord platform ban",
+          "event_date": null,
+          "author": "Mong Palatino",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-f3e2b03ce8c2b41bd1a9",
+        "f-f3e2b03ce8c2b41bd1a9-0",
+        "f-f3e2b03ce8c2b41bd1a9-1",
+        "f-f3e2b03ce8c2b41bd1a9-2",
+        "f-f3e2b03ce8c2b41bd1a9-3",
+        "f-f3e2b03ce8c2b41bd1a9-4",
+        "f-f3e2b03ce8c2b41bd1a9-5"
+      ],
+      "facts": [
+        {
+          "id": "f-f3e2b03ce8c2b41bd1a9",
+          "text": "How Filipino internet users pushed back against the Discord platform ban",
+          "source_url": "https://globalvoices.org/2026/12/15/how-filipino-internet-users-pushed-back-against-the-discord-platform-ban"
+        },
+        {
+          "id": "f-f3e2b03ce8c2b41bd1a9-0",
+          "text": "Students and educators use the internet in schools.",
+          "source_url": "https://globalvoices.org/2026/12/15/how-filipino-internet-users-pushed-back-against-the-discord-platform-ban"
+        },
+        {
+          "id": "f-f3e2b03ce8c2b41bd1a9-1",
+          "text": "CC BY-SA 4.0 This post is part of Global Voices’ December 2026 Spotlight series, “ Digital communities .” In this Spotlight, Global Voices, in partnership with Ranking Digital Rights , will explore the multiverse of digital communities — starting with our own.",
+          "source_url": "https://globalvoices.org/2026/12/15/how-filipino-internet-users-pushed-back-against-the-discord-platform-ban"
+        },
+        {
+          "id": "f-f3e2b03ce8c2b41bd1a9-2",
+          "text": "You can support this coverage by donating here .",
+          "source_url": "https://globalvoices.org/2026/12/15/how-filipino-internet-users-pushed-back-against-the-discord-platform-ban"
+        },
+        {
+          "id": "f-f3e2b03ce8c2b41bd1a9-3",
+          "text": "Philippine authorities blocked Discord on the evening of September 23, 2026, to pressure the platform to comply with new government regulations requiring tech companies to establish a local presence in the country.",
+          "source_url": "https://globalvoices.org/2026/12/15/how-filipino-internet-users-pushed-back-against-the-discord-platform-ban"
+        },
+        {
+          "id": "f-f3e2b03ce8c2b41bd1a9-4",
+          "text": "While the move was supposedly meant to apprehend violent extremists and online predators, the people who actually lost access were night-shift remote workers, freelancers, students, gamers, and faith communities.",
+          "source_url": "https://globalvoices.org/2026/12/15/how-filipino-internet-users-pushed-back-against-the-discord-platform-ban"
+        },
+        {
+          "id": "f-f3e2b03ce8c2b41bd1a9-5",
+          "text": "The ban drew widespread backlash from users and was lifted less than a day later, after the tech company pledged to improve child safety mechanisms.",
+          "source_url": "https://globalvoices.org/2026/12/15/how-filipino-internet-users-pushed-back-against-the-discord-platform-ban"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "474d79acb713c5d37727",
+      "category": "Money & Business",
+      "title": "UK statements at the December 2026 World Trade Organization General Council",
+      "summary": "Delivered by the UK's Permanent Representative to the WTO and UN, Kumar Iyer. Item 7: Incorporation of the Investment Facilitation for Development Agreement into Annex 4 of the WTO Agreement – Draft Decision – Communication from the Members parties to the IFDA (WT/GC/W/927/Rev.5) The UK would like to start by welcoming our new colleagues and wishing a fond farewell to those who are departing us. There is a $4 trillion shortfall in achieving the Sustainable Development Goals. Governments around the world will not be able to fill that gap. We need the private sector and we need cross-border investment. The IFDA is a critical enabler of that investment. Failure to incorporate that in Annex 4 will restrict the delivery of the SDGs. Chair, WTO analysis shows that the IFDA will provide up to a 4.2% increase in GDP over 10 years, with the vast majority of the benefits going to developing countries.",
+      "why_it_matters": "Understanding money and business can help us make sense of everyday decisions.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/speeches/uk-statements-at-the-december-2026-world-trade-organization-general-council",
+          "published_at": "2026-12-15T16:43:20Z",
+          "retrieved_at": "2026-12-15T16:51:30.426019Z",
+          "source_title": "UK statements at the December 2026 World Trade Organization General Council",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-474d79acb713c5d37727",
+        "f-474d79acb713c5d37727-0",
+        "f-474d79acb713c5d37727-1",
+        "f-474d79acb713c5d37727-2",
+        "f-474d79acb713c5d37727-3",
+        "f-474d79acb713c5d37727-4",
+        "f-474d79acb713c5d37727-5",
+        "f-474d79acb713c5d37727-6",
+        "f-474d79acb713c5d37727-7"
+      ],
+      "facts": [
+        {
+          "id": "f-474d79acb713c5d37727",
+          "text": "UK statements at the December 2026 World Trade Organization General Council",
+          "source_url": "https://www.gov.uk/government/speeches/uk-statements-at-the-december-2026-world-trade-organization-general-council"
+        },
+        {
+          "id": "f-474d79acb713c5d37727-0",
+          "text": "Delivered by the UK's Permanent Representative to the WTO and UN, Kumar Iyer.",
+          "source_url": "https://www.gov.uk/government/speeches/uk-statements-at-the-december-2026-world-trade-organization-general-council"
+        },
+        {
+          "id": "f-474d79acb713c5d37727-1",
+          "text": "Item 7: Incorporation of the Investment Facilitation for Development Agreement into Annex 4 of the WTO Agreement – Draft Decision – Communication from the Members parties to the IFDA (WT/GC/W/927/Rev.5) The UK would like to start by welcoming our new colleagues and wishing a fond farewell to those who are departing us.",
+          "source_url": "https://www.gov.uk/government/speeches/uk-statements-at-the-december-2026-world-trade-organization-general-council"
+        },
+        {
+          "id": "f-474d79acb713c5d37727-2",
+          "text": "There is a $4 trillion shortfall in achieving the Sustainable Development Goals.",
+          "source_url": "https://www.gov.uk/government/speeches/uk-statements-at-the-december-2026-world-trade-organization-general-council"
+        },
+        {
+          "id": "f-474d79acb713c5d37727-3",
+          "text": "Governments around the world will not be able to fill that gap.",
+          "source_url": "https://www.gov.uk/government/speeches/uk-statements-at-the-december-2026-world-trade-organization-general-council"
+        },
+        {
+          "id": "f-474d79acb713c5d37727-4",
+          "text": "We need the private sector and we need cross-border investment.",
+          "source_url": "https://www.gov.uk/government/speeches/uk-statements-at-the-december-2026-world-trade-organization-general-council"
+        },
+        {
+          "id": "f-474d79acb713c5d37727-5",
+          "text": "The IFDA is a critical enabler of that investment.",
+          "source_url": "https://www.gov.uk/government/speeches/uk-statements-at-the-december-2026-world-trade-organization-general-council"
+        },
+        {
+          "id": "f-474d79acb713c5d37727-6",
+          "text": "Failure to incorporate that in Annex 4 will restrict the delivery of the SDGs.",
+          "source_url": "https://www.gov.uk/government/speeches/uk-statements-at-the-december-2026-world-trade-organization-general-council"
+        },
+        {
+          "id": "f-474d79acb713c5d37727-7",
+          "text": "Chair, WTO analysis shows that the IFDA will provide up to a 4.2% increase in GDP over 10 years, with the vast majority of the benefits going to developing countries.",
+          "source_url": "https://www.gov.uk/government/speeches/uk-statements-at-the-december-2026-world-trade-organization-general-council"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "37dfd733649cedd59c41",
+      "category": "Science & Tech",
+      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+      "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like a wispy feature called the “filament,” which suggests the edges of the heliosphere are scalloped and change over time. The observations are also sharpening details of previously identified structures, offering insights about the heliosphere’s tail and the interstellar magnetic fields that surround the heliosphere. The results additionally pinpoint our location in our local stellar neighborhood with unprecedented precision, showing we’re situated where two interstellar clouds converge. Launched in 2025, IMAP charts the heliosphere from its location at Lagrange point 1, a million miles from Earth toward the Sun.",
+      "why_it_matters": "Science news is a chance to ask what the evidence shows and what is still being studied.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/25302_PIA24049-800_RIMFAX_Location_on_NASA%27s_Perseverance_Rover.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Science & Tech",
+        "credit": "NASA/JPL-Caltech",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:25302_PIA24049-800_RIMFAX_Location_on_NASA%27s_Perseverance_Rover.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:25302_PIA24049-800_RIMFAX_Location_on_NASA%27s_Perseverance_Rover.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge",
+          "published_at": "2026-12-15T14:49:30Z",
+          "retrieved_at": "2026-12-15T16:51:30.426019Z",
+          "source_title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+          "event_date": null,
+          "author": null,
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-37dfd733649cedd59c41",
+        "f-37dfd733649cedd59c41-0",
+        "f-37dfd733649cedd59c41-1",
+        "f-37dfd733649cedd59c41-2",
+        "f-37dfd733649cedd59c41-3",
+        "f-37dfd733649cedd59c41-4"
+      ],
+      "facts": [
+        {
+          "id": "f-37dfd733649cedd59c41",
+          "text": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+          "source_url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge"
+        },
+        {
+          "id": "f-37dfd733649cedd59c41-0",
+          "text": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos.",
+          "source_url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge"
+        },
+        {
+          "id": "f-37dfd733649cedd59c41-1",
+          "text": "The data unveiled structures like a wispy feature called the “filament,” which suggests the edges of the heliosphere are scalloped and change over time.",
+          "source_url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge"
+        },
+        {
+          "id": "f-37dfd733649cedd59c41-2",
+          "text": "The observations are also sharpening details of previously identified structures, offering insights about the heliosphere’s tail and the interstellar magnetic fields that surround the heliosphere.",
+          "source_url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge"
+        },
+        {
+          "id": "f-37dfd733649cedd59c41-3",
+          "text": "The results additionally pinpoint our location in our local stellar neighborhood with unprecedented precision, showing we’re situated where two interstellar clouds converge.",
+          "source_url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge"
+        },
+        {
+          "id": "f-37dfd733649cedd59c41-4",
+          "text": "Launched in 2025, IMAP charts the heliosphere from its location at Lagrange point 1, a million miles from Earth toward the Sun.",
+          "source_url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "9402ea0de000374ad817",
+      "category": "Sport",
+      "title": "RPC statement: impact of Online Safety Act: Social Media Restrictions from DCMS",
+      "summary": "We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional cookies. You can change your cookie settings at any time. You have rejected additional cookies. To help us improve GOV.UK, we’d like to know more about your visit today. Please fill in this survey (opens in a new tab ) .",
+      "why_it_matters": "Sport offers opportunities to learn about teamwork, practice and fair play.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/rpc-statement-impact-of-online-safety-act-social-media-restrictions-from-dcms",
+          "published_at": "2026-12-15T12:25:28Z",
+          "retrieved_at": "2026-12-15T16:51:30.426019Z",
+          "source_title": "RPC statement: impact of Online Safety Act: Social Media Restrictions from DCMS",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-9402ea0de000374ad817",
+        "f-9402ea0de000374ad817-0",
+        "f-9402ea0de000374ad817-1",
+        "f-9402ea0de000374ad817-2",
+        "f-9402ea0de000374ad817-3",
+        "f-9402ea0de000374ad817-4",
+        "f-9402ea0de000374ad817-5",
+        "f-9402ea0de000374ad817-6",
+        "f-9402ea0de000374ad817-7"
+      ],
+      "facts": [
+        {
+          "id": "f-9402ea0de000374ad817",
+          "text": "RPC statement: impact of Online Safety Act: Social Media Restrictions from DCMS",
+          "source_url": "https://www.gov.uk/government/news/rpc-statement-impact-of-online-safety-act-social-media-restrictions-from-dcms"
+        },
+        {
+          "id": "f-9402ea0de000374ad817-0",
+          "text": "We use some essential cookies to make this website work.",
+          "source_url": "https://www.gov.uk/government/news/rpc-statement-impact-of-online-safety-act-social-media-restrictions-from-dcms"
+        },
+        {
+          "id": "f-9402ea0de000374ad817-1",
+          "text": "We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services.",
+          "source_url": "https://www.gov.uk/government/news/rpc-statement-impact-of-online-safety-act-social-media-restrictions-from-dcms"
+        },
+        {
+          "id": "f-9402ea0de000374ad817-2",
+          "text": "We also use cookies set by other sites to help us deliver content from their services.",
+          "source_url": "https://www.gov.uk/government/news/rpc-statement-impact-of-online-safety-act-social-media-restrictions-from-dcms"
+        },
+        {
+          "id": "f-9402ea0de000374ad817-3",
+          "text": "You have accepted additional cookies.",
+          "source_url": "https://www.gov.uk/government/news/rpc-statement-impact-of-online-safety-act-social-media-restrictions-from-dcms"
+        },
+        {
+          "id": "f-9402ea0de000374ad817-4",
+          "text": "You can change your cookie settings at any time.",
+          "source_url": "https://www.gov.uk/government/news/rpc-statement-impact-of-online-safety-act-social-media-restrictions-from-dcms"
+        },
+        {
+          "id": "f-9402ea0de000374ad817-5",
+          "text": "You have rejected additional cookies.",
+          "source_url": "https://www.gov.uk/government/news/rpc-statement-impact-of-online-safety-act-social-media-restrictions-from-dcms"
+        },
+        {
+          "id": "f-9402ea0de000374ad817-6",
+          "text": "To help us improve GOV.UK, we’d like to know more about your visit today.",
+          "source_url": "https://www.gov.uk/government/news/rpc-statement-impact-of-online-safety-act-social-media-restrictions-from-dcms"
+        },
+        {
+          "id": "f-9402ea0de000374ad817-7",
+          "text": "Please fill in this survey (opens in a new tab ) .",
+          "source_url": "https://www.gov.uk/government/news/rpc-statement-impact-of-online-safety-act-social-media-restrictions-from-dcms"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [
+    {
+      "id": "q-4fae273354dafa229c28",
+      "question": "Complete the headline you read: “Member appointed to the ____ Advisory Panel on Deaths in Detention”",
+      "choices": [
+        "December",
+        "Council",
+        "Independent"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Member appointed to the Independent Advisory Panel on Deaths in Detention”.",
+      "story_id": "4fae273354dafa229c28",
+      "fact_id": "f-4fae273354dafa229c28"
+    },
+    {
+      "id": "q-f3e2b03ce8c2b41bd1a9",
+      "question": "Complete the headline you read: “How ____ internet users pushed back against the Discord platform ban”",
+      "choices": [
+        "Council",
+        "Advisory",
+        "Filipino"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “How Filipino internet users pushed back against the Discord platform ban”.",
+      "story_id": "f3e2b03ce8c2b41bd1a9",
+      "fact_id": "f-f3e2b03ce8c2b41bd1a9"
+    },
+    {
+      "id": "q-474d79acb713c5d37727",
+      "question": "Complete the headline you read: “UK statements at the December 2026 World Trade ____ General Council”",
+      "choices": [
+        "Advisory",
+        "Organization",
+        "Deaths"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “UK statements at the December 2026 World Trade Organization General Council”.",
+      "story_id": "474d79acb713c5d37727",
+      "fact_id": "f-474d79acb713c5d37727"
+    },
+    {
+      "id": "q-37dfd733649cedd59c41",
+      "question": "Complete the headline you read: “____: NASA Finds New Structures at Solar System’s Edge”",
+      "choices": [
+        "Multimedia",
+        "Advisory",
+        "Council"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “Multimedia: NASA Finds New Structures at Solar System’s Edge”.",
+      "story_id": "37dfd733649cedd59c41",
+      "fact_id": "f-37dfd733649cedd59c41"
+    },
+    {
+      "id": "q-9402ea0de000374ad817",
+      "question": "Complete the headline you read: “RPC statement: impact of Online Safety Act: Social Media ____ from DCMS”",
+      "choices": [
+        "Restrictions",
+        "Council",
+        "Advisory"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “RPC statement: impact of Online Safety Act: Social Media Restrictions from DCMS”.",
+      "story_id": "9402ea0de000374ad817",
+      "fact_id": "f-9402ea0de000374ad817"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
