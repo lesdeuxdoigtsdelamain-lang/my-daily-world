@@ -1,0 +1,463 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-16-en-GB",
+  "edition_date": "2026-12-16",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-16T15:51:54.980851Z",
+  "mode": "full",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 6,
+  "stories": [
+    {
+      "id": "836de5778edafb1f6a8f",
+      "category": "UK",
+      "title": "Help improve how you find information on veterinary medicines",
+      "summary": "The VMD is inviting volunteers to help it understand what works well in its Product Information Database and what could be improved. When you need to check whether a veterinary medicine is authorised or to find its official recommendations for use, how easy is it to find what you need? The VMD wants to hear from people who use its Product Information Database, as well as people who look for veterinary medicines information elsewhere. We want to understand what you look for, where you go for information and what gets in your way. Hearing directly from users will help us decide where improvements would make the most difference. Our aim is to make accurate, up-to-date product information easier to find and use, supporting the safe and responsible use of veterinary medicines. The VMD’s Product Information Database (PID) gives people access to official, up-to-date information on authorised veterinary medicines, supporting the safe and responsible use of those medicines.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/help-improve-how-you-find-information-on-veterinary-medicines",
+          "published_at": "2026-12-16T15:00:54Z",
+          "retrieved_at": "2026-12-16T15:51:54.980851Z",
+          "source_title": "Help improve how you find information on veterinary medicines",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-836de5778edafb1f6a8f",
+        "f-836de5778edafb1f6a8f-0",
+        "f-836de5778edafb1f6a8f-1",
+        "f-836de5778edafb1f6a8f-2",
+        "f-836de5778edafb1f6a8f-3",
+        "f-836de5778edafb1f6a8f-4",
+        "f-836de5778edafb1f6a8f-5",
+        "f-836de5778edafb1f6a8f-6"
+      ],
+      "facts": [
+        {
+          "id": "f-836de5778edafb1f6a8f",
+          "text": "Help improve how you find information on veterinary medicines",
+          "source_url": "https://www.gov.uk/government/news/help-improve-how-you-find-information-on-veterinary-medicines"
+        },
+        {
+          "id": "f-836de5778edafb1f6a8f-0",
+          "text": "The VMD is inviting volunteers to help it understand what works well in its Product Information Database and what could be improved.",
+          "source_url": "https://www.gov.uk/government/news/help-improve-how-you-find-information-on-veterinary-medicines"
+        },
+        {
+          "id": "f-836de5778edafb1f6a8f-1",
+          "text": "When you need to check whether a veterinary medicine is authorised or to find its official recommendations for use, how easy is it to find what you need?",
+          "source_url": "https://www.gov.uk/government/news/help-improve-how-you-find-information-on-veterinary-medicines"
+        },
+        {
+          "id": "f-836de5778edafb1f6a8f-2",
+          "text": "The VMD wants to hear from people who use its Product Information Database, as well as people who look for veterinary medicines information elsewhere.",
+          "source_url": "https://www.gov.uk/government/news/help-improve-how-you-find-information-on-veterinary-medicines"
+        },
+        {
+          "id": "f-836de5778edafb1f6a8f-3",
+          "text": "We want to understand what you look for, where you go for information and what gets in your way.",
+          "source_url": "https://www.gov.uk/government/news/help-improve-how-you-find-information-on-veterinary-medicines"
+        },
+        {
+          "id": "f-836de5778edafb1f6a8f-4",
+          "text": "Hearing directly from users will help us decide where improvements would make the most difference.",
+          "source_url": "https://www.gov.uk/government/news/help-improve-how-you-find-information-on-veterinary-medicines"
+        },
+        {
+          "id": "f-836de5778edafb1f6a8f-5",
+          "text": "Our aim is to make accurate, up-to-date product information easier to find and use, supporting the safe and responsible use of veterinary medicines.",
+          "source_url": "https://www.gov.uk/government/news/help-improve-how-you-find-information-on-veterinary-medicines"
+        },
+        {
+          "id": "f-836de5778edafb1f6a8f-6",
+          "text": "The VMD’s Product Information Database (PID) gives people access to official, up-to-date information on authorised veterinary medicines, supporting the safe and responsible use of those medicines.",
+          "source_url": "https://www.gov.uk/government/news/help-improve-how-you-find-information-on-veterinary-medicines"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "daff1d78401cfda0d303",
+      "category": "World",
+      "title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
+      "summary": "A photo of Julina Kageni Loshiro, used with permission This interview is part of the African Languages Digital Activism series by Rising Voices, highlighting the personal journeys of activists working to preserve, promote, and revitalize African languages. Through their stories, the series explores the role of digital platforms, community initiatives, and local knowledge in strengthening the presence of African languages both online and offline. In this edition, Umasoye speaks with Juliana Kageni Loshiro, a Yaaku Indigenous language activist from Mukogodo Forest in Laikipia County, Kenya, popularly known as the Bee Whisperer. Juliana was raised by her grandfather, Mzee Stephen Leriman, one of the remaining fluent Yaakunte speakers and custodians of Yaaku knowledge. From him, she inherited a deep connection to her language and traditions, including the traditional art of whispering to bees and identifying indigenous herbs used to care for them. Today, she runs a bee clinic and works to protect Indigenous knowledge and the natural environment.",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist",
+          "published_at": "2026-12-16T06:29:37Z",
+          "retrieved_at": "2026-12-16T15:51:54.980851Z",
+          "source_title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
+          "event_date": null,
+          "author": "Franca Umasoye Igwe",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-daff1d78401cfda0d303",
+        "f-daff1d78401cfda0d303-0",
+        "f-daff1d78401cfda0d303-1",
+        "f-daff1d78401cfda0d303-2",
+        "f-daff1d78401cfda0d303-3",
+        "f-daff1d78401cfda0d303-4",
+        "f-daff1d78401cfda0d303-5"
+      ],
+      "facts": [
+        {
+          "id": "f-daff1d78401cfda0d303",
+          "text": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
+          "source_url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist"
+        },
+        {
+          "id": "f-daff1d78401cfda0d303-0",
+          "text": "A photo of Julina Kageni Loshiro, used with permission This interview is part of the African Languages Digital Activism series by Rising Voices, highlighting the personal journeys of activists working to preserve, promote, and revitalize African languages.",
+          "source_url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist"
+        },
+        {
+          "id": "f-daff1d78401cfda0d303-1",
+          "text": "Through their stories, the series explores the role of digital platforms, community initiatives, and local knowledge in strengthening the presence of African languages both online and offline.",
+          "source_url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist"
+        },
+        {
+          "id": "f-daff1d78401cfda0d303-2",
+          "text": "In this edition, Umasoye speaks with Juliana Kageni Loshiro, a Yaaku Indigenous language activist from Mukogodo Forest in Laikipia County, Kenya, popularly known as the Bee Whisperer.",
+          "source_url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist"
+        },
+        {
+          "id": "f-daff1d78401cfda0d303-3",
+          "text": "Juliana was raised by her grandfather, Mzee Stephen Leriman, one of the remaining fluent Yaakunte speakers and custodians of Yaaku knowledge.",
+          "source_url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist"
+        },
+        {
+          "id": "f-daff1d78401cfda0d303-4",
+          "text": "From him, she inherited a deep connection to her language and traditions, including the traditional art of whispering to bees and identifying indigenous herbs used to care for them.",
+          "source_url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist"
+        },
+        {
+          "id": "f-daff1d78401cfda0d303-5",
+          "text": "Today, she runs a bee clinic and works to protect Indigenous knowledge and the natural environment.",
+          "source_url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "5f0fcfbbc6fa768a6fe5",
+      "category": "Science & Tech",
+      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+      "summary": "What does a highly specialized plumber for rockets look like? He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping at America’s largest rocket propulsion test site to make sure rocket fuel, gases, and cryogenic liquid systems flow safely and without leaks. After spending most of his 27-year career as a contractor, he officially joined the agency as a civil servant last June as part of an initiative to restore core competencies. “I am excited to be working with NASA,” said Jones.",
+      "why_it_matters": "Science news is a chance to ask what the evidence shows and what is still being studied.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones",
+          "published_at": "2026-12-16T13:16:11Z",
+          "retrieved_at": "2026-12-16T15:51:54.980851Z",
+          "source_title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+          "event_date": null,
+          "author": "Bo Black",
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-5f0fcfbbc6fa768a6fe5",
+        "f-5f0fcfbbc6fa768a6fe5-0",
+        "f-5f0fcfbbc6fa768a6fe5-1",
+        "f-5f0fcfbbc6fa768a6fe5-2",
+        "f-5f0fcfbbc6fa768a6fe5-3",
+        "f-5f0fcfbbc6fa768a6fe5-4"
+      ],
+      "facts": [
+        {
+          "id": "f-5f0fcfbbc6fa768a6fe5",
+          "text": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones"
+        },
+        {
+          "id": "f-5f0fcfbbc6fa768a6fe5-0",
+          "text": "What does a highly specialized plumber for rockets look like?",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones"
+        },
+        {
+          "id": "f-5f0fcfbbc6fa768a6fe5-1",
+          "text": "He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi.",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones"
+        },
+        {
+          "id": "f-5f0fcfbbc6fa768a6fe5-2",
+          "text": "For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping at America’s largest rocket propulsion test site to make sure rocket fuel, gases, and cryogenic liquid systems flow safely and without leaks.",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones"
+        },
+        {
+          "id": "f-5f0fcfbbc6fa768a6fe5-3",
+          "text": "After spending most of his 27-year career as a contractor, he officially joined the agency as a civil servant last June as part of an initiative to restore core competencies.",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones"
+        },
+        {
+          "id": "f-5f0fcfbbc6fa768a6fe5-4",
+          "text": "“I am excited to be working with NASA,” said Jones.",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "6d764c52745d0ce47532",
+      "category": "Environment",
+      "title": "Jean Lafitte National Historical Park to Host Wreaths Across America Event at Chalmette National Cemetery",
+      "summary": "NEW ORLEANS — Jean Lafitte National Historical Park and Preserve will host its annual Wreaths Across America ceremony on Dec. 19 at Chalmette National Cemetery. The ceremony will begin at 11 a.m., followed by the placement of more than 800 wreaths on veterans' graves. “I am honored to join our community in honoring the veterans laid to rest at Chalmette National Cemetery,” said Acting Jean Lafitte National Historical Park and Preserve Superintendent Andrew Ferrell. “Each wreath symbolizes our shared responsibility to remember their character, courage and commitment to our nation.” Wreaths Across America is a nationwide effort to remember and honor veterans by placing wreaths at their graves during the holiday season. The annual observance brings communities together to recognize the service and sacrifice of the men and women who served our country. The ceremony is open to all and free to attend. Chalmette National Cemetery is located at 8606 W. Saint Bernard Highway, Chalmette, Louisiana.",
+      "why_it_matters": "Environmental news can help us learn about the world we share.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "US National Park Service",
+          "url": "https://www.nps.gov/jela/learn/news/wreaths-2026.htm",
+          "published_at": "2026-12-16T08:43:00Z",
+          "retrieved_at": "2026-12-16T15:51:54.980851Z",
+          "source_title": "Jean Lafitte National Historical Park to Host Wreaths Across America Event at Chalmette National Cemetery",
+          "event_date": null,
+          "author": null,
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-6d764c52745d0ce47532",
+        "f-6d764c52745d0ce47532-0",
+        "f-6d764c52745d0ce47532-1",
+        "f-6d764c52745d0ce47532-2",
+        "f-6d764c52745d0ce47532-3",
+        "f-6d764c52745d0ce47532-4",
+        "f-6d764c52745d0ce47532-5",
+        "f-6d764c52745d0ce47532-6",
+        "f-6d764c52745d0ce47532-7"
+      ],
+      "facts": [
+        {
+          "id": "f-6d764c52745d0ce47532",
+          "text": "Jean Lafitte National Historical Park to Host Wreaths Across America Event at Chalmette National Cemetery",
+          "source_url": "https://www.nps.gov/jela/learn/news/wreaths-2026.htm"
+        },
+        {
+          "id": "f-6d764c52745d0ce47532-0",
+          "text": "NEW ORLEANS — Jean Lafitte National Historical Park and Preserve will host its annual Wreaths Across America ceremony on Dec.",
+          "source_url": "https://www.nps.gov/jela/learn/news/wreaths-2026.htm"
+        },
+        {
+          "id": "f-6d764c52745d0ce47532-1",
+          "text": "19 at Chalmette National Cemetery.",
+          "source_url": "https://www.nps.gov/jela/learn/news/wreaths-2026.htm"
+        },
+        {
+          "id": "f-6d764c52745d0ce47532-2",
+          "text": "The ceremony will begin at 11 a.m., followed by the placement of more than 800 wreaths on veterans' graves.",
+          "source_url": "https://www.nps.gov/jela/learn/news/wreaths-2026.htm"
+        },
+        {
+          "id": "f-6d764c52745d0ce47532-3",
+          "text": "“I am honored to join our community in honoring the veterans laid to rest at Chalmette National Cemetery,” said Acting Jean Lafitte National Historical Park and Preserve Superintendent Andrew Ferrell.",
+          "source_url": "https://www.nps.gov/jela/learn/news/wreaths-2026.htm"
+        },
+        {
+          "id": "f-6d764c52745d0ce47532-4",
+          "text": "“Each wreath symbolizes our shared responsibility to remember their character, courage and commitment to our nation.” Wreaths Across America is a nationwide effort to remember and honor veterans by placing wreaths at their graves during the holiday season.",
+          "source_url": "https://www.nps.gov/jela/learn/news/wreaths-2026.htm"
+        },
+        {
+          "id": "f-6d764c52745d0ce47532-5",
+          "text": "The annual observance brings communities together to recognize the service and sacrifice of the men and women who served our country.",
+          "source_url": "https://www.nps.gov/jela/learn/news/wreaths-2026.htm"
+        },
+        {
+          "id": "f-6d764c52745d0ce47532-6",
+          "text": "The ceremony is open to all and free to attend.",
+          "source_url": "https://www.nps.gov/jela/learn/news/wreaths-2026.htm"
+        },
+        {
+          "id": "f-6d764c52745d0ce47532-7",
+          "text": "Chalmette National Cemetery is located at 8606 W. Saint Bernard Highway, Chalmette, Louisiana.",
+          "source_url": "https://www.nps.gov/jela/learn/news/wreaths-2026.htm"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "aaffa3b012816dfc28dc",
+      "category": "UK",
+      "title": "Millions urged to take steps to receive £100 Household Energy Payment from government they are entitled to this winter",
+      "summary": "Households across the country will receive a letter from the Chancellor with guidance on how to receive their Household Energy Payment. While the majority of eligible households will receive the money automatically in their bank accounts, those not paying Council Tax by Direct Debit need to take action to ensure they receive money promptly and directly. Payment is part of a package of support to give families breathing space this Winter, and John Healey has also urged families to shop around and check if another energy tariff works out cheaper for their home. Chancellor John Healey will write to eligible households to ensure they take the necessary action to receive the £100 Household Energy Payment they are entitled to. Around 20 million households in Council Tax bands A to D will get the energy bill support, reaching around 80% of households in England, to help people with the higher energy costs caused by global conflicts.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter",
+          "published_at": "2026-12-16T14:43:09Z",
+          "retrieved_at": "2026-12-16T15:51:54.980851Z",
+          "source_title": "Millions urged to take steps to receive £100 Household Energy Payment from government they are entitled to this winter",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-aaffa3b012816dfc28dc",
+        "f-aaffa3b012816dfc28dc-0",
+        "f-aaffa3b012816dfc28dc-1",
+        "f-aaffa3b012816dfc28dc-2",
+        "f-aaffa3b012816dfc28dc-3",
+        "f-aaffa3b012816dfc28dc-4"
+      ],
+      "facts": [
+        {
+          "id": "f-aaffa3b012816dfc28dc",
+          "text": "Millions urged to take steps to receive £100 Household Energy Payment from government they are entitled to this winter",
+          "source_url": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter"
+        },
+        {
+          "id": "f-aaffa3b012816dfc28dc-0",
+          "text": "Households across the country will receive a letter from the Chancellor with guidance on how to receive their Household Energy Payment.",
+          "source_url": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter"
+        },
+        {
+          "id": "f-aaffa3b012816dfc28dc-1",
+          "text": "While the majority of eligible households will receive the money automatically in their bank accounts, those not paying Council Tax by Direct Debit need to take action to ensure they receive money promptly and directly.",
+          "source_url": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter"
+        },
+        {
+          "id": "f-aaffa3b012816dfc28dc-2",
+          "text": "Payment is part of a package of support to give families breathing space this Winter, and John Healey has also urged families to shop around and check if another energy tariff works out cheaper for their home.",
+          "source_url": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter"
+        },
+        {
+          "id": "f-aaffa3b012816dfc28dc-3",
+          "text": "Chancellor John Healey will write to eligible households to ensure they take the necessary action to receive the £100 Household Energy Payment they are entitled to.",
+          "source_url": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter"
+        },
+        {
+          "id": "f-aaffa3b012816dfc28dc-4",
+          "text": "Around 20 million households in Council Tax bands A to D will get the energy bill support, reaching around 80% of households in England, to help people with the higher energy costs caused by global conflicts.",
+          "source_url": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [
+    {
+      "id": "q-836de5778edafb1f6a8f",
+      "question": "Complete the headline you read: “Help improve how you find ____ on veterinary medicines”",
+      "choices": [
+        "Across",
+        "information",
+        "Activist"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Help improve how you find information on veterinary medicines”.",
+      "story_id": "836de5778edafb1f6a8f",
+      "fact_id": "f-836de5778edafb1f6a8f"
+    },
+    {
+      "id": "q-daff1d78401cfda0d303",
+      "question": "Complete the headline you read: “Q&A: Meet Juliana Kageni, ____ Language Activist”",
+      "choices": [
+        "Yaakunte",
+        "America",
+        "Across"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “Q&A: Meet Juliana Kageni, Yaakunte Language Activist”.",
+      "story_id": "daff1d78401cfda0d303",
+      "fact_id": "f-daff1d78401cfda0d303"
+    },
+    {
+      "id": "q-5f0fcfbbc6fa768a6fe5",
+      "question": "Complete the headline you read: “____ to Civil Servant: NASA Welcomes Micah Jones”",
+      "choices": [
+        "Contractor",
+        "Activist",
+        "Across"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “Contractor to Civil Servant: NASA Welcomes Micah Jones”.",
+      "story_id": "5f0fcfbbc6fa768a6fe5",
+      "fact_id": "f-5f0fcfbbc6fa768a6fe5"
+    },
+    {
+      "id": "q-6d764c52745d0ce47532",
+      "question": "Complete the headline you read: “Jean Lafitte National ____ Park to Host Wreaths Across America Event at Chalmette National Cemetery”",
+      "choices": [
+        "Historical",
+        "Civil",
+        "Activist"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “Jean Lafitte National Historical Park to Host Wreaths Across America Event at Chalmette National Cemetery”.",
+      "story_id": "6d764c52745d0ce47532",
+      "fact_id": "f-6d764c52745d0ce47532"
+    },
+    {
+      "id": "q-aaffa3b012816dfc28dc",
+      "question": "Complete the headline you read: “Millions urged to take steps to receive £100 Household Energy Payment from ____ they are entitled to this winter”",
+      "choices": [
+        "Activist",
+        "Across",
+        "government"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Millions urged to take steps to receive £100 Household Energy Payment from government they are entitled to this winter”.",
+      "story_id": "aaffa3b012816dfc28dc",
+      "fact_id": "f-aaffa3b012816dfc28dc"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
