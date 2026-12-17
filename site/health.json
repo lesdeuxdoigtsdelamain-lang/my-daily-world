@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "state": "success",
-  "checked_at": "2026-12-16T15:52:07.908456+00:00",
-  "last_successful_publication": "2026-12-16T15:52:07.908456+00:00",
+  "checked_at": "2026-12-17T15:51:45.270027+00:00",
+  "last_successful_publication": "2026-12-17T15:51:45.270027+00:00",
   "detail": "Unverified AI wording rejected; compact fallback",
   "feeds": {
     "globalvoices": {
@@ -15,7 +15,7 @@
     },
     "govuk": {
       "state": "ok",
-      "eligible": 19
+      "eligible": 20
     },
     "nsf": {
       "state": "ok",
@@ -23,7 +23,7 @@
     },
     "nps": {
       "state": "ok",
-      "eligible": 2
+      "eligible": 5
     },
     "bbc-world": {
       "state": "disabled",
@@ -54,16 +54,16 @@
     "requests": 2,
     "reported": [
       {
-        "prompt_tokens": 2242,
+        "prompt_tokens": 2491,
         "completion_tokens": 5,
-        "total_tokens": 2247,
-        "neurons": 60.81293869018555
+        "total_tokens": 2496,
+        "neurons": 67.45318603515625
       },
       {
-        "prompt_tokens": 1699,
+        "prompt_tokens": 1454,
         "completion_tokens": 5,
-        "total_tokens": 1704,
-        "neurons": 46.332393646240234
+        "total_tokens": 1459,
+        "neurons": 39.7988166809082
       }
     ],
     "neuron_estimate": null,

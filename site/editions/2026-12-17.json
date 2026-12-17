@@ -1,0 +1,483 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-17-en-GB",
+  "edition_date": "2026-12-17",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-17T15:51:35.638809Z",
+  "mode": "full",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 6,
+  "stories": [
+    {
+      "id": "a62689116950198bb1fa",
+      "category": "World",
+      "title": "The United Kingdom supports UNDOF's important work and welcomes the renewal of the mandate for another six months: UK Explanation of Vote at the UN Security Council",
+      "summary": "UK Explanation of Vote delivered by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, following the UN Security Council vote on UNDOF. The United Kingdom supports UNDOF’s important work and welcomes the renewal of the mandate for another six months. UNDOF continues to play a critical role in supporting implementation of the 1974 Disengagement of Forces Agreement, which is key to the security and stability in Syria, Israel, and the wider region. We are deeply concerned by the deaths and injuries of Nepali peacekeepers, after an Israeli shell struck an UNDOF position in southern Syria yesterday. Our thoughts are with their families, their loved ones, and their colleagues. The United Kingdom condemns violence against UN peacekeepers, who work tirelessly to protect international peace and security. We urge all parties to ensure the safety and security of United Nations personnel, in accordance with international law. We welcome the Government of Israel’s commitment to investigate this incident and to ensure accountability.",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for World",
+        "credit": "Sam Hood",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/speeches/the-united-kingdom-supports-undofs-important-work-and-welcomes-the-renewal-of-the-mandate-for-another-six-months-uk-explanation-of-vote-at-the-un-secu",
+          "published_at": "2026-12-17T15:41:12Z",
+          "retrieved_at": "2026-12-17T15:51:35.638809Z",
+          "source_title": "The United Kingdom supports UNDOF's important work and welcomes the renewal of the mandate for another six months: UK Explanation of Vote at the UN Security Council",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-a62689116950198bb1fa",
+        "f-a62689116950198bb1fa-0",
+        "f-a62689116950198bb1fa-1",
+        "f-a62689116950198bb1fa-2",
+        "f-a62689116950198bb1fa-3",
+        "f-a62689116950198bb1fa-4",
+        "f-a62689116950198bb1fa-5",
+        "f-a62689116950198bb1fa-6",
+        "f-a62689116950198bb1fa-7"
+      ],
+      "facts": [
+        {
+          "id": "f-a62689116950198bb1fa",
+          "text": "The United Kingdom supports UNDOF's important work and welcomes the renewal of the mandate for another six months: UK Explanation of Vote at the UN Security Council",
+          "source_url": "https://www.gov.uk/government/speeches/the-united-kingdom-supports-undofs-important-work-and-welcomes-the-renewal-of-the-mandate-for-another-six-months-uk-explanation-of-vote-at-the-un-secu"
+        },
+        {
+          "id": "f-a62689116950198bb1fa-0",
+          "text": "UK Explanation of Vote delivered by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, following the UN Security Council vote on UNDOF.",
+          "source_url": "https://www.gov.uk/government/speeches/the-united-kingdom-supports-undofs-important-work-and-welcomes-the-renewal-of-the-mandate-for-another-six-months-uk-explanation-of-vote-at-the-un-secu"
+        },
+        {
+          "id": "f-a62689116950198bb1fa-1",
+          "text": "The United Kingdom supports UNDOF’s important work and welcomes the renewal of the mandate for another six months.",
+          "source_url": "https://www.gov.uk/government/speeches/the-united-kingdom-supports-undofs-important-work-and-welcomes-the-renewal-of-the-mandate-for-another-six-months-uk-explanation-of-vote-at-the-un-secu"
+        },
+        {
+          "id": "f-a62689116950198bb1fa-2",
+          "text": "UNDOF continues to play a critical role in supporting implementation of the 1974 Disengagement of Forces Agreement, which is key to the security and stability in Syria, Israel, and the wider region.",
+          "source_url": "https://www.gov.uk/government/speeches/the-united-kingdom-supports-undofs-important-work-and-welcomes-the-renewal-of-the-mandate-for-another-six-months-uk-explanation-of-vote-at-the-un-secu"
+        },
+        {
+          "id": "f-a62689116950198bb1fa-3",
+          "text": "We are deeply concerned by the deaths and injuries of Nepali peacekeepers, after an Israeli shell struck an UNDOF position in southern Syria yesterday.",
+          "source_url": "https://www.gov.uk/government/speeches/the-united-kingdom-supports-undofs-important-work-and-welcomes-the-renewal-of-the-mandate-for-another-six-months-uk-explanation-of-vote-at-the-un-secu"
+        },
+        {
+          "id": "f-a62689116950198bb1fa-4",
+          "text": "Our thoughts are with their families, their loved ones, and their colleagues.",
+          "source_url": "https://www.gov.uk/government/speeches/the-united-kingdom-supports-undofs-important-work-and-welcomes-the-renewal-of-the-mandate-for-another-six-months-uk-explanation-of-vote-at-the-un-secu"
+        },
+        {
+          "id": "f-a62689116950198bb1fa-5",
+          "text": "The United Kingdom condemns violence against UN peacekeepers, who work tirelessly to protect international peace and security.",
+          "source_url": "https://www.gov.uk/government/speeches/the-united-kingdom-supports-undofs-important-work-and-welcomes-the-renewal-of-the-mandate-for-another-six-months-uk-explanation-of-vote-at-the-un-secu"
+        },
+        {
+          "id": "f-a62689116950198bb1fa-6",
+          "text": "We urge all parties to ensure the safety and security of United Nations personnel, in accordance with international law.",
+          "source_url": "https://www.gov.uk/government/speeches/the-united-kingdom-supports-undofs-important-work-and-welcomes-the-renewal-of-the-mandate-for-another-six-months-uk-explanation-of-vote-at-the-un-secu"
+        },
+        {
+          "id": "f-a62689116950198bb1fa-7",
+          "text": "We welcome the Government of Israel’s commitment to investigate this incident and to ensure accountability.",
+          "source_url": "https://www.gov.uk/government/speeches/the-united-kingdom-supports-undofs-important-work-and-welcomes-the-renewal-of-the-mandate-for-another-six-months-uk-explanation-of-vote-at-the-un-secu"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "b5098a3957fa20804569",
+      "category": "UK",
+      "title": "How we protected the UK and space in November 2026",
+      "summary": "This report was issued in December 2026 and covers the time period 1 November 2026 to 30 November 2026 inclusive. The National Space Operations Centre is led by the UK Space Agency and UK Space Command in partnership with the Met Office. Risk levels in November remained generally static, with increased numbers of uncontrolled re-entries but a similar level of collision hazards and space weather activity when compared with October. All NSpOC warning and protection services were functioning throughout the period. There was an 18% increase in the number of objects re-entering Earth’s atmosphere monitored by NSpOC in November, when compared with the previous month. Of the 66 objects that re-entered, 61 were satellites and five were rocket bodies.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": {
+        "word": "satellite",
+        "definition": "An object that travels around a planet or another body in space."
+      },
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-november-2026",
+          "published_at": "2026-12-17T15:25:14Z",
+          "retrieved_at": "2026-12-17T15:51:35.638809Z",
+          "source_title": "How we protected the UK and space in November 2026",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-b5098a3957fa20804569",
+        "f-b5098a3957fa20804569-0",
+        "f-b5098a3957fa20804569-1",
+        "f-b5098a3957fa20804569-2",
+        "f-b5098a3957fa20804569-3",
+        "f-b5098a3957fa20804569-4",
+        "f-b5098a3957fa20804569-5"
+      ],
+      "facts": [
+        {
+          "id": "f-b5098a3957fa20804569",
+          "text": "How we protected the UK and space in November 2026",
+          "source_url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-november-2026"
+        },
+        {
+          "id": "f-b5098a3957fa20804569-0",
+          "text": "This report was issued in December 2026 and covers the time period 1 November 2026 to 30 November 2026 inclusive.",
+          "source_url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-november-2026"
+        },
+        {
+          "id": "f-b5098a3957fa20804569-1",
+          "text": "The National Space Operations Centre is led by the UK Space Agency and UK Space Command in partnership with the Met Office.",
+          "source_url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-november-2026"
+        },
+        {
+          "id": "f-b5098a3957fa20804569-2",
+          "text": "Risk levels in November remained generally static, with increased numbers of uncontrolled re-entries but a similar level of collision hazards and space weather activity when compared with October.",
+          "source_url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-november-2026"
+        },
+        {
+          "id": "f-b5098a3957fa20804569-3",
+          "text": "All NSpOC warning and protection services were functioning throughout the period.",
+          "source_url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-november-2026"
+        },
+        {
+          "id": "f-b5098a3957fa20804569-4",
+          "text": "There was an 18% increase in the number of objects re-entering Earth’s atmosphere monitored by NSpOC in November, when compared with the previous month.",
+          "source_url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-november-2026"
+        },
+        {
+          "id": "f-b5098a3957fa20804569-5",
+          "text": "Of the 66 objects that re-entered, 61 were satellites and five were rocket bodies.",
+          "source_url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-november-2026"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "40e4163a4f1cfb44a7a2",
+      "category": "Environment",
+      "title": "At the crossroads of climate and politics: The Caribbean in 2026",
+      "summary": "Feature image created using Canva Pro elements. Regional stories this year were predominantly focused on environmental issues and politics, both of which have the power to acutely affect life across the Caribbean, which continues — like other small nations — to bear the brunt of both the climate crisis and wider political actions. Because the region is creative and largely solutions-oriented, many of the environmental stories we covered this year were hopeful: community micro-hydropower plants in the Dominican Republic (DR), the success of centuries of rainforest protection in Tobago, the many ways in which young people have been getting involved in environmental activism . But even as we were struck by the beauty and diversity of the region’s national birds , we learned how some of the DR’s electricity policies and outdated infrastructure tended to favour fossil fuel-generated electricity over renewables, at considerable economic and environmental cost.",
+      "why_it_matters": "Environmental news can help us learn about the world we share.",
+      "word_to_know": {
+        "word": "infrastructure",
+        "definition": "The basic systems and structures that a community uses."
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Environment",
+        "credit": "Unknown author Unknown author",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026",
+          "published_at": "2026-12-17T06:36:42Z",
+          "retrieved_at": "2026-12-17T15:51:35.638809Z",
+          "source_title": "At the crossroads of climate and politics: The Caribbean in 2026",
+          "event_date": null,
+          "author": "Janine Mendes-Franco",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-40e4163a4f1cfb44a7a2",
+        "f-40e4163a4f1cfb44a7a2-0",
+        "f-40e4163a4f1cfb44a7a2-1",
+        "f-40e4163a4f1cfb44a7a2-2",
+        "f-40e4163a4f1cfb44a7a2-3"
+      ],
+      "facts": [
+        {
+          "id": "f-40e4163a4f1cfb44a7a2",
+          "text": "At the crossroads of climate and politics: The Caribbean in 2026",
+          "source_url": "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026"
+        },
+        {
+          "id": "f-40e4163a4f1cfb44a7a2-0",
+          "text": "Feature image created using Canva Pro elements.",
+          "source_url": "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026"
+        },
+        {
+          "id": "f-40e4163a4f1cfb44a7a2-1",
+          "text": "Regional stories this year were predominantly focused on environmental issues and politics, both of which have the power to acutely affect life across the Caribbean, which continues — like other small nations — to bear the brunt of both the climate crisis and wider political actions.",
+          "source_url": "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026"
+        },
+        {
+          "id": "f-40e4163a4f1cfb44a7a2-2",
+          "text": "Because the region is creative and largely solutions-oriented, many of the environmental stories we covered this year were hopeful: community micro-hydropower plants in the Dominican Republic (DR), the success of centuries of rainforest protection in Tobago, the many ways in which young people have been getting involved in environmental activism .",
+          "source_url": "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026"
+        },
+        {
+          "id": "f-40e4163a4f1cfb44a7a2-3",
+          "text": "But even as we were struck by the beauty and diversity of the region’s national birds , we learned how some of the DR’s electricity policies and outdated infrastructure tended to favour fossil fuel-generated electricity over renewables, at considerable economic and environmental cost.",
+          "source_url": "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "45a4a85f25c3b63d6036",
+      "category": "Muslim World",
+      "title": "Lower tariffs for UK following new deal with Morocco",
+      "summary": "The UK will benefit from lower tariffs on a range of new products following the conclusion of our agriculture tariff review. British farmers, producers and consumers are set to benefit from lower tariffs with Morocco on a range of products. Consumers will benefit from improved supply chains with Morocco, with new year-round access for clementines and more access for other fresh produce during winter, while the UK will become the first European country to receive tariff free access for milk powder and dried broad beans. UK businesses will receive significantly better access to Morocco’s market through increased quotas for milk powder (3,400 tonnes), dried broad beans (10,000 tonnes) and animal feed (37,000 tonnes). These quotas will increase steadily over the next three years, while tariffs on milk powder and dried broad beans within the quota limits will fall to zero within the same three-year period. This is particularly good news for UK dairy producers.",
+      "why_it_matters": "Learning about daily life, culture and ideas in many communities can broaden our understanding.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/lower-tariffs-for-uk-following-new-deal-with-morocco",
+          "published_at": "2026-12-17T13:00:09Z",
+          "retrieved_at": "2026-12-17T15:51:35.638809Z",
+          "source_title": "Lower tariffs for UK following new deal with Morocco",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-45a4a85f25c3b63d6036",
+        "f-45a4a85f25c3b63d6036-0",
+        "f-45a4a85f25c3b63d6036-1",
+        "f-45a4a85f25c3b63d6036-2",
+        "f-45a4a85f25c3b63d6036-3",
+        "f-45a4a85f25c3b63d6036-4",
+        "f-45a4a85f25c3b63d6036-5"
+      ],
+      "facts": [
+        {
+          "id": "f-45a4a85f25c3b63d6036",
+          "text": "Lower tariffs for UK following new deal with Morocco",
+          "source_url": "https://www.gov.uk/government/news/lower-tariffs-for-uk-following-new-deal-with-morocco"
+        },
+        {
+          "id": "f-45a4a85f25c3b63d6036-0",
+          "text": "The UK will benefit from lower tariffs on a range of new products following the conclusion of our agriculture tariff review.",
+          "source_url": "https://www.gov.uk/government/news/lower-tariffs-for-uk-following-new-deal-with-morocco"
+        },
+        {
+          "id": "f-45a4a85f25c3b63d6036-1",
+          "text": "British farmers, producers and consumers are set to benefit from lower tariffs with Morocco on a range of products.",
+          "source_url": "https://www.gov.uk/government/news/lower-tariffs-for-uk-following-new-deal-with-morocco"
+        },
+        {
+          "id": "f-45a4a85f25c3b63d6036-2",
+          "text": "Consumers will benefit from improved supply chains with Morocco, with new year-round access for clementines and more access for other fresh produce during winter, while the UK will become the first European country to receive tariff free access for milk powder and dried broad beans.",
+          "source_url": "https://www.gov.uk/government/news/lower-tariffs-for-uk-following-new-deal-with-morocco"
+        },
+        {
+          "id": "f-45a4a85f25c3b63d6036-3",
+          "text": "UK businesses will receive significantly better access to Morocco’s market through increased quotas for milk powder (3,400 tonnes), dried broad beans (10,000 tonnes) and animal feed (37,000 tonnes).",
+          "source_url": "https://www.gov.uk/government/news/lower-tariffs-for-uk-following-new-deal-with-morocco"
+        },
+        {
+          "id": "f-45a4a85f25c3b63d6036-4",
+          "text": "These quotas will increase steadily over the next three years, while tariffs on milk powder and dried broad beans within the quota limits will fall to zero within the same three-year period.",
+          "source_url": "https://www.gov.uk/government/news/lower-tariffs-for-uk-following-new-deal-with-morocco"
+        },
+        {
+          "id": "f-45a4a85f25c3b63d6036-5",
+          "text": "This is particularly good news for UK dairy producers.",
+          "source_url": "https://www.gov.uk/government/news/lower-tariffs-for-uk-following-new-deal-with-morocco"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "90a99af2bfb5409d1816",
+      "category": "Money & Business",
+      "title": "Open letters between HM Treasury and Bank of England, December 2026",
+      "summary": "CPI inflation was 3.6% in November 2026, prompting an open letter from the Governor of the Bank of England to the Chancellor on 17 December 2026. The Chancellor replied to the Governor on 17 December 2026. This file may not be suitable for users of assistive technology. The remit for the Monetary Policy Committee (MPC) requires an exchange of open letters between the Governor of the Bank of England and the Chancellor of the Exchequer if inflation moves away from the target by more than 1 percentage point in either direction.",
+      "why_it_matters": "Understanding money and business can help us make sense of everyday decisions.",
+      "word_to_know": {
+        "word": "inflation",
+        "definition": "A rise in the general prices of goods and services."
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/City_skyline_from_London_Bridge_station_-_geograph.org.uk_-_5748816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Money & Business",
+        "credit": "Robin Webster",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:City_skyline_from_London_Bridge_station_-_geograph.org.uk_-_5748816.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/publications/open-letters-between-hm-treasury-and-bank-of-england-december-2026",
+          "published_at": "2026-12-17T12:13:39Z",
+          "retrieved_at": "2026-12-17T15:51:35.638809Z",
+          "source_title": "Open letters between HM Treasury and Bank of England, December 2026",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-90a99af2bfb5409d1816",
+        "f-90a99af2bfb5409d1816-0",
+        "f-90a99af2bfb5409d1816-1",
+        "f-90a99af2bfb5409d1816-2",
+        "f-90a99af2bfb5409d1816-3"
+      ],
+      "facts": [
+        {
+          "id": "f-90a99af2bfb5409d1816",
+          "text": "Open letters between HM Treasury and Bank of England, December 2026",
+          "source_url": "https://www.gov.uk/government/publications/open-letters-between-hm-treasury-and-bank-of-england-december-2026"
+        },
+        {
+          "id": "f-90a99af2bfb5409d1816-0",
+          "text": "CPI inflation was 3.6% in November 2026, prompting an open letter from the Governor of the Bank of England to the Chancellor on 17 December 2026.",
+          "source_url": "https://www.gov.uk/government/publications/open-letters-between-hm-treasury-and-bank-of-england-december-2026"
+        },
+        {
+          "id": "f-90a99af2bfb5409d1816-1",
+          "text": "The Chancellor replied to the Governor on 17 December 2026.",
+          "source_url": "https://www.gov.uk/government/publications/open-letters-between-hm-treasury-and-bank-of-england-december-2026"
+        },
+        {
+          "id": "f-90a99af2bfb5409d1816-2",
+          "text": "This file may not be suitable for users of assistive technology.",
+          "source_url": "https://www.gov.uk/government/publications/open-letters-between-hm-treasury-and-bank-of-england-december-2026"
+        },
+        {
+          "id": "f-90a99af2bfb5409d1816-3",
+          "text": "The remit for the Monetary Policy Committee (MPC) requires an exchange of open letters between the Governor of the Bank of England and the Chancellor of the Exchequer if inflation moves away from the target by more than 1 percentage point in either direction.",
+          "source_url": "https://www.gov.uk/government/publications/open-letters-between-hm-treasury-and-bank-of-england-december-2026"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    }
+  ],
+  "on_this_day": {
+    "month_day": "12-17",
+    "year": 1903,
+    "title": "The Wright brothers make powered flights",
+    "summary": "The Wright brothers made their first successful powered, controlled aeroplane flights on 17 December 1903 near Kitty Hawk in North Carolina. Orville and Wilbur both flew that day. The flights followed years of experiments with gliders and control systems. The anniversary connects a famous achievement with patient testing and careful records. It also helps explain why control, power and sustained flight all matter when comparing early flying machines.",
+    "sources": [
+      {
+        "publisher": "Wikipedia (references linked in article)",
+        "url": "https://en.wikipedia.org/wiki/Wright_brothers"
+      }
+    ],
+    "verified_on": "2026-11-16"
+  },
+  "quiz": [
+    {
+      "id": "q-a62689116950198bb1fa",
+      "question": "Complete the headline you read: “The United Kingdom supports UNDOF's important work and welcomes the renewal of the mandate for another six months: UK ____ of Vote at the UN Security Council”",
+      "choices": [
+        "December",
+        "Caribbean",
+        "Explanation"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “The United Kingdom supports UNDOF's important work and welcomes the renewal of the mandate for another six months: UK Explanation of Vote at the UN Security Council”.",
+      "story_id": "a62689116950198bb1fa",
+      "fact_id": "f-a62689116950198bb1fa"
+    },
+    {
+      "id": "q-b5098a3957fa20804569",
+      "question": "Complete the headline you read: “How we ____ the UK and space in November 2026”",
+      "choices": [
+        "Council",
+        "Caribbean",
+        "protected"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “How we protected the UK and space in November 2026”.",
+      "story_id": "b5098a3957fa20804569",
+      "fact_id": "f-b5098a3957fa20804569"
+    },
+    {
+      "id": "q-40e4163a4f1cfb44a7a2",
+      "question": "Complete the headline you read: “At the ____ of climate and politics: The Caribbean in 2026”",
+      "choices": [
+        "December",
+        "crossroads",
+        "Council"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “At the crossroads of climate and politics: The Caribbean in 2026”.",
+      "story_id": "40e4163a4f1cfb44a7a2",
+      "fact_id": "f-40e4163a4f1cfb44a7a2"
+    },
+    {
+      "id": "q-45a4a85f25c3b63d6036",
+      "question": "Complete the headline you read: “Lower tariffs for UK ____ new deal with Morocco”",
+      "choices": [
+        "Caribbean",
+        "following",
+        "Council"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Lower tariffs for UK following new deal with Morocco”.",
+      "story_id": "45a4a85f25c3b63d6036",
+      "fact_id": "f-45a4a85f25c3b63d6036"
+    },
+    {
+      "id": "q-90a99af2bfb5409d1816",
+      "question": "Complete the headline you read: “Open letters between HM ____ and Bank of England, December 2026”",
+      "choices": [
+        "Treasury",
+        "Caribbean",
+        "Council"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “Open letters between HM Treasury and Bank of England, December 2026”.",
+      "story_id": "90a99af2bfb5409d1816",
+      "fact_id": "f-90a99af2bfb5409d1816"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
