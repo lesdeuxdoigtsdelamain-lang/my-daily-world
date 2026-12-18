@@ -1,0 +1,501 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-18-en-GB",
+  "edition_date": "2026-12-18",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-18T19:45:58.461759Z",
+  "mode": "full",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 6,
+  "stories": [
+    {
+      "id": "ba7d35ca62e7e6d43532",
+      "category": "World",
+      "title": "Resisting data centers: A shared narrative among community organizers",
+      "summary": "Image created by Global Voices using Canva Pro . This story is part of Undertones, Global Voices’ Civic Media Observatory’s newsletter and column. Subscribe to Undertones here . It is also part of Global Voices’ December 2026 Spotlight series, “ Digital communities .” In this Spotlight, Global Voices, in partnership with Ranking Digital Rights , will explore the multiverse of digital communities — starting with our own. You can support this coverage by donating here . Private sector representatives increasingly frame data centers as critical infrastructure, linking their expansion not only to technological innovation but also to economic growth and national sovereignty. US-based management consulting firm Bain & Company estimates that global investment in data center infrastructure could reach USD 5 to 6.5 trillion by 2030, nearly tripling existing capacity. Yet, the growing scale of this expansion has intensified scrutiny of its environmental and social consequences.",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": {
+        "word": "infrastructure",
+        "definition": "The basic systems and structures that a community uses."
+      },
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers",
+          "published_at": "2026-12-18T18:37:30Z",
+          "retrieved_at": "2026-12-18T19:45:58.461759Z",
+          "source_title": "Resisting data centers: A shared narrative among community organizers",
+          "event_date": null,
+          "author": "Civic Media Observatory",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-ba7d35ca62e7e6d43532",
+        "f-ba7d35ca62e7e6d43532-0",
+        "f-ba7d35ca62e7e6d43532-1",
+        "f-ba7d35ca62e7e6d43532-2",
+        "f-ba7d35ca62e7e6d43532-3",
+        "f-ba7d35ca62e7e6d43532-4",
+        "f-ba7d35ca62e7e6d43532-5",
+        "f-ba7d35ca62e7e6d43532-6",
+        "f-ba7d35ca62e7e6d43532-7"
+      ],
+      "facts": [
+        {
+          "id": "f-ba7d35ca62e7e6d43532",
+          "text": "Resisting data centers: A shared narrative among community organizers",
+          "source_url": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers"
+        },
+        {
+          "id": "f-ba7d35ca62e7e6d43532-0",
+          "text": "Image created by Global Voices using Canva Pro .",
+          "source_url": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers"
+        },
+        {
+          "id": "f-ba7d35ca62e7e6d43532-1",
+          "text": "This story is part of Undertones, Global Voices’ Civic Media Observatory’s newsletter and column.",
+          "source_url": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers"
+        },
+        {
+          "id": "f-ba7d35ca62e7e6d43532-2",
+          "text": "Subscribe to Undertones here .",
+          "source_url": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers"
+        },
+        {
+          "id": "f-ba7d35ca62e7e6d43532-3",
+          "text": "It is also part of Global Voices’ December 2026 Spotlight series, “ Digital communities .” In this Spotlight, Global Voices, in partnership with Ranking Digital Rights , will explore the multiverse of digital communities — starting with our own.",
+          "source_url": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers"
+        },
+        {
+          "id": "f-ba7d35ca62e7e6d43532-4",
+          "text": "You can support this coverage by donating here .",
+          "source_url": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers"
+        },
+        {
+          "id": "f-ba7d35ca62e7e6d43532-5",
+          "text": "Private sector representatives increasingly frame data centers as critical infrastructure, linking their expansion not only to technological innovation but also to economic growth and national sovereignty.",
+          "source_url": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers"
+        },
+        {
+          "id": "f-ba7d35ca62e7e6d43532-6",
+          "text": "US-based management consulting firm Bain & Company estimates that global investment in data center infrastructure could reach USD 5 to 6.5 trillion by 2030, nearly tripling existing capacity.",
+          "source_url": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers"
+        },
+        {
+          "id": "f-ba7d35ca62e7e6d43532-7",
+          "text": "Yet, the growing scale of this expansion has intensified scrutiny of its environmental and social consequences.",
+          "source_url": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "67c2537104d19dc04a06",
+      "category": "UK",
+      "title": "Conviction data by nationality: fact sheet",
+      "summary": "Details on the publication of conviction data by nationality, why it is being released and how the figures should be interpreted. The Ministry of Justice has released additional information on criminal convictions by nationality in England and Wales following a decision by the Lord Chancellor Alex Norris to withdraw the department’s appeal against a ruling by the Information Commissioner. Recognising the significant public interest in this information, the department has also published a separate dataset on GOV.UK , alongside guidance on how the figures should be interpreted. The Ministry of Justice already publishes quarterly statistics on foreign nationals in prison, including their nationality, offence group and sentence status. Following a Freedom of Information (FOI) request for more detailed conviction data, the department did not initially release the information the risk of identifying individuals in a way that could contravene the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Countryside_View_-_geograph.org.uk_-_55826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Donald Bain",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_View_-_geograph.org.uk_-_55826.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/conviction-data-by-nationality-fact-sheet",
+          "published_at": "2026-12-18T18:10:59Z",
+          "retrieved_at": "2026-12-18T19:45:58.461759Z",
+          "source_title": "Conviction data by nationality: fact sheet",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-67c2537104d19dc04a06",
+        "f-67c2537104d19dc04a06-0",
+        "f-67c2537104d19dc04a06-1",
+        "f-67c2537104d19dc04a06-2",
+        "f-67c2537104d19dc04a06-3",
+        "f-67c2537104d19dc04a06-4"
+      ],
+      "facts": [
+        {
+          "id": "f-67c2537104d19dc04a06",
+          "text": "Conviction data by nationality: fact sheet",
+          "source_url": "https://www.gov.uk/government/news/conviction-data-by-nationality-fact-sheet"
+        },
+        {
+          "id": "f-67c2537104d19dc04a06-0",
+          "text": "Details on the publication of conviction data by nationality, why it is being released and how the figures should be interpreted.",
+          "source_url": "https://www.gov.uk/government/news/conviction-data-by-nationality-fact-sheet"
+        },
+        {
+          "id": "f-67c2537104d19dc04a06-1",
+          "text": "The Ministry of Justice has released additional information on criminal convictions by nationality in England and Wales following a decision by the Lord Chancellor Alex Norris to withdraw the department’s appeal against a ruling by the Information Commissioner.",
+          "source_url": "https://www.gov.uk/government/news/conviction-data-by-nationality-fact-sheet"
+        },
+        {
+          "id": "f-67c2537104d19dc04a06-2",
+          "text": "Recognising the significant public interest in this information, the department has also published a separate dataset on GOV.UK , alongside guidance on how the figures should be interpreted.",
+          "source_url": "https://www.gov.uk/government/news/conviction-data-by-nationality-fact-sheet"
+        },
+        {
+          "id": "f-67c2537104d19dc04a06-3",
+          "text": "The Ministry of Justice already publishes quarterly statistics on foreign nationals in prison, including their nationality, offence group and sentence status.",
+          "source_url": "https://www.gov.uk/government/news/conviction-data-by-nationality-fact-sheet"
+        },
+        {
+          "id": "f-67c2537104d19dc04a06-4",
+          "text": "Following a Freedom of Information (FOI) request for more detailed conviction data, the department did not initially release the information the risk of identifying individuals in a way that could contravene the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018.",
+          "source_url": "https://www.gov.uk/government/news/conviction-data-by-nationality-fact-sheet"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "f85e023862382720ea41",
+      "category": "Environment",
+      "title": "Glacier National Park Announces 2027 Summer Operations",
+      "summary": "– Vehicle reservations will not be required anywhere in Glacier National Park during the 2027 summer season. Building on its 2026 operations, the park will continue ticketed-only shuttle service to Logan Pass and enforce a three-hour parking limit for private vehicles at Logan Pass. “The operational measures implemented last year provided valuable insights into visitor access and transportation needs at Logan Pass,” said Glacier National Park Superintendent Dave Roemer . “For example, we are shifting our shuttle season to provide more service in September, a month when trails are reliably open and visitors continue to seek quality experiences in the park’s alpine areas. Continuing these efforts in 2027 will help improve access to one of the park’s most popular destinations while protecting park resources and enhancing the visitor experience.” In 2027, the park will continue a three-hour parking limit for private vehicles at Logan Pass when the shuttle is running, July 7 through Sept.",
+      "why_it_matters": "Environmental news can help us learn about the world we share.",
+      "word_to_know": {
+        "word": "glacier",
+        "definition": "A large mass of ice that moves slowly."
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Environment",
+        "credit": "Unknown author Unknown author",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "US National Park Service",
+          "url": "https://www.nps.gov/glac/learn/news/white-nose-syndrome-detected-in-bats-in-glacier-national-park.htm",
+          "published_at": "2026-12-18T11:12:00Z",
+          "retrieved_at": "2026-12-18T19:45:58.461759Z",
+          "source_title": "Glacier National Park Announces 2027 Summer Operations",
+          "event_date": null,
+          "author": null,
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-f85e023862382720ea41",
+        "f-f85e023862382720ea41-0",
+        "f-f85e023862382720ea41-1",
+        "f-f85e023862382720ea41-2",
+        "f-f85e023862382720ea41-3",
+        "f-f85e023862382720ea41-4"
+      ],
+      "facts": [
+        {
+          "id": "f-f85e023862382720ea41",
+          "text": "Glacier National Park Announces 2027 Summer Operations",
+          "source_url": "https://www.nps.gov/glac/learn/news/white-nose-syndrome-detected-in-bats-in-glacier-national-park.htm"
+        },
+        {
+          "id": "f-f85e023862382720ea41-0",
+          "text": "– Vehicle reservations will not be required anywhere in Glacier National Park during the 2027 summer season.",
+          "source_url": "https://www.nps.gov/glac/learn/news/white-nose-syndrome-detected-in-bats-in-glacier-national-park.htm"
+        },
+        {
+          "id": "f-f85e023862382720ea41-1",
+          "text": "Building on its 2026 operations, the park will continue ticketed-only shuttle service to Logan Pass and enforce a three-hour parking limit for private vehicles at Logan Pass.",
+          "source_url": "https://www.nps.gov/glac/learn/news/white-nose-syndrome-detected-in-bats-in-glacier-national-park.htm"
+        },
+        {
+          "id": "f-f85e023862382720ea41-2",
+          "text": "“The operational measures implemented last year provided valuable insights into visitor access and transportation needs at Logan Pass,” said Glacier National Park Superintendent Dave Roemer .",
+          "source_url": "https://www.nps.gov/glac/learn/news/white-nose-syndrome-detected-in-bats-in-glacier-national-park.htm"
+        },
+        {
+          "id": "f-f85e023862382720ea41-3",
+          "text": "“For example, we are shifting our shuttle season to provide more service in September, a month when trails are reliably open and visitors continue to seek quality experiences in the park’s alpine areas.",
+          "source_url": "https://www.nps.gov/glac/learn/news/white-nose-syndrome-detected-in-bats-in-glacier-national-park.htm"
+        },
+        {
+          "id": "f-f85e023862382720ea41-4",
+          "text": "Continuing these efforts in 2027 will help improve access to one of the park’s most popular destinations while protecting park resources and enhancing the visitor experience.” In 2027, the park will continue a three-hour parking limit for private vehicles at Logan Pass when the shuttle is running, July 7 through Sept.",
+          "source_url": "https://www.nps.gov/glac/learn/news/white-nose-syndrome-detected-in-bats-in-glacier-national-park.htm"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "d88f168dc95f41e4e2fc",
+      "category": "Money & Business",
+      "title": "10/2026: Budget 2026 – regulations and guidance update",
+      "summary": "We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional cookies. You can change your cookie settings at any time. You have rejected additional cookies. To help us improve GOV.UK, we’d like to know more about your visit today. Please fill in this survey (opens in a new tab ) .",
+      "why_it_matters": "Understanding money and business can help us make sense of everyday decisions.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/publications/102026-budget-2026-regulations-and-guidance-update",
+          "published_at": "2026-12-18T14:02:17Z",
+          "retrieved_at": "2026-12-18T19:45:58.461759Z",
+          "source_title": "10/2026: Budget 2026 – regulations and guidance update",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-d88f168dc95f41e4e2fc",
+        "f-d88f168dc95f41e4e2fc-0",
+        "f-d88f168dc95f41e4e2fc-1",
+        "f-d88f168dc95f41e4e2fc-2",
+        "f-d88f168dc95f41e4e2fc-3",
+        "f-d88f168dc95f41e4e2fc-4",
+        "f-d88f168dc95f41e4e2fc-5",
+        "f-d88f168dc95f41e4e2fc-6",
+        "f-d88f168dc95f41e4e2fc-7"
+      ],
+      "facts": [
+        {
+          "id": "f-d88f168dc95f41e4e2fc",
+          "text": "10/2026: Budget 2026 – regulations and guidance update",
+          "source_url": "https://www.gov.uk/government/publications/102026-budget-2026-regulations-and-guidance-update"
+        },
+        {
+          "id": "f-d88f168dc95f41e4e2fc-0",
+          "text": "We use some essential cookies to make this website work.",
+          "source_url": "https://www.gov.uk/government/publications/102026-budget-2026-regulations-and-guidance-update"
+        },
+        {
+          "id": "f-d88f168dc95f41e4e2fc-1",
+          "text": "We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services.",
+          "source_url": "https://www.gov.uk/government/publications/102026-budget-2026-regulations-and-guidance-update"
+        },
+        {
+          "id": "f-d88f168dc95f41e4e2fc-2",
+          "text": "We also use cookies set by other sites to help us deliver content from their services.",
+          "source_url": "https://www.gov.uk/government/publications/102026-budget-2026-regulations-and-guidance-update"
+        },
+        {
+          "id": "f-d88f168dc95f41e4e2fc-3",
+          "text": "You have accepted additional cookies.",
+          "source_url": "https://www.gov.uk/government/publications/102026-budget-2026-regulations-and-guidance-update"
+        },
+        {
+          "id": "f-d88f168dc95f41e4e2fc-4",
+          "text": "You can change your cookie settings at any time.",
+          "source_url": "https://www.gov.uk/government/publications/102026-budget-2026-regulations-and-guidance-update"
+        },
+        {
+          "id": "f-d88f168dc95f41e4e2fc-5",
+          "text": "You have rejected additional cookies.",
+          "source_url": "https://www.gov.uk/government/publications/102026-budget-2026-regulations-and-guidance-update"
+        },
+        {
+          "id": "f-d88f168dc95f41e4e2fc-6",
+          "text": "To help us improve GOV.UK, we’d like to know more about your visit today.",
+          "source_url": "https://www.gov.uk/government/publications/102026-budget-2026-regulations-and-guidance-update"
+        },
+        {
+          "id": "f-d88f168dc95f41e4e2fc-7",
+          "text": "Please fill in this survey (opens in a new tab ) .",
+          "source_url": "https://www.gov.uk/government/publications/102026-budget-2026-regulations-and-guidance-update"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "ad9078c4ffcfd011ed20",
+      "category": "World",
+      "title": "Digital repression in Latin America: ‘You don’t need to arrest everyone to make a whole community afraid to speak’",
+      "summary": "Collage created using Canva, featuring a photograph courtesy of the Fórum 2000 photography team. Used with permission. This post is part of Global Voices’ December 2026 Spotlight series, “ Digital communities .” In this Spotlight, Global Voices, in partnership with Ranking Digital Rights , will explore the multiverse of digital communities — starting with our own. You can support this coverage by donating here . Initially focused on Venezuela , ProBox expanded its investigations to Cuba and Nicaragua in 2021, and El Salvador in 2022. Today, its work extends across the region, examining how governments and political actors exploit social media platforms to shape public debate. Through data analysis, open-source intelligence and social listening, the organization identifies and documents coordinated networks, automated accounts, propaganda campaigns and disinformation strategies designed to influence online conversations. ProBox’s research goes beyond documenting manipulation within individual countries; it also examines how authoritarian governments reinforce one another’s narratives and communication strategies across borders.",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/18/digital-repression-in-latin-america-you-dont-need-to-arrest-everyone-to-make-a-whole-community-afraid-to-speak",
+          "published_at": "2026-12-18T06:00:54Z",
+          "retrieved_at": "2026-12-18T19:45:58.461759Z",
+          "source_title": "Digital repression in Latin America: ‘You don’t need to arrest everyone to make a whole community afraid to speak’",
+          "event_date": null,
+          "author": "Gabriela Mesones Rojo",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-ad9078c4ffcfd011ed20",
+        "f-ad9078c4ffcfd011ed20-0",
+        "f-ad9078c4ffcfd011ed20-1",
+        "f-ad9078c4ffcfd011ed20-2",
+        "f-ad9078c4ffcfd011ed20-3",
+        "f-ad9078c4ffcfd011ed20-4",
+        "f-ad9078c4ffcfd011ed20-5",
+        "f-ad9078c4ffcfd011ed20-6",
+        "f-ad9078c4ffcfd011ed20-7"
+      ],
+      "facts": [
+        {
+          "id": "f-ad9078c4ffcfd011ed20",
+          "text": "Digital repression in Latin America: ‘You don’t need to arrest everyone to make a whole community afraid to speak’",
+          "source_url": "https://globalvoices.org/2026/12/18/digital-repression-in-latin-america-you-dont-need-to-arrest-everyone-to-make-a-whole-community-afraid-to-speak"
+        },
+        {
+          "id": "f-ad9078c4ffcfd011ed20-0",
+          "text": "Collage created using Canva, featuring a photograph courtesy of the Fórum 2000 photography team.",
+          "source_url": "https://globalvoices.org/2026/12/18/digital-repression-in-latin-america-you-dont-need-to-arrest-everyone-to-make-a-whole-community-afraid-to-speak"
+        },
+        {
+          "id": "f-ad9078c4ffcfd011ed20-1",
+          "text": "Used with permission.",
+          "source_url": "https://globalvoices.org/2026/12/18/digital-repression-in-latin-america-you-dont-need-to-arrest-everyone-to-make-a-whole-community-afraid-to-speak"
+        },
+        {
+          "id": "f-ad9078c4ffcfd011ed20-2",
+          "text": "This post is part of Global Voices’ December 2026 Spotlight series, “ Digital communities .” In this Spotlight, Global Voices, in partnership with Ranking Digital Rights , will explore the multiverse of digital communities — starting with our own.",
+          "source_url": "https://globalvoices.org/2026/12/18/digital-repression-in-latin-america-you-dont-need-to-arrest-everyone-to-make-a-whole-community-afraid-to-speak"
+        },
+        {
+          "id": "f-ad9078c4ffcfd011ed20-3",
+          "text": "You can support this coverage by donating here .",
+          "source_url": "https://globalvoices.org/2026/12/18/digital-repression-in-latin-america-you-dont-need-to-arrest-everyone-to-make-a-whole-community-afraid-to-speak"
+        },
+        {
+          "id": "f-ad9078c4ffcfd011ed20-4",
+          "text": "Initially focused on Venezuela , ProBox expanded its investigations to Cuba and Nicaragua in 2021, and El Salvador in 2022.",
+          "source_url": "https://globalvoices.org/2026/12/18/digital-repression-in-latin-america-you-dont-need-to-arrest-everyone-to-make-a-whole-community-afraid-to-speak"
+        },
+        {
+          "id": "f-ad9078c4ffcfd011ed20-5",
+          "text": "Today, its work extends across the region, examining how governments and political actors exploit social media platforms to shape public debate.",
+          "source_url": "https://globalvoices.org/2026/12/18/digital-repression-in-latin-america-you-dont-need-to-arrest-everyone-to-make-a-whole-community-afraid-to-speak"
+        },
+        {
+          "id": "f-ad9078c4ffcfd011ed20-6",
+          "text": "Through data analysis, open-source intelligence and social listening, the organization identifies and documents coordinated networks, automated accounts, propaganda campaigns and disinformation strategies designed to influence online conversations.",
+          "source_url": "https://globalvoices.org/2026/12/18/digital-repression-in-latin-america-you-dont-need-to-arrest-everyone-to-make-a-whole-community-afraid-to-speak"
+        },
+        {
+          "id": "f-ad9078c4ffcfd011ed20-7",
+          "text": "ProBox’s research goes beyond documenting manipulation within individual countries; it also examines how authoritarian governments reinforce one another’s narratives and communication strategies across borders.",
+          "source_url": "https://globalvoices.org/2026/12/18/digital-repression-in-latin-america-you-dont-need-to-arrest-everyone-to-make-a-whole-community-afraid-to-speak"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [
+    {
+      "id": "q-ba7d35ca62e7e6d43532",
+      "question": "Complete the headline you read: “Resisting data centers: A shared narrative among community ____”",
+      "choices": [
+        "Announces",
+        "organizers",
+        "America"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Resisting data centers: A shared narrative among community organizers”.",
+      "story_id": "ba7d35ca62e7e6d43532",
+      "fact_id": "f-ba7d35ca62e7e6d43532"
+    },
+    {
+      "id": "q-67c2537104d19dc04a06",
+      "question": "Complete the headline you read: “Conviction data by ____: fact sheet”",
+      "choices": [
+        "nationality",
+        "America",
+        "Announces"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “Conviction data by nationality: fact sheet”.",
+      "story_id": "67c2537104d19dc04a06",
+      "fact_id": "f-67c2537104d19dc04a06"
+    },
+    {
+      "id": "q-f85e023862382720ea41",
+      "question": "Complete the headline you read: “Glacier National Park Announces 2027 Summer ____”",
+      "choices": [
+        "America",
+        "Budget",
+        "Operations"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Glacier National Park Announces 2027 Summer Operations”.",
+      "story_id": "f85e023862382720ea41",
+      "fact_id": "f-f85e023862382720ea41"
+    },
+    {
+      "id": "q-d88f168dc95f41e4e2fc",
+      "question": "Complete the headline you read: “10/2026: Budget 2026 – ____ and guidance update”",
+      "choices": [
+        "Announces",
+        "regulations",
+        "America"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “10/2026: Budget 2026 – regulations and guidance update”.",
+      "story_id": "d88f168dc95f41e4e2fc",
+      "fact_id": "f-d88f168dc95f41e4e2fc"
+    },
+    {
+      "id": "q-ad9078c4ffcfd011ed20",
+      "question": "Complete the headline you read: “Digital ____ in Latin America: ‘You don’t need to arrest everyone to make a whole community afraid to speak’”",
+      "choices": [
+        "Announces",
+        "Budget",
+        "repression"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Digital repression in Latin America: ‘You don’t need to arrest everyone to make a whole community afraid to speak’”.",
+      "story_id": "ad9078c4ffcfd011ed20",
+      "fact_id": "f-ad9078c4ffcfd011ed20"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
