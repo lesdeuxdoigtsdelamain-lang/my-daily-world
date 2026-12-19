@@ -1,0 +1,388 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-19-en-GB",
+  "edition_date": "2026-12-19",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-19T19:07:26.417517Z",
+  "mode": "compact",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 5,
+  "stories": [
+    {
+      "id": "884ee3300c419f4afb0e",
+      "category": "UK",
+      "title": "UK secures £1.2 billion in fishing quota deals for 2027",
+      "summary": "Agreements between the UK, EU, Norway and other coastal states secure fishing opportunities for British fishing industry Britain’s fishing industry will benefit as the UK has reached agreement with the EU, Norway and other coastal states on fishing quotas for 2027. These agreements provide over 591,000 tonnes of fishing opportunities for next year, worth an estimated £1.2 billion. There are also additional quotas from other sources, such as those transferred in from other states. The deals come amid challenging scientific evidence showing that certain species, such as cod, whiting, haddock, sole and plaice, remain under significant pressure in some areas. By working closely with the EU, Norway and other countries, the UK has secured a strong deal for fishermen while taking action to safeguard stocks for future generations. That supports coastal communities in 2027 and helps stocks recover in the longer term.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Countryside_View_-_geograph.org.uk_-_55826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Donald Bain",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_View_-_geograph.org.uk_-_55826.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/uk-secures-12-billion-in-fishing-quota-deals-for-2027",
+          "published_at": "2026-12-19T12:43:59Z",
+          "retrieved_at": "2026-12-19T19:07:26.417517Z",
+          "source_title": "UK secures £1.2 billion in fishing quota deals for 2027",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-884ee3300c419f4afb0e",
+        "f-884ee3300c419f4afb0e-0",
+        "f-884ee3300c419f4afb0e-1",
+        "f-884ee3300c419f4afb0e-2",
+        "f-884ee3300c419f4afb0e-3",
+        "f-884ee3300c419f4afb0e-4",
+        "f-884ee3300c419f4afb0e-5"
+      ],
+      "facts": [
+        {
+          "id": "f-884ee3300c419f4afb0e",
+          "text": "UK secures £1.2 billion in fishing quota deals for 2027",
+          "source_url": "https://www.gov.uk/government/news/uk-secures-12-billion-in-fishing-quota-deals-for-2027"
+        },
+        {
+          "id": "f-884ee3300c419f4afb0e-0",
+          "text": "Agreements between the UK, EU, Norway and other coastal states secure fishing opportunities for British fishing industry Britain’s fishing industry will benefit as the UK has reached agreement with the EU, Norway and other coastal states on fishing quotas for 2027.",
+          "source_url": "https://www.gov.uk/government/news/uk-secures-12-billion-in-fishing-quota-deals-for-2027"
+        },
+        {
+          "id": "f-884ee3300c419f4afb0e-1",
+          "text": "These agreements provide over 591,000 tonnes of fishing opportunities for next year, worth an estimated £1.2 billion.",
+          "source_url": "https://www.gov.uk/government/news/uk-secures-12-billion-in-fishing-quota-deals-for-2027"
+        },
+        {
+          "id": "f-884ee3300c419f4afb0e-2",
+          "text": "There are also additional quotas from other sources, such as those transferred in from other states.",
+          "source_url": "https://www.gov.uk/government/news/uk-secures-12-billion-in-fishing-quota-deals-for-2027"
+        },
+        {
+          "id": "f-884ee3300c419f4afb0e-3",
+          "text": "The deals come amid challenging scientific evidence showing that certain species, such as cod, whiting, haddock, sole and plaice, remain under significant pressure in some areas.",
+          "source_url": "https://www.gov.uk/government/news/uk-secures-12-billion-in-fishing-quota-deals-for-2027"
+        },
+        {
+          "id": "f-884ee3300c419f4afb0e-4",
+          "text": "By working closely with the EU, Norway and other countries, the UK has secured a strong deal for fishermen while taking action to safeguard stocks for future generations.",
+          "source_url": "https://www.gov.uk/government/news/uk-secures-12-billion-in-fishing-quota-deals-for-2027"
+        },
+        {
+          "id": "f-884ee3300c419f4afb0e-5",
+          "text": "That supports coastal communities in 2027 and helps stocks recover in the longer term.",
+          "source_url": "https://www.gov.uk/government/news/uk-secures-12-billion-in-fishing-quota-deals-for-2027"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "8e33936a2df8146a6876",
+      "category": "World",
+      "title": "Inside the little-known nonprofit taking its anti-LGBTQ+ agenda worldwide",
+      "summary": "Dutch lobbyist Henk-Jan van Schothorst (middle) founded Christian Council International in 2013. Photo credit: Elekes Andor. Used with permission. An edited version is being republished on Global Voices as part of a content partnership agreement. It has been edited for length and style. There are a number of socially conservative organizations that have become infamous in their efforts to undermine LGBTQ rights: Liberty Counsel , Alliance Defending Freedom , and Focus on the Family are but three examples. Yet a lesser-known nonprofit working to limit queer rights has been building an international footprint and making inroads with influential global organizations: Christian Council International (CCI). CCI was established in the Netherlands in 2013 by Dutch lobbyist Henk-Jan van Schothorst. “Major far-right American organizations and Christian groups like Christian Council International see they’ve got a friend in Donald Trump.",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for World",
+        "credit": "Sam Hood",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:SLNSW_12830_George_Street_facade_Globe_World_Theatrette.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide",
+          "published_at": "2026-12-19T08:46:08Z",
+          "retrieved_at": "2026-12-19T19:07:26.417517Z",
+          "source_title": "Inside the little-known nonprofit taking its anti-LGBTQ+ agenda worldwide",
+          "event_date": null,
+          "author": "Uncloseted Media",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-8e33936a2df8146a6876",
+        "f-8e33936a2df8146a6876-0",
+        "f-8e33936a2df8146a6876-1",
+        "f-8e33936a2df8146a6876-2",
+        "f-8e33936a2df8146a6876-3",
+        "f-8e33936a2df8146a6876-4",
+        "f-8e33936a2df8146a6876-5",
+        "f-8e33936a2df8146a6876-6",
+        "f-8e33936a2df8146a6876-7",
+        "f-8e33936a2df8146a6876-8"
+      ],
+      "facts": [
+        {
+          "id": "f-8e33936a2df8146a6876",
+          "text": "Inside the little-known nonprofit taking its anti-LGBTQ+ agenda worldwide",
+          "source_url": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide"
+        },
+        {
+          "id": "f-8e33936a2df8146a6876-0",
+          "text": "Dutch lobbyist Henk-Jan van Schothorst (middle) founded Christian Council International in 2013.",
+          "source_url": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide"
+        },
+        {
+          "id": "f-8e33936a2df8146a6876-1",
+          "text": "Photo credit: Elekes Andor.",
+          "source_url": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide"
+        },
+        {
+          "id": "f-8e33936a2df8146a6876-2",
+          "text": "Used with permission.",
+          "source_url": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide"
+        },
+        {
+          "id": "f-8e33936a2df8146a6876-3",
+          "text": "An edited version is being republished on Global Voices as part of a content partnership agreement.",
+          "source_url": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide"
+        },
+        {
+          "id": "f-8e33936a2df8146a6876-4",
+          "text": "It has been edited for length and style.",
+          "source_url": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide"
+        },
+        {
+          "id": "f-8e33936a2df8146a6876-5",
+          "text": "There are a number of socially conservative organizations that have become infamous in their efforts to undermine LGBTQ rights: Liberty Counsel , Alliance Defending Freedom , and Focus on the Family are but three examples.",
+          "source_url": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide"
+        },
+        {
+          "id": "f-8e33936a2df8146a6876-6",
+          "text": "Yet a lesser-known nonprofit working to limit queer rights has been building an international footprint and making inroads with influential global organizations: Christian Council International (CCI).",
+          "source_url": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide"
+        },
+        {
+          "id": "f-8e33936a2df8146a6876-7",
+          "text": "CCI was established in the Netherlands in 2013 by Dutch lobbyist Henk-Jan van Schothorst.",
+          "source_url": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide"
+        },
+        {
+          "id": "f-8e33936a2df8146a6876-8",
+          "text": "“Major far-right American organizations and Christian groups like Christian Council International see they’ve got a friend in Donald Trump.",
+          "source_url": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "1add0e00da37e1ed880b",
+      "category": "UK",
+      "title": "Huge boost for rural England with first Rural Strategy in 22 years",
+      "summary": "Rural communities will be at the heart of plans to shape a fairer future for the countryside The government is to develop England’s first Rural Strategy in 22 years, with plans to improve transport, deliver more affordable homes and create new opportunities for rural businesses. Rural communities will be at the heart of the strategy, which will focus on the issues that matter most to people living and working in the countryside. Building on the Prime Minister’s commitment in the government’s ten-year plan, Hope for Britain, to deliver good growth in every postcode, it will look at everything from better bus services and thriving high streets to supporting local businesses and economic growth. This builds on wider action to support rural communities, including funding the National Rural Crime Unit to tackle equipment theft, strengthening neighbourhood policing and supporting housing developments that meet local needs.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Countryside_-_geograph.org.uk_-_205780.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Paul McIlroy",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_-_geograph.org.uk_-_205780.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/huge-boost-for-rural-england-with-first-rural-strategy-in-22-years",
+          "published_at": "2026-12-19T12:31:13Z",
+          "retrieved_at": "2026-12-19T19:07:26.417517Z",
+          "source_title": "Huge boost for rural England with first Rural Strategy in 22 years",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-1add0e00da37e1ed880b",
+        "f-1add0e00da37e1ed880b-0",
+        "f-1add0e00da37e1ed880b-1",
+        "f-1add0e00da37e1ed880b-2",
+        "f-1add0e00da37e1ed880b-3"
+      ],
+      "facts": [
+        {
+          "id": "f-1add0e00da37e1ed880b",
+          "text": "Huge boost for rural England with first Rural Strategy in 22 years",
+          "source_url": "https://www.gov.uk/government/news/huge-boost-for-rural-england-with-first-rural-strategy-in-22-years"
+        },
+        {
+          "id": "f-1add0e00da37e1ed880b-0",
+          "text": "Rural communities will be at the heart of plans to shape a fairer future for the countryside The government is to develop England’s first Rural Strategy in 22 years, with plans to improve transport, deliver more affordable homes and create new opportunities for rural businesses.",
+          "source_url": "https://www.gov.uk/government/news/huge-boost-for-rural-england-with-first-rural-strategy-in-22-years"
+        },
+        {
+          "id": "f-1add0e00da37e1ed880b-1",
+          "text": "Rural communities will be at the heart of the strategy, which will focus on the issues that matter most to people living and working in the countryside.",
+          "source_url": "https://www.gov.uk/government/news/huge-boost-for-rural-england-with-first-rural-strategy-in-22-years"
+        },
+        {
+          "id": "f-1add0e00da37e1ed880b-2",
+          "text": "Building on the Prime Minister’s commitment in the government’s ten-year plan, Hope for Britain, to deliver good growth in every postcode, it will look at everything from better bus services and thriving high streets to supporting local businesses and economic growth.",
+          "source_url": "https://www.gov.uk/government/news/huge-boost-for-rural-england-with-first-rural-strategy-in-22-years"
+        },
+        {
+          "id": "f-1add0e00da37e1ed880b-3",
+          "text": "This builds on wider action to support rural communities, including funding the National Rural Crime Unit to tackle equipment theft, strengthening neighbourhood policing and supporting housing developments that meet local needs.",
+          "source_url": "https://www.gov.uk/government/news/huge-boost-for-rural-england-with-first-rural-strategy-in-22-years"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "8181df88ceccdc6a3ea5",
+      "category": "Science & Tech",
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "summary": "The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due to a lack of publicly available data to validate against. To address this need, a new test rig, the Tilt-Wing Test Rig (TWTR), was developed to provide insight into the tilt-wing configuration. This purpose of this site is to release some of the data that were acquired during the first wind tunnel entry (TWTR1) of the Tilt-Wing Test Rig, which was conducted at the 14- by 22-Foot Subsonic Wind Tunnel at NASA Langley Research Center in 2025. Linked below is a data report, NASA/TM–20260011439, which contains an overview of the model and its design, test conditions, instrumentation, and sample data from the six configurations that the model was tested in.",
+      "why_it_matters": "Science news is a chance to ask what the evidence shows and what is still being studied.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data",
+          "published_at": "2026-12-19T03:21:02Z",
+          "retrieved_at": "2026-12-19T19:07:26.417517Z",
+          "source_title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+          "event_date": null,
+          "author": "Norman Schaeffler",
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-8181df88ceccdc6a3ea5",
+        "f-8181df88ceccdc6a3ea5-0",
+        "f-8181df88ceccdc6a3ea5-1",
+        "f-8181df88ceccdc6a3ea5-2",
+        "f-8181df88ceccdc6a3ea5-3",
+        "f-8181df88ceccdc6a3ea5-4"
+      ],
+      "facts": [
+        {
+          "id": "f-8181df88ceccdc6a3ea5",
+          "text": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+          "source_url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data"
+        },
+        {
+          "id": "f-8181df88ceccdc6a3ea5-0",
+          "text": "The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives.",
+          "source_url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data"
+        },
+        {
+          "id": "f-8181df88ceccdc6a3ea5-1",
+          "text": "One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due to a lack of publicly available data to validate against.",
+          "source_url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data"
+        },
+        {
+          "id": "f-8181df88ceccdc6a3ea5-2",
+          "text": "To address this need, a new test rig, the Tilt-Wing Test Rig (TWTR), was developed to provide insight into the tilt-wing configuration.",
+          "source_url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data"
+        },
+        {
+          "id": "f-8181df88ceccdc6a3ea5-3",
+          "text": "This purpose of this site is to release some of the data that were acquired during the first wind tunnel entry (TWTR1) of the Tilt-Wing Test Rig, which was conducted at the 14- by 22-Foot Subsonic Wind Tunnel at NASA Langley Research Center in 2025.",
+          "source_url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data"
+        },
+        {
+          "id": "f-8181df88ceccdc6a3ea5-4",
+          "text": "Linked below is a data report, NASA/TM–20260011439, which contains an overview of the model and its design, test conditions, instrumentation, and sample data from the six configurations that the model was tested in.",
+          "source_url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [
+    {
+      "id": "q-884ee3300c419f4afb0e",
+      "question": "Complete the headline you read: “UK ____ £1.2 billion in fishing quota deals for 2027”",
+      "choices": [
+        "secures",
+        "Inside",
+        "England"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “UK secures £1.2 billion in fishing quota deals for 2027”.",
+      "story_id": "884ee3300c419f4afb0e",
+      "fact_id": "f-884ee3300c419f4afb0e"
+    },
+    {
+      "id": "q-8e33936a2df8146a6876",
+      "question": "Complete the headline you read: “Inside the little-known ____ taking its anti-LGBTQ+ agenda worldwide”",
+      "choices": [
+        "England",
+        "Performance",
+        "nonprofit"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Inside the little-known nonprofit taking its anti-LGBTQ+ agenda worldwide”.",
+      "story_id": "8e33936a2df8146a6876",
+      "fact_id": "f-8e33936a2df8146a6876"
+    },
+    {
+      "id": "q-1add0e00da37e1ed880b",
+      "question": "Complete the headline you read: “Huge boost for rural England with first Rural ____ in 22 years”",
+      "choices": [
+        "LGBTQ",
+        "Inside",
+        "Strategy"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Huge boost for rural England with first Rural Strategy in 22 years”.",
+      "story_id": "1add0e00da37e1ed880b",
+      "fact_id": "f-1add0e00da37e1ed880b"
+    },
+    {
+      "id": "q-8181df88ceccdc6a3ea5",
+      "question": "Complete the headline you read: “Tilt-Wing Test Rig Test 1 (TWTR1) ____ Data”",
+      "choices": [
+        "Inside",
+        "Performance",
+        "England"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data”.",
+      "story_id": "8181df88ceccdc6a3ea5",
+      "fact_id": "f-8181df88ceccdc6a3ea5"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
