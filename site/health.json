@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "state": "unavailable",
-  "checked_at": "2026-12-20T19:20:28.585589+00:00",
+  "checked_at": "2026-12-20T20:00:23.248866+00:00",
   "last_successful_publication": "2026-12-19T19:07:34.407546+00:00",
   "detail": "No publishable current evidence",
   "feeds": {
     "globalvoices": {
-      "state": "ok",
-      "eligible": 3
+      "state": "unavailable",
+      "reason": "Network unavailable"
     },
     "nasa": {
       "state": "ok",
