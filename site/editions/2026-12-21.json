@@ -1,0 +1,469 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-21-en-GB",
+  "edition_date": "2026-12-21",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-21T22:38:35.541231Z",
+  "mode": "full",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 6,
+  "stories": [
+    {
+      "id": "a7cd0e3d88545f437b70",
+      "category": "UK",
+      "title": "Rayner brings aspiring first-time buyers one step closer to their dream home",
+      "summary": "Aspiring first-time buyers can now register their interest in the Your First Home scheme. Tens of thousands of aspiring homeowners can today (Tuesday 22 December) take their first step towards getting the keys to their first home, as pre-registration for Your First Home opens for business. The new service will allow prospective buyers to register their interest and sign up to be the first to hear when applications open. From young parents who have prioritised raising a family over saving for a deposit to those who can’t rely on the bank of mum and dad, for many, buying a home has remained out of reach. The scheme is designed to give a leg up to aspiring homeowners who would otherwise struggle to get onto the property ladder.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Countryside_View_-_geograph.org.uk_-_55826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Donald Bain",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_View_-_geograph.org.uk_-_55826.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/rayner-brings-aspiring-first-time-buyers-one-step-closer-to-their-dream-home",
+          "published_at": "2026-12-21T22:30:07Z",
+          "retrieved_at": "2026-12-21T22:38:35.541231Z",
+          "source_title": "Rayner brings aspiring first-time buyers one step closer to their dream home",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-a7cd0e3d88545f437b70",
+        "f-a7cd0e3d88545f437b70-0",
+        "f-a7cd0e3d88545f437b70-1",
+        "f-a7cd0e3d88545f437b70-2",
+        "f-a7cd0e3d88545f437b70-3",
+        "f-a7cd0e3d88545f437b70-4"
+      ],
+      "facts": [
+        {
+          "id": "f-a7cd0e3d88545f437b70",
+          "text": "Rayner brings aspiring first-time buyers one step closer to their dream home",
+          "source_url": "https://www.gov.uk/government/news/rayner-brings-aspiring-first-time-buyers-one-step-closer-to-their-dream-home"
+        },
+        {
+          "id": "f-a7cd0e3d88545f437b70-0",
+          "text": "Aspiring first-time buyers can now register their interest in the Your First Home scheme.",
+          "source_url": "https://www.gov.uk/government/news/rayner-brings-aspiring-first-time-buyers-one-step-closer-to-their-dream-home"
+        },
+        {
+          "id": "f-a7cd0e3d88545f437b70-1",
+          "text": "Tens of thousands of aspiring homeowners can today (Tuesday 22 December) take their first step towards getting the keys to their first home, as pre-registration for Your First Home opens for business.",
+          "source_url": "https://www.gov.uk/government/news/rayner-brings-aspiring-first-time-buyers-one-step-closer-to-their-dream-home"
+        },
+        {
+          "id": "f-a7cd0e3d88545f437b70-2",
+          "text": "The new service will allow prospective buyers to register their interest and sign up to be the first to hear when applications open.",
+          "source_url": "https://www.gov.uk/government/news/rayner-brings-aspiring-first-time-buyers-one-step-closer-to-their-dream-home"
+        },
+        {
+          "id": "f-a7cd0e3d88545f437b70-3",
+          "text": "From young parents who have prioritised raising a family over saving for a deposit to those who can’t rely on the bank of mum and dad, for many, buying a home has remained out of reach.",
+          "source_url": "https://www.gov.uk/government/news/rayner-brings-aspiring-first-time-buyers-one-step-closer-to-their-dream-home"
+        },
+        {
+          "id": "f-a7cd0e3d88545f437b70-4",
+          "text": "The scheme is designed to give a leg up to aspiring homeowners who would otherwise struggle to get onto the property ladder.",
+          "source_url": "https://www.gov.uk/government/news/rayner-brings-aspiring-first-time-buyers-one-step-closer-to-their-dream-home"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "f1f24c648de90d280d90",
+      "category": "Science & Tech",
+      "title": "NASA Awards Contracts to Expand Moon Base Development",
+      "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 ( Lunar Infrastructure Demonstration-1 ) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface by 2029. The first of three planned infrastructure technology demonstrations from Northrop Grumman for the Moon Base will test survive-the-night systems capable of enduring the Moon’s extreme conditions and multi-day shadow periods. Additional demonstrations will examine essential avionics, power capabilities, and the groundwork for shared surface power supporting critical payloads and other Moon Base assets. This contract is the fifth task order for Voyager Lunar Systems as part of NASA’s CLPS (Commercial Lunar Payload Services) initiative, a key element of the agency’s Moon Base Program. In addition to this award, Voyager is making progress on ongoing CLPS contracts.",
+      "why_it_matters": "Science news is a chance to ask what the evidence shows and what is still being studied.",
+      "word_to_know": {
+        "word": "infrastructure",
+        "definition": "The basic systems and structures that a community uses."
+      },
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development",
+          "published_at": "2026-12-21T22:06:50Z",
+          "retrieved_at": "2026-12-21T22:38:35.541231Z",
+          "source_title": "NASA Awards Contracts to Expand Moon Base Development",
+          "event_date": null,
+          "author": "Jessica Taveau",
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-f1f24c648de90d280d90",
+        "f-f1f24c648de90d280d90-0",
+        "f-f1f24c648de90d280d90-1",
+        "f-f1f24c648de90d280d90-2",
+        "f-f1f24c648de90d280d90-3",
+        "f-f1f24c648de90d280d90-4",
+        "f-f1f24c648de90d280d90-5"
+      ],
+      "facts": [
+        {
+          "id": "f-f1f24c648de90d280d90",
+          "text": "NASA Awards Contracts to Expand Moon Base Development",
+          "source_url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development"
+        },
+        {
+          "id": "f-f1f24c648de90d280d90-0",
+          "text": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 ( Lunar Infrastructure Demonstration-1 ) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development.",
+          "source_url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development"
+        },
+        {
+          "id": "f-f1f24c648de90d280d90-1",
+          "text": "The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface by 2029.",
+          "source_url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development"
+        },
+        {
+          "id": "f-f1f24c648de90d280d90-2",
+          "text": "The first of three planned infrastructure technology demonstrations from Northrop Grumman for the Moon Base will test survive-the-night systems capable of enduring the Moon’s extreme conditions and multi-day shadow periods.",
+          "source_url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development"
+        },
+        {
+          "id": "f-f1f24c648de90d280d90-3",
+          "text": "Additional demonstrations will examine essential avionics, power capabilities, and the groundwork for shared surface power supporting critical payloads and other Moon Base assets.",
+          "source_url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development"
+        },
+        {
+          "id": "f-f1f24c648de90d280d90-4",
+          "text": "This contract is the fifth task order for Voyager Lunar Systems as part of NASA’s CLPS (Commercial Lunar Payload Services) initiative, a key element of the agency’s Moon Base Program.",
+          "source_url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development"
+        },
+        {
+          "id": "f-f1f24c648de90d280d90-5",
+          "text": "In addition to this award, Voyager is making progress on ongoing CLPS contracts.",
+          "source_url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "bee414b76913446e779e",
+      "category": "Money & Business",
+      "title": "Covid loan fraudster caught out by gold scam in Ghana",
+      "summary": "Director sentenced for £100,000 Bounce Back Loan fraud A fraudster who obtained £100,000 in Covid loans invested some of the money in a gold scheme in Ghana which turned out to be a scam. Charles Antwi, 63, secured two £50,000 Bounce Back Loans in July 2020 after falsely claiming his property company, Chas-sey & Co. Limited, had an annual turnover of up to £275,000. But the business was dormant or barely trading, with just £228 recorded in one of its bank accounts in 2019. Antwi later told Insolvency Service investigators he had bought two gold bars in a Ghanaian village, which he discovered were made from fake yellow metal. He also used the money to buy a Nissan Qashqai, Apple products and make other personal purchases. Antwi, of Chessell Close, Thornton Heath, Croydon, was sentenced to three years in prison, suspended for three years, at Southwark Crown Court on Thursday 17 December.",
+      "why_it_matters": "Understanding money and business can help us make sense of everyday decisions.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/covid-loan-fraudster-caught-out-by-gold-scam-in-ghana",
+          "published_at": "2026-12-21T12:08:47Z",
+          "retrieved_at": "2026-12-21T22:38:35.541231Z",
+          "source_title": "Covid loan fraudster caught out by gold scam in Ghana",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-bee414b76913446e779e",
+        "f-bee414b76913446e779e-0",
+        "f-bee414b76913446e779e-1",
+        "f-bee414b76913446e779e-2",
+        "f-bee414b76913446e779e-3",
+        "f-bee414b76913446e779e-4",
+        "f-bee414b76913446e779e-5",
+        "f-bee414b76913446e779e-6"
+      ],
+      "facts": [
+        {
+          "id": "f-bee414b76913446e779e",
+          "text": "Covid loan fraudster caught out by gold scam in Ghana",
+          "source_url": "https://www.gov.uk/government/news/covid-loan-fraudster-caught-out-by-gold-scam-in-ghana"
+        },
+        {
+          "id": "f-bee414b76913446e779e-0",
+          "text": "Director sentenced for £100,000 Bounce Back Loan fraud A fraudster who obtained £100,000 in Covid loans invested some of the money in a gold scheme in Ghana which turned out to be a scam.",
+          "source_url": "https://www.gov.uk/government/news/covid-loan-fraudster-caught-out-by-gold-scam-in-ghana"
+        },
+        {
+          "id": "f-bee414b76913446e779e-1",
+          "text": "Charles Antwi, 63, secured two £50,000 Bounce Back Loans in July 2020 after falsely claiming his property company, Chas-sey & Co.",
+          "source_url": "https://www.gov.uk/government/news/covid-loan-fraudster-caught-out-by-gold-scam-in-ghana"
+        },
+        {
+          "id": "f-bee414b76913446e779e-2",
+          "text": "Limited, had an annual turnover of up to £275,000.",
+          "source_url": "https://www.gov.uk/government/news/covid-loan-fraudster-caught-out-by-gold-scam-in-ghana"
+        },
+        {
+          "id": "f-bee414b76913446e779e-3",
+          "text": "But the business was dormant or barely trading, with just £228 recorded in one of its bank accounts in 2019.",
+          "source_url": "https://www.gov.uk/government/news/covid-loan-fraudster-caught-out-by-gold-scam-in-ghana"
+        },
+        {
+          "id": "f-bee414b76913446e779e-4",
+          "text": "Antwi later told Insolvency Service investigators he had bought two gold bars in a Ghanaian village, which he discovered were made from fake yellow metal.",
+          "source_url": "https://www.gov.uk/government/news/covid-loan-fraudster-caught-out-by-gold-scam-in-ghana"
+        },
+        {
+          "id": "f-bee414b76913446e779e-5",
+          "text": "He also used the money to buy a Nissan Qashqai, Apple products and make other personal purchases.",
+          "source_url": "https://www.gov.uk/government/news/covid-loan-fraudster-caught-out-by-gold-scam-in-ghana"
+        },
+        {
+          "id": "f-bee414b76913446e779e-6",
+          "text": "Antwi, of Chessell Close, Thornton Heath, Croydon, was sentenced to three years in prison, suspended for three years, at Southwark Crown Court on Thursday 17 December.",
+          "source_url": "https://www.gov.uk/government/news/covid-loan-fraudster-caught-out-by-gold-scam-in-ghana"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "a0b3b92107c42fa28624",
+      "category": "Sport",
+      "title": "Member reappointed to the Building Digital UK Board",
+      "summary": "The Secretary of State for Digital, Culture, Media and Sport has reappointed Stephen Unger as Non-Executive Director of the Building Digital UK (BDUK) Board from 1 January 2027 to 30 June 2028. Reappointed for a second term of 18 months from 1 January 2027 to 30 June 2028. Stephen Unger is a former Ofcom Board member, where he served as Chief Technology Officer, Chief Strategy Officer and Acting Chief Executive. He has extensive experience in telecommunications, technology and public policy, including non-executive roles at Building Digital UK, the Geospatial Commission and Cambridge Wireless. He has recently been appointed as a Panel Member at the Competition and Markets Authority. BDUK board members are remunerated at £15,000 per annum. This appointment has been made in accordance with the Cabinet Office’s Governance Code on Public Appointments. The appointments process is regulated by the Commissioner for Public Appointments.",
+      "why_it_matters": "Sport offers opportunities to learn about teamwork, practice and fair play.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/member-reappointed-to-the-building-digital-uk-board",
+          "published_at": "2026-12-21T12:00:02Z",
+          "retrieved_at": "2026-12-21T22:38:35.541231Z",
+          "source_title": "Member reappointed to the Building Digital UK Board",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-a0b3b92107c42fa28624",
+        "f-a0b3b92107c42fa28624-0",
+        "f-a0b3b92107c42fa28624-1",
+        "f-a0b3b92107c42fa28624-2",
+        "f-a0b3b92107c42fa28624-3",
+        "f-a0b3b92107c42fa28624-4",
+        "f-a0b3b92107c42fa28624-5",
+        "f-a0b3b92107c42fa28624-6",
+        "f-a0b3b92107c42fa28624-7"
+      ],
+      "facts": [
+        {
+          "id": "f-a0b3b92107c42fa28624",
+          "text": "Member reappointed to the Building Digital UK Board",
+          "source_url": "https://www.gov.uk/government/news/member-reappointed-to-the-building-digital-uk-board"
+        },
+        {
+          "id": "f-a0b3b92107c42fa28624-0",
+          "text": "The Secretary of State for Digital, Culture, Media and Sport has reappointed Stephen Unger as Non-Executive Director of the Building Digital UK (BDUK) Board from 1 January 2027 to 30 June 2028.",
+          "source_url": "https://www.gov.uk/government/news/member-reappointed-to-the-building-digital-uk-board"
+        },
+        {
+          "id": "f-a0b3b92107c42fa28624-1",
+          "text": "Reappointed for a second term of 18 months from 1 January 2027 to 30 June 2028.",
+          "source_url": "https://www.gov.uk/government/news/member-reappointed-to-the-building-digital-uk-board"
+        },
+        {
+          "id": "f-a0b3b92107c42fa28624-2",
+          "text": "Stephen Unger is a former Ofcom Board member, where he served as Chief Technology Officer, Chief Strategy Officer and Acting Chief Executive.",
+          "source_url": "https://www.gov.uk/government/news/member-reappointed-to-the-building-digital-uk-board"
+        },
+        {
+          "id": "f-a0b3b92107c42fa28624-3",
+          "text": "He has extensive experience in telecommunications, technology and public policy, including non-executive roles at Building Digital UK, the Geospatial Commission and Cambridge Wireless.",
+          "source_url": "https://www.gov.uk/government/news/member-reappointed-to-the-building-digital-uk-board"
+        },
+        {
+          "id": "f-a0b3b92107c42fa28624-4",
+          "text": "He has recently been appointed as a Panel Member at the Competition and Markets Authority.",
+          "source_url": "https://www.gov.uk/government/news/member-reappointed-to-the-building-digital-uk-board"
+        },
+        {
+          "id": "f-a0b3b92107c42fa28624-5",
+          "text": "BDUK board members are remunerated at £15,000 per annum.",
+          "source_url": "https://www.gov.uk/government/news/member-reappointed-to-the-building-digital-uk-board"
+        },
+        {
+          "id": "f-a0b3b92107c42fa28624-6",
+          "text": "This appointment has been made in accordance with the Cabinet Office’s Governance Code on Public Appointments.",
+          "source_url": "https://www.gov.uk/government/news/member-reappointed-to-the-building-digital-uk-board"
+        },
+        {
+          "id": "f-a0b3b92107c42fa28624-7",
+          "text": "The appointments process is regulated by the Commissioner for Public Appointments.",
+          "source_url": "https://www.gov.uk/government/news/member-reappointed-to-the-building-digital-uk-board"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "3aad59891c356ffc9e47",
+      "category": "Science & Tech",
+      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut Jeremy Hansen, completed a historic flyby of the Moon in April 2026, aboard the agency’s Orion spacecraft. The astronauts became the first humans in more than five decades to travel to the Moon and view portions of the lunar far side firsthand. They also witnessed a rare solar eclipse from deep space as the Moon passed between Orion and the Sun. The exhibit’s title, “Moon Joy,” reflects the sense of wonder and connection that the crew experienced during their journey.",
+      "why_it_matters": "Science news is a chance to ask what the evidence shows and what is still being studied.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers",
+          "published_at": "2026-12-21T21:27:20Z",
+          "retrieved_at": "2026-12-21T22:38:35.541231Z",
+          "source_title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+          "event_date": null,
+          "author": "Laura Aguiar",
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-3aad59891c356ffc9e47",
+        "f-3aad59891c356ffc9e47-0",
+        "f-3aad59891c356ffc9e47-1",
+        "f-3aad59891c356ffc9e47-2",
+        "f-3aad59891c356ffc9e47-3",
+        "f-3aad59891c356ffc9e47-4"
+      ],
+      "facts": [
+        {
+          "id": "f-3aad59891c356ffc9e47",
+          "text": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+          "source_url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers"
+        },
+        {
+          "id": "f-3aad59891c356ffc9e47-0",
+          "text": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections.",
+          "source_url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers"
+        },
+        {
+          "id": "f-3aad59891c356ffc9e47-1",
+          "text": "NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut Jeremy Hansen, completed a historic flyby of the Moon in April 2026, aboard the agency’s Orion spacecraft.",
+          "source_url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers"
+        },
+        {
+          "id": "f-3aad59891c356ffc9e47-2",
+          "text": "The astronauts became the first humans in more than five decades to travel to the Moon and view portions of the lunar far side firsthand.",
+          "source_url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers"
+        },
+        {
+          "id": "f-3aad59891c356ffc9e47-3",
+          "text": "They also witnessed a rare solar eclipse from deep space as the Moon passed between Orion and the Sun.",
+          "source_url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers"
+        },
+        {
+          "id": "f-3aad59891c356ffc9e47-4",
+          "text": "The exhibit’s title, “Moon Joy,” reflects the sense of wonder and connection that the crew experienced during their journey.",
+          "source_url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [
+    {
+      "id": "q-a7cd0e3d88545f437b70",
+      "question": "Complete the headline you read: “Rayner brings ____ first-time buyers one step closer to their dream home”",
+      "choices": [
+        "aspiring",
+        "Artemis",
+        "Awards"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “Rayner brings aspiring first-time buyers one step closer to their dream home”.",
+      "story_id": "a7cd0e3d88545f437b70",
+      "fact_id": "f-a7cd0e3d88545f437b70"
+    },
+    {
+      "id": "q-f1f24c648de90d280d90",
+      "question": "Complete the headline you read: “NASA Awards Contracts to Expand Moon Base ____”",
+      "choices": [
+        "Development",
+        "Board",
+        "Artemis"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “NASA Awards Contracts to Expand Moon Base Development”.",
+      "story_id": "f1f24c648de90d280d90",
+      "fact_id": "f-f1f24c648de90d280d90"
+    },
+    {
+      "id": "q-bee414b76913446e779e",
+      "question": "Complete the headline you read: “Covid loan ____ caught out by gold scam in Ghana”",
+      "choices": [
+        "Artemis",
+        "fraudster",
+        "Awards"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Covid loan fraudster caught out by gold scam in Ghana”.",
+      "story_id": "bee414b76913446e779e",
+      "fact_id": "f-bee414b76913446e779e"
+    },
+    {
+      "id": "q-a0b3b92107c42fa28624",
+      "question": "Complete the headline you read: “Member ____ to the Building Digital UK Board”",
+      "choices": [
+        "Artemis",
+        "reappointed",
+        "Awards"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Member reappointed to the Building Digital UK Board”.",
+      "story_id": "a0b3b92107c42fa28624",
+      "fact_id": "f-a0b3b92107c42fa28624"
+    },
+    {
+      "id": "q-3aad59891c356ffc9e47",
+      "question": "Complete the headline you read: “NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando ____”",
+      "choices": [
+        "Awards",
+        "Board",
+        "Travelers"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers”.",
+      "story_id": "3aad59891c356ffc9e47",
+      "fact_id": "f-3aad59891c356ffc9e47"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
