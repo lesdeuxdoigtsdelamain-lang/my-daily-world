@@ -1,0 +1,486 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-22-en-GB",
+  "edition_date": "2026-12-22",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-22T20:52:16.555542Z",
+  "mode": "full",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 6,
+  "stories": [
+    {
+      "id": "7fa8ac2c5c5c18656062",
+      "category": "UK",
+      "title": "Secretary of State welcomes decision by Executive Parties to accept £1.5 billion budget offer",
+      "summary": "Statement by Secretary of State, Sir Chris Bryant, following budget discussions with the Northern Ireland Executive parties. “I welcome the decision of all four parties in the Northern Ireland Executive to accept the UK Government’s budget offer of £1.5 billion over the next three years. This is a good deal for everyone. It is an important step towards putting Northern Ireland’s public finances on a sustainable, long-term footing. “Under the terms of the agreement, the Executive must now agree and legislate for a multi-year Budget ahead of the pre-election period, to secure this vital funding. “It is now up to the Executive to work through the details and give departments the certainty they need to take important decisions on public sector pay and the delivery of public services.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Countryside_View_-_geograph.org.uk_-_55826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Donald Bain",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_View_-_geograph.org.uk_-_55826.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/secretary-of-state-welcomes-decision-by-executive-parties-to-accept-15-billion-budget-offer",
+          "published_at": "2026-12-22T19:24:00Z",
+          "retrieved_at": "2026-12-22T20:52:16.555542Z",
+          "source_title": "Secretary of State welcomes decision by Executive Parties to accept £1.5 billion budget offer",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-7fa8ac2c5c5c18656062",
+        "f-7fa8ac2c5c5c18656062-0",
+        "f-7fa8ac2c5c5c18656062-1",
+        "f-7fa8ac2c5c5c18656062-2",
+        "f-7fa8ac2c5c5c18656062-3",
+        "f-7fa8ac2c5c5c18656062-4",
+        "f-7fa8ac2c5c5c18656062-5"
+      ],
+      "facts": [
+        {
+          "id": "f-7fa8ac2c5c5c18656062",
+          "text": "Secretary of State welcomes decision by Executive Parties to accept £1.5 billion budget offer",
+          "source_url": "https://www.gov.uk/government/news/secretary-of-state-welcomes-decision-by-executive-parties-to-accept-15-billion-budget-offer"
+        },
+        {
+          "id": "f-7fa8ac2c5c5c18656062-0",
+          "text": "Statement by Secretary of State, Sir Chris Bryant, following budget discussions with the Northern Ireland Executive parties.",
+          "source_url": "https://www.gov.uk/government/news/secretary-of-state-welcomes-decision-by-executive-parties-to-accept-15-billion-budget-offer"
+        },
+        {
+          "id": "f-7fa8ac2c5c5c18656062-1",
+          "text": "“I welcome the decision of all four parties in the Northern Ireland Executive to accept the UK Government’s budget offer of £1.5 billion over the next three years.",
+          "source_url": "https://www.gov.uk/government/news/secretary-of-state-welcomes-decision-by-executive-parties-to-accept-15-billion-budget-offer"
+        },
+        {
+          "id": "f-7fa8ac2c5c5c18656062-2",
+          "text": "This is a good deal for everyone.",
+          "source_url": "https://www.gov.uk/government/news/secretary-of-state-welcomes-decision-by-executive-parties-to-accept-15-billion-budget-offer"
+        },
+        {
+          "id": "f-7fa8ac2c5c5c18656062-3",
+          "text": "It is an important step towards putting Northern Ireland’s public finances on a sustainable, long-term footing.",
+          "source_url": "https://www.gov.uk/government/news/secretary-of-state-welcomes-decision-by-executive-parties-to-accept-15-billion-budget-offer"
+        },
+        {
+          "id": "f-7fa8ac2c5c5c18656062-4",
+          "text": "“Under the terms of the agreement, the Executive must now agree and legislate for a multi-year Budget ahead of the pre-election period, to secure this vital funding.",
+          "source_url": "https://www.gov.uk/government/news/secretary-of-state-welcomes-decision-by-executive-parties-to-accept-15-billion-budget-offer"
+        },
+        {
+          "id": "f-7fa8ac2c5c5c18656062-5",
+          "text": "“It is now up to the Executive to work through the details and give departments the certainty they need to take important decisions on public sector pay and the delivery of public services.",
+          "source_url": "https://www.gov.uk/government/news/secretary-of-state-welcomes-decision-by-executive-parties-to-accept-15-billion-budget-offer"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "c31e29cbaa004ebb909d",
+      "category": "World",
+      "title": "A human resource specialist in China admits men are prioritized in hiring decisions",
+      "summary": "Applicants line up for social worker job interviews in Xibeiwang, Beijing, in September 2022. Photo via Wikimedia Commons . One evening over dinner, a family member who works in human resources at a public-sector organization in China told me about a hiring decision his team had made that day. His team was hiring several people. More women than men had advanced to the interview stage. “So we just took all the men and picked one woman from the group,” he said quite casually. His answer was matter-of-fact. With China now encouraging families to have up to three children, he said, hiring a young woman means repeated pregnancies, maternity leave and childcare responsibilities. Women in China still shoulder much of the day-to-day care of children, which can affect their availability even after returning to work after giving birth.",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions",
+          "published_at": "2026-12-22T08:19:18Z",
+          "retrieved_at": "2026-12-22T20:52:16.555542Z",
+          "source_title": "A human resource specialist in China admits men are prioritized in hiring decisions",
+          "event_date": null,
+          "author": "Lina Ma",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-c31e29cbaa004ebb909d",
+        "f-c31e29cbaa004ebb909d-0",
+        "f-c31e29cbaa004ebb909d-1",
+        "f-c31e29cbaa004ebb909d-2",
+        "f-c31e29cbaa004ebb909d-3",
+        "f-c31e29cbaa004ebb909d-4",
+        "f-c31e29cbaa004ebb909d-5",
+        "f-c31e29cbaa004ebb909d-6",
+        "f-c31e29cbaa004ebb909d-7",
+        "f-c31e29cbaa004ebb909d-8"
+      ],
+      "facts": [
+        {
+          "id": "f-c31e29cbaa004ebb909d",
+          "text": "A human resource specialist in China admits men are prioritized in hiring decisions",
+          "source_url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions"
+        },
+        {
+          "id": "f-c31e29cbaa004ebb909d-0",
+          "text": "Applicants line up for social worker job interviews in Xibeiwang, Beijing, in September 2022.",
+          "source_url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions"
+        },
+        {
+          "id": "f-c31e29cbaa004ebb909d-1",
+          "text": "Photo via Wikimedia Commons .",
+          "source_url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions"
+        },
+        {
+          "id": "f-c31e29cbaa004ebb909d-2",
+          "text": "One evening over dinner, a family member who works in human resources at a public-sector organization in China told me about a hiring decision his team had made that day.",
+          "source_url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions"
+        },
+        {
+          "id": "f-c31e29cbaa004ebb909d-3",
+          "text": "His team was hiring several people.",
+          "source_url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions"
+        },
+        {
+          "id": "f-c31e29cbaa004ebb909d-4",
+          "text": "More women than men had advanced to the interview stage.",
+          "source_url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions"
+        },
+        {
+          "id": "f-c31e29cbaa004ebb909d-5",
+          "text": "“So we just took all the men and picked one woman from the group,” he said quite casually.",
+          "source_url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions"
+        },
+        {
+          "id": "f-c31e29cbaa004ebb909d-6",
+          "text": "His answer was matter-of-fact.",
+          "source_url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions"
+        },
+        {
+          "id": "f-c31e29cbaa004ebb909d-7",
+          "text": "With China now encouraging families to have up to three children, he said, hiring a young woman means repeated pregnancies, maternity leave and childcare responsibilities.",
+          "source_url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions"
+        },
+        {
+          "id": "f-c31e29cbaa004ebb909d-8",
+          "text": "Women in China still shoulder much of the day-to-day care of children, which can affect their availability even after returning to work after giving birth.",
+          "source_url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "e4d8872f9b18d748811e",
+      "category": "Science & Tech",
+      "title": "Space Out in the Large Magellanic Cloud",
+      "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. Take a relaxing trip through Roman’s first images in NASA’s Space Out – free on NASA+. Space Out combines ultra high-definition images of space and Earth with calm music.",
+      "why_it_matters": "Science news is a chance to ask what the evidence shows and what is still being studied.",
+      "word_to_know": {
+        "word": "satellite",
+        "definition": "An object that travels around a planet or another body in space."
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/The_Large_Magellanic_Cloud_%28opo9933i%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Science & Tech",
+        "credit": "Anglo-Australian Observatory/Royal Observatory, Edinburgh and David Malin",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:The_Large_Magellanic_Cloud_(opo9933i).jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Large_Magellanic_Cloud_(opo9933i).jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud",
+          "published_at": "2026-12-22T15:57:10Z",
+          "retrieved_at": "2026-12-22T20:52:16.555542Z",
+          "source_title": "Space Out in the Large Magellanic Cloud",
+          "event_date": null,
+          "author": "HQ Web Team",
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-e4d8872f9b18d748811e",
+        "f-e4d8872f9b18d748811e-0",
+        "f-e4d8872f9b18d748811e-1",
+        "f-e4d8872f9b18d748811e-2",
+        "f-e4d8872f9b18d748811e-3"
+      ],
+      "facts": [
+        {
+          "id": "f-e4d8872f9b18d748811e",
+          "text": "Space Out in the Large Magellanic Cloud",
+          "source_url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud"
+        },
+        {
+          "id": "f-e4d8872f9b18d748811e-0",
+          "text": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026.",
+          "source_url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud"
+        },
+        {
+          "id": "f-e4d8872f9b18d748811e-1",
+          "text": "The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers.",
+          "source_url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud"
+        },
+        {
+          "id": "f-e4d8872f9b18d748811e-2",
+          "text": "Take a relaxing trip through Roman’s first images in NASA’s Space Out – free on NASA+.",
+          "source_url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud"
+        },
+        {
+          "id": "f-e4d8872f9b18d748811e-3",
+          "text": "Space Out combines ultra high-definition images of space and Earth with calm music.",
+          "source_url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "5e03d860c3c7ae2ea696",
+      "category": "UK",
+      "title": "Certification Officer: Announcements",
+      "summary": "General announcements and latest decisions of the Certification Officer. Ms Baird made two complaints of breaches of union rules relating to its election procedures. The application was made under section 108A of the Trade Union and Labour Relations (Consolidation) Act 1992. Following a hearing which took by Video Conference, on 24 November 2026, the Assistant Certification Officer did not uphold the complaints. Its sole purpose is to ensure that matters to be determined by the Certification Officer (or, an Assistant Certification Officer) are within the scope of the CO’s statutory regime as provided by section 108A of Trade Union and Labour Relations (Consolidation) Act 1992 . Since January 2026, the Certification Officer has introduced a jurisdictional review which might involve the Assistant Certification Officer, under section 254 of Trade Union and Labour Relations (Consolidation) Act 1992 , undertaking a jurisdictional sift.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Countryside_-_geograph.org.uk_-_205780.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Paul McIlroy",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_-_geograph.org.uk_-_205780.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/certification-officer-announcements--2",
+          "published_at": "2026-12-22T18:38:16Z",
+          "retrieved_at": "2026-12-22T20:52:16.555542Z",
+          "source_title": "Certification Officer: Announcements",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-5e03d860c3c7ae2ea696",
+        "f-5e03d860c3c7ae2ea696-0",
+        "f-5e03d860c3c7ae2ea696-1",
+        "f-5e03d860c3c7ae2ea696-2",
+        "f-5e03d860c3c7ae2ea696-3",
+        "f-5e03d860c3c7ae2ea696-4",
+        "f-5e03d860c3c7ae2ea696-5"
+      ],
+      "facts": [
+        {
+          "id": "f-5e03d860c3c7ae2ea696",
+          "text": "Certification Officer: Announcements",
+          "source_url": "https://www.gov.uk/government/news/certification-officer-announcements--2"
+        },
+        {
+          "id": "f-5e03d860c3c7ae2ea696-0",
+          "text": "General announcements and latest decisions of the Certification Officer.",
+          "source_url": "https://www.gov.uk/government/news/certification-officer-announcements--2"
+        },
+        {
+          "id": "f-5e03d860c3c7ae2ea696-1",
+          "text": "Ms Baird made two complaints of breaches of union rules relating to its election procedures.",
+          "source_url": "https://www.gov.uk/government/news/certification-officer-announcements--2"
+        },
+        {
+          "id": "f-5e03d860c3c7ae2ea696-2",
+          "text": "The application was made under section 108A of the Trade Union and Labour Relations (Consolidation) Act 1992.",
+          "source_url": "https://www.gov.uk/government/news/certification-officer-announcements--2"
+        },
+        {
+          "id": "f-5e03d860c3c7ae2ea696-3",
+          "text": "Following a hearing which took by Video Conference, on 24 November 2026, the Assistant Certification Officer did not uphold the complaints.",
+          "source_url": "https://www.gov.uk/government/news/certification-officer-announcements--2"
+        },
+        {
+          "id": "f-5e03d860c3c7ae2ea696-4",
+          "text": "Its sole purpose is to ensure that matters to be determined by the Certification Officer (or, an Assistant Certification Officer) are within the scope of the CO’s statutory regime as provided by section 108A of Trade Union and Labour Relations (Consolidation) Act 1992 .",
+          "source_url": "https://www.gov.uk/government/news/certification-officer-announcements--2"
+        },
+        {
+          "id": "f-5e03d860c3c7ae2ea696-5",
+          "text": "Since January 2026, the Certification Officer has introduced a jurisdictional review which might involve the Assistant Certification Officer, under section 254 of Trade Union and Labour Relations (Consolidation) Act 1992 , undertaking a jurisdictional sift.",
+          "source_url": "https://www.gov.uk/government/news/certification-officer-announcements--2"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "58e0d8bb60d8466ade18",
+      "category": "World",
+      "title": "The International Residual Mechanism for Criminal Tribunals must transition towards a substantially smaller, more efficient framework: UK Explanation of Vote at the UN Security Council",
+      "summary": "UK Explanation of Vote delivered by Legal Adviser Colin McIntyre following the UN Security Council vote on the International Residual Mechanism for Criminal Tribunals. During the negotiation of this text, the United Kingdom has been consistent in our position that the International Residual Mechanism for Criminal Tribunals must transition towards being a substantially smaller and more efficient framework. We have supported proposals that would deliver significant budgetary savings, while safeguarding essential residual functions. The United Kingdom abstained on this text because, in our judgement, the text did not provide sufficient guarantees for the effective and independent discharge of residual functions, including on issues such as the continuing enforcement of sentences and the provision of assistance to national jurisdictions. Safeguarding these functions matters to ensuring accountability for serious international crimes. The UK stands ready to work with all Council members on a resolution that offers a sustainable way forward, and that safeguards the legacy and essential residual functions of the Mechanism.",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Judges_of_the_UN_International_Residual_Mechanism_for_Criminal_Tribunals_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for World",
+        "credit": "rboed*",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Judges_of_the_UN_International_Residual_Mechanism_for_Criminal_Tribunals_(cropped).jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/speeches/the-international-residual-mechanism-for-criminal-tribunals-must-transition-towards-a-substantially-smaller-more-efficient-framework-uk-explanation-of",
+          "published_at": "2026-12-22T14:15:38Z",
+          "retrieved_at": "2026-12-22T20:52:16.555542Z",
+          "source_title": "The International Residual Mechanism for Criminal Tribunals must transition towards a substantially smaller, more efficient framework: UK Explanation of Vote at the UN Security Council",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-58e0d8bb60d8466ade18",
+        "f-58e0d8bb60d8466ade18-0",
+        "f-58e0d8bb60d8466ade18-1",
+        "f-58e0d8bb60d8466ade18-2",
+        "f-58e0d8bb60d8466ade18-3",
+        "f-58e0d8bb60d8466ade18-4",
+        "f-58e0d8bb60d8466ade18-5"
+      ],
+      "facts": [
+        {
+          "id": "f-58e0d8bb60d8466ade18",
+          "text": "The International Residual Mechanism for Criminal Tribunals must transition towards a substantially smaller, more efficient framework: UK Explanation of Vote at the UN Security Council",
+          "source_url": "https://www.gov.uk/government/speeches/the-international-residual-mechanism-for-criminal-tribunals-must-transition-towards-a-substantially-smaller-more-efficient-framework-uk-explanation-of"
+        },
+        {
+          "id": "f-58e0d8bb60d8466ade18-0",
+          "text": "UK Explanation of Vote delivered by Legal Adviser Colin McIntyre following the UN Security Council vote on the International Residual Mechanism for Criminal Tribunals.",
+          "source_url": "https://www.gov.uk/government/speeches/the-international-residual-mechanism-for-criminal-tribunals-must-transition-towards-a-substantially-smaller-more-efficient-framework-uk-explanation-of"
+        },
+        {
+          "id": "f-58e0d8bb60d8466ade18-1",
+          "text": "During the negotiation of this text, the United Kingdom has been consistent in our position that the International Residual Mechanism for Criminal Tribunals must transition towards being a substantially smaller and more efficient framework.",
+          "source_url": "https://www.gov.uk/government/speeches/the-international-residual-mechanism-for-criminal-tribunals-must-transition-towards-a-substantially-smaller-more-efficient-framework-uk-explanation-of"
+        },
+        {
+          "id": "f-58e0d8bb60d8466ade18-2",
+          "text": "We have supported proposals that would deliver significant budgetary savings, while safeguarding essential residual functions.",
+          "source_url": "https://www.gov.uk/government/speeches/the-international-residual-mechanism-for-criminal-tribunals-must-transition-towards-a-substantially-smaller-more-efficient-framework-uk-explanation-of"
+        },
+        {
+          "id": "f-58e0d8bb60d8466ade18-3",
+          "text": "The United Kingdom abstained on this text because, in our judgement, the text did not provide sufficient guarantees for the effective and independent discharge of residual functions, including on issues such as the continuing enforcement of sentences and the provision of assistance to national jurisdictions.",
+          "source_url": "https://www.gov.uk/government/speeches/the-international-residual-mechanism-for-criminal-tribunals-must-transition-towards-a-substantially-smaller-more-efficient-framework-uk-explanation-of"
+        },
+        {
+          "id": "f-58e0d8bb60d8466ade18-4",
+          "text": "Safeguarding these functions matters to ensuring accountability for serious international crimes.",
+          "source_url": "https://www.gov.uk/government/speeches/the-international-residual-mechanism-for-criminal-tribunals-must-transition-towards-a-substantially-smaller-more-efficient-framework-uk-explanation-of"
+        },
+        {
+          "id": "f-58e0d8bb60d8466ade18-5",
+          "text": "The UK stands ready to work with all Council members on a resolution that offers a sustainable way forward, and that safeguards the legacy and essential residual functions of the Mechanism.",
+          "source_url": "https://www.gov.uk/government/speeches/the-international-residual-mechanism-for-criminal-tribunals-must-transition-towards-a-substantially-smaller-more-efficient-framework-uk-explanation-of"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [
+    {
+      "id": "q-7fa8ac2c5c5c18656062",
+      "question": "Complete the headline you read: “____ of State welcomes decision by Executive Parties to accept £1.5 billion budget offer”",
+      "choices": [
+        "Certification",
+        "Secretary",
+        "Announcements"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Secretary of State welcomes decision by Executive Parties to accept £1.5 billion budget offer”.",
+      "story_id": "7fa8ac2c5c5c18656062",
+      "fact_id": "f-7fa8ac2c5c5c18656062"
+    },
+    {
+      "id": "q-c31e29cbaa004ebb909d",
+      "question": "Complete the headline you read: “A human resource specialist in China admits men are ____ in hiring decisions”",
+      "choices": [
+        "prioritized",
+        "Certification",
+        "Announcements"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “A human resource specialist in China admits men are prioritized in hiring decisions”.",
+      "story_id": "c31e29cbaa004ebb909d",
+      "fact_id": "f-c31e29cbaa004ebb909d"
+    },
+    {
+      "id": "q-e4d8872f9b18d748811e",
+      "question": "Complete the headline you read: “Space Out in the Large ____ Cloud”",
+      "choices": [
+        "Announcements",
+        "Magellanic",
+        "Certification"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Space Out in the Large Magellanic Cloud”.",
+      "story_id": "e4d8872f9b18d748811e",
+      "fact_id": "f-e4d8872f9b18d748811e"
+    },
+    {
+      "id": "q-5e03d860c3c7ae2ea696",
+      "question": "Complete the headline you read: “____ Officer: Announcements”",
+      "choices": [
+        "China",
+        "Cloud",
+        "Certification"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Certification Officer: Announcements”.",
+      "story_id": "5e03d860c3c7ae2ea696",
+      "fact_id": "f-5e03d860c3c7ae2ea696"
+    },
+    {
+      "id": "q-58e0d8bb60d8466ade18",
+      "question": "Complete the headline you read: “The ____ Residual Mechanism for Criminal Tribunals must transition towards a substantially smaller, more efficient framework: UK Explanation of Vote at the UN Security Council”",
+      "choices": [
+        "Certification",
+        "Announcements",
+        "International"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “The International Residual Mechanism for Criminal Tribunals must transition towards a substantially smaller, more efficient framework: UK Explanation of Vote at the UN Security Council”.",
+      "story_id": "58e0d8bb60d8466ade18",
+      "fact_id": "f-58e0d8bb60d8466ade18"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}

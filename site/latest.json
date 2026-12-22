@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-21-en-GB",
-  "edition_date": "2026-12-21",
-  "published_at": "2026-12-21T22:38:44.136784Z",
-  "last_successful_generation": "2026-12-21T22:38:35.541231Z",
-  "url": "editions/2026-12-21.json",
-  "sha256": "b5049a0a2c771fb9cf51d5f3edc9f4e5ffcaf894e6abbeddc37cd6166c036b7f",
+  "edition_id": "2026-12-22-en-GB",
+  "edition_date": "2026-12-22",
+  "published_at": "2026-12-22T20:52:25.586532Z",
+  "last_successful_generation": "2026-12-22T20:52:16.555542Z",
+  "url": "editions/2026-12-22.json",
+  "sha256": "bfa6a431a353910ffca88ae63e517ed17137bcb256e3dc376d6b09565528ff4d",
   "state": "success",
   "ai_provider": "none",
   "mode": "full"
