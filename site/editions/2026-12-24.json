@@ -1,0 +1,445 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-24-en-GB",
+  "edition_date": "2026-12-24",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-24T20:39:57.099087Z",
+  "mode": "full",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 6,
+  "stories": [
+    {
+      "id": "49f9956293a21e3a0919",
+      "category": "UK",
+      "title": "Latest weekly winter virus surveillance data",
+      "summary": "Report monitoring respiratory viruses for the 2026 to 2027 season. This weekly bulletin brings together the latest surveillance data, along with the latest public health advice for flu, COVID-19, respiratory syncytial virus ( RSV ) and other viruses. The flu, COVID-19 and RSV surveillance report and the national norovirus and rotavirus surveillance reports: 2026 to 2027 season are published weekly. For more detailed data on surveillance indicators for the 3 major respiratory viruses see below. Dr Alex Allen, Consultant Epidemiologist at the UK Health Security Agency: The latest UKHSA surveillance of winter viruses shows flu activity has continued to decrease in the past week and is now circulating at moderate levels. COVID-19 activity has also decreased and remains low. RSV remains very common as a cause of children’s ward admissions. As we head into the New Year, we cannot predict how flu will circulate or which strains will be most prevalent over the rest of the winter months.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+          "published_at": "2026-12-24T14:00:03Z",
+          "retrieved_at": "2026-12-24T20:39:57.099087Z",
+          "source_title": "Latest weekly winter virus surveillance data",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-49f9956293a21e3a0919",
+        "f-49f9956293a21e3a0919-0",
+        "f-49f9956293a21e3a0919-1",
+        "f-49f9956293a21e3a0919-2",
+        "f-49f9956293a21e3a0919-3",
+        "f-49f9956293a21e3a0919-4",
+        "f-49f9956293a21e3a0919-5",
+        "f-49f9956293a21e3a0919-6",
+        "f-49f9956293a21e3a0919-7"
+      ],
+      "facts": [
+        {
+          "id": "f-49f9956293a21e3a0919",
+          "text": "Latest weekly winter virus surveillance data",
+          "source_url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data"
+        },
+        {
+          "id": "f-49f9956293a21e3a0919-0",
+          "text": "Report monitoring respiratory viruses for the 2026 to 2027 season.",
+          "source_url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data"
+        },
+        {
+          "id": "f-49f9956293a21e3a0919-1",
+          "text": "This weekly bulletin brings together the latest surveillance data, along with the latest public health advice for flu, COVID-19, respiratory syncytial virus ( RSV ) and other viruses.",
+          "source_url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data"
+        },
+        {
+          "id": "f-49f9956293a21e3a0919-2",
+          "text": "The flu, COVID-19 and RSV surveillance report and the national norovirus and rotavirus surveillance reports: 2026 to 2027 season are published weekly.",
+          "source_url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data"
+        },
+        {
+          "id": "f-49f9956293a21e3a0919-3",
+          "text": "For more detailed data on surveillance indicators for the 3 major respiratory viruses see below.",
+          "source_url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data"
+        },
+        {
+          "id": "f-49f9956293a21e3a0919-4",
+          "text": "Dr Alex Allen, Consultant Epidemiologist at the UK Health Security Agency: The latest UKHSA surveillance of winter viruses shows flu activity has continued to decrease in the past week and is now circulating at moderate levels.",
+          "source_url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data"
+        },
+        {
+          "id": "f-49f9956293a21e3a0919-5",
+          "text": "COVID-19 activity has also decreased and remains low.",
+          "source_url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data"
+        },
+        {
+          "id": "f-49f9956293a21e3a0919-6",
+          "text": "RSV remains very common as a cause of children’s ward admissions.",
+          "source_url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data"
+        },
+        {
+          "id": "f-49f9956293a21e3a0919-7",
+          "text": "As we head into the New Year, we cannot predict how flu will circulate or which strains will be most prevalent over the rest of the winter months.",
+          "source_url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "40fccd76f60417d75882",
+      "category": "World",
+      "title": "Shared island, complex history: How Haiti and the Dominican Republic coexist",
+      "summary": "Haiti and the Dominican Republic (DR) may share an island, but these two countries have a very complicated relationship that intermittently comes to the fore. On October 1, for example, when the DR’s national soccer team hosted Haiti’s Grenadiers as part of the 2026–27 CONCACAF Nations League and Gold Cup qualifiers, tensions arose. The match, which was heavily discussed in the Dominican media, took place at the Félix Sánchez Olympic Stadium in Santo Domingo and attracted strong support from both the Haitian community living in the Dominican Republic, as well as members of the Haitian diaspora who travelled to the DR to attend. Haitian fans largely outnumbered Dominicans, as football — easily Haiti’s favourite sport — does not traditionally enjoy the same level of popularity in the DR.",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist",
+          "published_at": "2026-12-24T00:00:00Z",
+          "retrieved_at": "2026-12-24T20:39:57.099087Z",
+          "source_title": "Shared island, complex history: How Haiti and the Dominican Republic coexist",
+          "event_date": null,
+          "author": "Jude Pierre Louis",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-40fccd76f60417d75882",
+        "f-40fccd76f60417d75882-0",
+        "f-40fccd76f60417d75882-1",
+        "f-40fccd76f60417d75882-2",
+        "f-40fccd76f60417d75882-3"
+      ],
+      "facts": [
+        {
+          "id": "f-40fccd76f60417d75882",
+          "text": "Shared island, complex history: How Haiti and the Dominican Republic coexist",
+          "source_url": "https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist"
+        },
+        {
+          "id": "f-40fccd76f60417d75882-0",
+          "text": "Haiti and the Dominican Republic (DR) may share an island, but these two countries have a very complicated relationship that intermittently comes to the fore.",
+          "source_url": "https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist"
+        },
+        {
+          "id": "f-40fccd76f60417d75882-1",
+          "text": "On October 1, for example, when the DR’s national soccer team hosted Haiti’s Grenadiers as part of the 2026–27 CONCACAF Nations League and Gold Cup qualifiers, tensions arose.",
+          "source_url": "https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist"
+        },
+        {
+          "id": "f-40fccd76f60417d75882-2",
+          "text": "The match, which was heavily discussed in the Dominican media, took place at the Félix Sánchez Olympic Stadium in Santo Domingo and attracted strong support from both the Haitian community living in the Dominican Republic, as well as members of the Haitian diaspora who travelled to the DR to attend.",
+          "source_url": "https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist"
+        },
+        {
+          "id": "f-40fccd76f60417d75882-3",
+          "text": "Haitian fans largely outnumbered Dominicans, as football — easily Haiti’s favourite sport — does not traditionally enjoy the same level of popularity in the DR.",
+          "source_url": "https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "964fec8065f90933f554",
+      "category": "Science & Tech",
+      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "summary": "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star’s powerful winds and strong radiation can strip the planet’s atmosphere, blowing it away into space. Astronomers using NASA’s Hubble Space Telescope have found a planet whose atmosphere is not only being removed, but also is being funneled toward the star by the star’s magnetic field. This represents a never-before-seen example of magnetic siphoning, a type of phenomenon known as magnetic star-planet interaction. The finding, published Thursday in Nature Astronomy , illustrates the extreme environments that planets can be exposed to in their early lives. It also demonstrates the role that stellar magnetic fields can play in shaping the early evolution of some planetary systems.",
+      "why_it_matters": "Science news is a chance to ask what the evidence shows and what is still being studied.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
+          "published_at": "2026-12-24T10:00:00Z",
+          "retrieved_at": "2026-12-24T20:39:57.099087Z",
+          "source_title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+          "event_date": null,
+          "author": null,
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-964fec8065f90933f554",
+        "f-964fec8065f90933f554-0",
+        "f-964fec8065f90933f554-1",
+        "f-964fec8065f90933f554-2",
+        "f-964fec8065f90933f554-3",
+        "f-964fec8065f90933f554-4",
+        "f-964fec8065f90933f554-5"
+      ],
+      "facts": [
+        {
+          "id": "f-964fec8065f90933f554",
+          "text": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+          "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere"
+        },
+        {
+          "id": "f-964fec8065f90933f554-0",
+          "text": "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits.",
+          "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere"
+        },
+        {
+          "id": "f-964fec8065f90933f554-1",
+          "text": "The active star’s powerful winds and strong radiation can strip the planet’s atmosphere, blowing it away into space.",
+          "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere"
+        },
+        {
+          "id": "f-964fec8065f90933f554-2",
+          "text": "Astronomers using NASA’s Hubble Space Telescope have found a planet whose atmosphere is not only being removed, but also is being funneled toward the star by the star’s magnetic field.",
+          "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere"
+        },
+        {
+          "id": "f-964fec8065f90933f554-3",
+          "text": "This represents a never-before-seen example of magnetic siphoning, a type of phenomenon known as magnetic star-planet interaction.",
+          "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere"
+        },
+        {
+          "id": "f-964fec8065f90933f554-4",
+          "text": "The finding, published Thursday in Nature Astronomy , illustrates the extreme environments that planets can be exposed to in their early lives.",
+          "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere"
+        },
+        {
+          "id": "f-964fec8065f90933f554-5",
+          "text": "It also demonstrates the role that stellar magnetic fields can play in shaping the early evolution of some planetary systems.",
+          "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "b9b3ff398dca8e4c3a1c",
+      "category": "Environment",
+      "title": "Environment Agency investigations net £1.3 million for river work",
+      "summary": "Severn Trent Water to contribute to river restoration projects in West Midlands after 2 sewage discharge incidents caused environmental damage to watercourses. Severn Trent Water Limited is to contribute £1.3 million to countryside charities in the West Midlands following investigations into two sewage pollution incidents. The money was put forward as part of two Enforcement Undertakings, a legal mechanism that is available to the government as a sanction for dealing with some environmental offences. Gloucestershire Wildlife Trust will receive over £600,000, Severn Rivers Trust £327,000 and Trent Rivers Trust £373,000. Severn Trent Water Limited will also cover the costs of the case and carry out actions to stop offending, prevent a recurrence and restore the harm that was caused. This government has been clear that polluting water companies and bosses will face the consequences of their actions.",
+      "why_it_matters": "Environmental news can help us learn about the world we share.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/environment-agency-investigations-net-13-million-for-river-work",
+          "published_at": "2026-12-24T09:59:35Z",
+          "retrieved_at": "2026-12-24T20:39:57.099087Z",
+          "source_title": "Environment Agency investigations net £1.3 million for river work",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-b9b3ff398dca8e4c3a1c",
+        "f-b9b3ff398dca8e4c3a1c-0",
+        "f-b9b3ff398dca8e4c3a1c-1",
+        "f-b9b3ff398dca8e4c3a1c-2",
+        "f-b9b3ff398dca8e4c3a1c-3",
+        "f-b9b3ff398dca8e4c3a1c-4",
+        "f-b9b3ff398dca8e4c3a1c-5"
+      ],
+      "facts": [
+        {
+          "id": "f-b9b3ff398dca8e4c3a1c",
+          "text": "Environment Agency investigations net £1.3 million for river work",
+          "source_url": "https://www.gov.uk/government/news/environment-agency-investigations-net-13-million-for-river-work"
+        },
+        {
+          "id": "f-b9b3ff398dca8e4c3a1c-0",
+          "text": "Severn Trent Water to contribute to river restoration projects in West Midlands after 2 sewage discharge incidents caused environmental damage to watercourses.",
+          "source_url": "https://www.gov.uk/government/news/environment-agency-investigations-net-13-million-for-river-work"
+        },
+        {
+          "id": "f-b9b3ff398dca8e4c3a1c-1",
+          "text": "Severn Trent Water Limited is to contribute £1.3 million to countryside charities in the West Midlands following investigations into two sewage pollution incidents.",
+          "source_url": "https://www.gov.uk/government/news/environment-agency-investigations-net-13-million-for-river-work"
+        },
+        {
+          "id": "f-b9b3ff398dca8e4c3a1c-2",
+          "text": "The money was put forward as part of two Enforcement Undertakings, a legal mechanism that is available to the government as a sanction for dealing with some environmental offences.",
+          "source_url": "https://www.gov.uk/government/news/environment-agency-investigations-net-13-million-for-river-work"
+        },
+        {
+          "id": "f-b9b3ff398dca8e4c3a1c-3",
+          "text": "Gloucestershire Wildlife Trust will receive over £600,000, Severn Rivers Trust £327,000 and Trent Rivers Trust £373,000.",
+          "source_url": "https://www.gov.uk/government/news/environment-agency-investigations-net-13-million-for-river-work"
+        },
+        {
+          "id": "f-b9b3ff398dca8e4c3a1c-4",
+          "text": "Severn Trent Water Limited will also cover the costs of the case and carry out actions to stop offending, prevent a recurrence and restore the harm that was caused.",
+          "source_url": "https://www.gov.uk/government/news/environment-agency-investigations-net-13-million-for-river-work"
+        },
+        {
+          "id": "f-b9b3ff398dca8e4c3a1c-5",
+          "text": "This government has been clear that polluting water companies and bosses will face the consequences of their actions.",
+          "source_url": "https://www.gov.uk/government/news/environment-agency-investigations-net-13-million-for-river-work"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "6f451490871adadff383",
+      "category": "Money & Business",
+      "title": "Christmas comes early for British food producers as government announces new export push to win back Europe",
+      "summary": "Government to launch new exports package to help British food and drink businesses sell to Europe under new trade deal Festive favourites such as cheese, salmon, and sausages are set for an early Christmas boost in a new government exports support package set out today (24 December). The announcement follows the signing of the UK-EU deal and the Prime Minister’s unveiling of his Hope for Britain plan, with the new exports package helping to champion British food and farming and drive economic growth. From British sparkling wine and festive cheeses to Scottish langoustines, a Christmas favourite in France, the new exports package will help British producers break into new markets, boost exports and seize opportunities created by the UK’s SPS agreement with the EU. Food exports to the EU have fallen by £4.7 billion in real terms since 2018, and many businesses have stopped exporting goods to the EU altogether.",
+      "why_it_matters": "Understanding money and business can help us make sense of everyday decisions.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/christmas-comes-early-for-british-food-producers-as-government-announces-new-export-push-to-win-back-europe",
+          "published_at": "2026-12-24T00:01:01Z",
+          "retrieved_at": "2026-12-24T20:39:57.099087Z",
+          "source_title": "Christmas comes early for British food producers as government announces new export push to win back Europe",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-6f451490871adadff383",
+        "f-6f451490871adadff383-0",
+        "f-6f451490871adadff383-1",
+        "f-6f451490871adadff383-2",
+        "f-6f451490871adadff383-3"
+      ],
+      "facts": [
+        {
+          "id": "f-6f451490871adadff383",
+          "text": "Christmas comes early for British food producers as government announces new export push to win back Europe",
+          "source_url": "https://www.gov.uk/government/news/christmas-comes-early-for-british-food-producers-as-government-announces-new-export-push-to-win-back-europe"
+        },
+        {
+          "id": "f-6f451490871adadff383-0",
+          "text": "Government to launch new exports package to help British food and drink businesses sell to Europe under new trade deal Festive favourites such as cheese, salmon, and sausages are set for an early Christmas boost in a new government exports support package set out today (24 December).",
+          "source_url": "https://www.gov.uk/government/news/christmas-comes-early-for-british-food-producers-as-government-announces-new-export-push-to-win-back-europe"
+        },
+        {
+          "id": "f-6f451490871adadff383-1",
+          "text": "The announcement follows the signing of the UK-EU deal and the Prime Minister’s unveiling of his Hope for Britain plan, with the new exports package helping to champion British food and farming and drive economic growth.",
+          "source_url": "https://www.gov.uk/government/news/christmas-comes-early-for-british-food-producers-as-government-announces-new-export-push-to-win-back-europe"
+        },
+        {
+          "id": "f-6f451490871adadff383-2",
+          "text": "From British sparkling wine and festive cheeses to Scottish langoustines, a Christmas favourite in France, the new exports package will help British producers break into new markets, boost exports and seize opportunities created by the UK’s SPS agreement with the EU.",
+          "source_url": "https://www.gov.uk/government/news/christmas-comes-early-for-british-food-producers-as-government-announces-new-export-push-to-win-back-europe"
+        },
+        {
+          "id": "f-6f451490871adadff383-3",
+          "text": "Food exports to the EU have fallen by £4.7 billion in real terms since 2018, and many businesses have stopped exporting goods to the EU altogether.",
+          "source_url": "https://www.gov.uk/government/news/christmas-comes-early-for-british-food-producers-as-government-announces-new-export-push-to-win-back-europe"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [
+    {
+      "id": "q-49f9956293a21e3a0919",
+      "question": "Complete the headline you read: “Latest weekly winter virus ____ data”",
+      "choices": [
+        "surveillance",
+        "Atmosphere",
+        "Agency"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “Latest weekly winter virus surveillance data”.",
+      "story_id": "49f9956293a21e3a0919",
+      "fact_id": "f-49f9956293a21e3a0919"
+    },
+    {
+      "id": "q-40fccd76f60417d75882",
+      "question": "Complete the headline you read: “Shared island, complex history: How Haiti and the ____ Republic coexist”",
+      "choices": [
+        "Agency",
+        "Dominican",
+        "Atmosphere"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Shared island, complex history: How Haiti and the Dominican Republic coexist”.",
+      "story_id": "40fccd76f60417d75882",
+      "fact_id": "f-40fccd76f60417d75882"
+    },
+    {
+      "id": "q-964fec8065f90933f554",
+      "question": "Complete the headline you read: “NASA’s Hubble Telescope Spots Host Star Stripping Planet’s ____”",
+      "choices": [
+        "British",
+        "Atmosphere",
+        "Agency"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere”.",
+      "story_id": "964fec8065f90933f554",
+      "fact_id": "f-964fec8065f90933f554"
+    },
+    {
+      "id": "q-b9b3ff398dca8e4c3a1c",
+      "question": "Complete the headline you read: “Environment Agency ____ net £1.3 million for river work”",
+      "choices": [
+        "investigations",
+        "British",
+        "Atmosphere"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “Environment Agency investigations net £1.3 million for river work”.",
+      "story_id": "b9b3ff398dca8e4c3a1c",
+      "fact_id": "f-b9b3ff398dca8e4c3a1c"
+    },
+    {
+      "id": "q-6f451490871adadff383",
+      "question": "Complete the headline you read: “Christmas comes early for British food producers as ____ announces new export push to win back Europe”",
+      "choices": [
+        "Agency",
+        "Atmosphere",
+        "government"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Christmas comes early for British food producers as government announces new export push to win back Europe”.",
+      "story_id": "6f451490871adadff383",
+      "fact_id": "f-6f451490871adadff383"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
