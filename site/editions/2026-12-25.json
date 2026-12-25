@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-25-en-GB",
+  "edition_date": "2026-12-25",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-25T20:34:44.072353Z",
+  "mode": "compact",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 2,
+  "stories": [
+    {
+      "id": "654dc1c6039918a11532",
+      "category": "UK",
+      "title": "UK statement in support of Finland",
+      "summary": "UK statement in support of Finland following the violation of its airspace on 23 December The UK stands firmly in solidarity with Finland following the violation of its airspace on 23 December, which Finnish authorities have assessed was highly likely to have involved a Russian missile. We commend the swift and decisive response of the Finnish Air Force in protecting Finland, its people and our collective security. The sovereignty and territorial integrity of all NATO Allies must be respected. Airspace violations are dangerous and unacceptable. They risk miscalculation and endanger lives. We remain in close contact with Finnish authorities as they further investigate the incident, and we will continue working with Allies to safeguard Allied airspace. Russia’s war of aggression against Ukraine continues to threaten European security. The UK remains fully committed to NATO’s collective defence, and to working with our partners to support Ukraine and achieve a just and lasting peace.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/statement-in-support-of-finland",
+          "published_at": "2026-12-25T16:41:00Z",
+          "retrieved_at": "2026-12-25T20:34:44.072353Z",
+          "source_title": "UK statement in support of Finland",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-654dc1c6039918a11532",
+        "f-654dc1c6039918a11532-0",
+        "f-654dc1c6039918a11532-1",
+        "f-654dc1c6039918a11532-2",
+        "f-654dc1c6039918a11532-3",
+        "f-654dc1c6039918a11532-4",
+        "f-654dc1c6039918a11532-5",
+        "f-654dc1c6039918a11532-6",
+        "f-654dc1c6039918a11532-7"
+      ],
+      "facts": [
+        {
+          "id": "f-654dc1c6039918a11532",
+          "text": "UK statement in support of Finland",
+          "source_url": "https://www.gov.uk/government/news/statement-in-support-of-finland"
+        },
+        {
+          "id": "f-654dc1c6039918a11532-0",
+          "text": "UK statement in support of Finland following the violation of its airspace on 23 December The UK stands firmly in solidarity with Finland following the violation of its airspace on 23 December, which Finnish authorities have assessed was highly likely to have involved a Russian missile.",
+          "source_url": "https://www.gov.uk/government/news/statement-in-support-of-finland"
+        },
+        {
+          "id": "f-654dc1c6039918a11532-1",
+          "text": "We commend the swift and decisive response of the Finnish Air Force in protecting Finland, its people and our collective security.",
+          "source_url": "https://www.gov.uk/government/news/statement-in-support-of-finland"
+        },
+        {
+          "id": "f-654dc1c6039918a11532-2",
+          "text": "The sovereignty and territorial integrity of all NATO Allies must be respected.",
+          "source_url": "https://www.gov.uk/government/news/statement-in-support-of-finland"
+        },
+        {
+          "id": "f-654dc1c6039918a11532-3",
+          "text": "Airspace violations are dangerous and unacceptable.",
+          "source_url": "https://www.gov.uk/government/news/statement-in-support-of-finland"
+        },
+        {
+          "id": "f-654dc1c6039918a11532-4",
+          "text": "They risk miscalculation and endanger lives.",
+          "source_url": "https://www.gov.uk/government/news/statement-in-support-of-finland"
+        },
+        {
+          "id": "f-654dc1c6039918a11532-5",
+          "text": "We remain in close contact with Finnish authorities as they further investigate the incident, and we will continue working with Allies to safeguard Allied airspace.",
+          "source_url": "https://www.gov.uk/government/news/statement-in-support-of-finland"
+        },
+        {
+          "id": "f-654dc1c6039918a11532-6",
+          "text": "Russia’s war of aggression against Ukraine continues to threaten European security.",
+          "source_url": "https://www.gov.uk/government/news/statement-in-support-of-finland"
+        },
+        {
+          "id": "f-654dc1c6039918a11532-7",
+          "text": "The UK remains fully committed to NATO’s collective defence, and to working with our partners to support Ukraine and achieve a just and lasting peace.",
+          "source_url": "https://www.gov.uk/government/news/statement-in-support-of-finland"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    }
+  ],
+  "on_this_day": {
+    "month_day": "12-25",
+    "year": 2021,
+    "title": "The James Webb Space Telescope launches",
+    "summary": "The James Webb Space Telescope launched on 25 December 2021 aboard an Ariane 5 rocket from French Guiana. It is an international mission led by NASA with the European and Canadian space agencies. The telescope had to unfold and complete checks before beginning scientific observations. Launch day was therefore the start of a new stage, rather than the moment when all its discoveries became available.",
+    "sources": [
+      {
+        "publisher": "Wikipedia (references linked in article)",
+        "url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
+      }
+    ],
+    "verified_on": "2026-11-16"
+  },
+  "quiz": [],
+  "sample": false,
+  "sample_label": null
+}
