@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-26-en-GB",
+  "edition_date": "2026-12-26",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-26T19:25:43.129747Z",
+  "mode": "compact",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 4,
+  "stories": [
+    {
+      "id": "1164a171ba80b8144f8a",
+      "category": "World",
+      "title": "Q&A: Meet Onyekachi Ogbu, Igbo language activist",
+      "summary": "Photo of Onyekachi Ogbu. Used with permission. This interview is part of the African Languages Digital Activism series by Rising Voices, highlighting the personal journeys of activists working to preserve, promote, and revitalise African languages. Through their stories, the series explores the role of digital platforms, community initiatives, and local knowledge in strengthening the presence of African languages both online and offline. In this edition, Umasoye speaks with Onyekachi Ogbu, an Igbo language advocate and digital entrepreneur from southeastern Nigeria. Through his work with OnyiÌgbò , a digital platform dedicated to Igbo language education, advocacy and development, he is helping more people learn, write and engage with the language. From online language classes and dialect-focused content to projects involving artificial intelligence and natural language processing, Onyekachi shares his journey into language activism, the diversity of Igbo, and the technological barriers that continue to limit its use in digital spaces.",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist",
+          "published_at": "2026-12-26T08:23:49Z",
+          "retrieved_at": "2026-12-26T19:25:43.129747Z",
+          "source_title": "Q&A: Meet Onyekachi Ogbu, Igbo language activist",
+          "event_date": null,
+          "author": "Franca Umasoye Igwe",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-1164a171ba80b8144f8a",
+        "f-1164a171ba80b8144f8a-0",
+        "f-1164a171ba80b8144f8a-1",
+        "f-1164a171ba80b8144f8a-2",
+        "f-1164a171ba80b8144f8a-3",
+        "f-1164a171ba80b8144f8a-4",
+        "f-1164a171ba80b8144f8a-5",
+        "f-1164a171ba80b8144f8a-6"
+      ],
+      "facts": [
+        {
+          "id": "f-1164a171ba80b8144f8a",
+          "text": "Q&A: Meet Onyekachi Ogbu, Igbo language activist",
+          "source_url": "https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist"
+        },
+        {
+          "id": "f-1164a171ba80b8144f8a-0",
+          "text": "Photo of Onyekachi Ogbu.",
+          "source_url": "https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist"
+        },
+        {
+          "id": "f-1164a171ba80b8144f8a-1",
+          "text": "Used with permission.",
+          "source_url": "https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist"
+        },
+        {
+          "id": "f-1164a171ba80b8144f8a-2",
+          "text": "This interview is part of the African Languages Digital Activism series by Rising Voices, highlighting the personal journeys of activists working to preserve, promote, and revitalise African languages.",
+          "source_url": "https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist"
+        },
+        {
+          "id": "f-1164a171ba80b8144f8a-3",
+          "text": "Through their stories, the series explores the role of digital platforms, community initiatives, and local knowledge in strengthening the presence of African languages both online and offline.",
+          "source_url": "https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist"
+        },
+        {
+          "id": "f-1164a171ba80b8144f8a-4",
+          "text": "In this edition, Umasoye speaks with Onyekachi Ogbu, an Igbo language advocate and digital entrepreneur from southeastern Nigeria.",
+          "source_url": "https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist"
+        },
+        {
+          "id": "f-1164a171ba80b8144f8a-5",
+          "text": "Through his work with OnyiÌgbò , a digital platform dedicated to Igbo language education, advocacy and development, he is helping more people learn, write and engage with the language.",
+          "source_url": "https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist"
+        },
+        {
+          "id": "f-1164a171ba80b8144f8a-6",
+          "text": "From online language classes and dialect-focused content to projects involving artificial intelligence and natural language processing, Onyekachi shares his journey into language activism, the diversity of Igbo, and the technological barriers that continue to limit its use in digital spaces.",
+          "source_url": "https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "09ab1c20c1a1b5be9570",
+      "category": "UK",
+      "title": "Millions of people set to benefit from new National River Walks",
+      "summary": "Improved river walking routes in London, Yorkshire, the West Midlands and the North East thanks to £4.4 million government funding More people will enjoy their local rivers and green spaces with four new National River Walks set to be created up and down the country next year. The £4.4 million funding announced today (Saturday 26 December) will improve access to four stretches of rivers in the North East, Yorkshire, the West Midlands and London – and comes as millions of walkers set out on their traditional Boxing Day stroll. There will be new sections and improvements to make river walks safer, more accessible and enjoyable with better signage, smoother paths and fewer obstacles, including resurfacing paths and removing physical barriers. Environment Secretary Dame Angela Eagle said: Getting out into nature for a walk is a highlight of the festive period for many, and I’m determined everyone should have access to safe, well-signposted walking routes close to where they live.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Countryside_View_-_geograph.org.uk_-_55826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Donald Bain",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_View_-_geograph.org.uk_-_55826.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks",
+          "published_at": "2026-12-26T00:01:04Z",
+          "retrieved_at": "2026-12-26T19:25:43.129747Z",
+          "source_title": "Millions of people set to benefit from new National River Walks",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-09ab1c20c1a1b5be9570",
+        "f-09ab1c20c1a1b5be9570-0",
+        "f-09ab1c20c1a1b5be9570-1",
+        "f-09ab1c20c1a1b5be9570-2",
+        "f-09ab1c20c1a1b5be9570-3"
+      ],
+      "facts": [
+        {
+          "id": "f-09ab1c20c1a1b5be9570",
+          "text": "Millions of people set to benefit from new National River Walks",
+          "source_url": "https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks"
+        },
+        {
+          "id": "f-09ab1c20c1a1b5be9570-0",
+          "text": "Improved river walking routes in London, Yorkshire, the West Midlands and the North East thanks to £4.4 million government funding More people will enjoy their local rivers and green spaces with four new National River Walks set to be created up and down the country next year.",
+          "source_url": "https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks"
+        },
+        {
+          "id": "f-09ab1c20c1a1b5be9570-1",
+          "text": "The £4.4 million funding announced today (Saturday 26 December) will improve access to four stretches of rivers in the North East, Yorkshire, the West Midlands and London – and comes as millions of walkers set out on their traditional Boxing Day stroll.",
+          "source_url": "https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks"
+        },
+        {
+          "id": "f-09ab1c20c1a1b5be9570-2",
+          "text": "There will be new sections and improvements to make river walks safer, more accessible and enjoyable with better signage, smoother paths and fewer obstacles, including resurfacing paths and removing physical barriers.",
+          "source_url": "https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks"
+        },
+        {
+          "id": "f-09ab1c20c1a1b5be9570-3",
+          "text": "Environment Secretary Dame Angela Eagle said: Getting out into nature for a walk is a highlight of the festive period for many, and I’m determined everyone should have access to safe, well-signposted walking routes close to where they live.",
+          "source_url": "https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "334739f7cbe10198b7df",
+      "category": "Sport",
+      "title": "Unlicensed gambling firms to be kicked out of sport in time for the 2027/28 football season",
+      "summary": "Gambling firms without a British licence to be banned from sponsorship deals from August 2027 Unlicensed gambling companies will be barred from sponsoring Premier League clubs as part of a Government ban across all sectors that will kick in before the next football season. In February, Ministers set out plans to close the loophole that currently allows firms without a British licence issued by the Gambling Commission to use high-profile teams and athletes to gain legitimacy and promote unsafe gambling sites. These companies do not adhere to laws and guidelines in place to protect consumers, leaving punters at greater risk of gambling harms, scams and crime such as fraud and identity theft. They also pose unfair competition to properly licensed firms. The Government is moving forward with the ban following a consultation that showed overwhelming support for the proposal.",
+      "why_it_matters": "Sport offers opportunities to learn about teamwork, practice and fair play.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season",
+          "published_at": "2026-12-26T00:01:04Z",
+          "retrieved_at": "2026-12-26T19:25:43.129747Z",
+          "source_title": "Unlicensed gambling firms to be kicked out of sport in time for the 2027/28 football season",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-334739f7cbe10198b7df",
+        "f-334739f7cbe10198b7df-0",
+        "f-334739f7cbe10198b7df-1",
+        "f-334739f7cbe10198b7df-2",
+        "f-334739f7cbe10198b7df-3",
+        "f-334739f7cbe10198b7df-4"
+      ],
+      "facts": [
+        {
+          "id": "f-334739f7cbe10198b7df",
+          "text": "Unlicensed gambling firms to be kicked out of sport in time for the 2027/28 football season",
+          "source_url": "https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season"
+        },
+        {
+          "id": "f-334739f7cbe10198b7df-0",
+          "text": "Gambling firms without a British licence to be banned from sponsorship deals from August 2027 Unlicensed gambling companies will be barred from sponsoring Premier League clubs as part of a Government ban across all sectors that will kick in before the next football season.",
+          "source_url": "https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season"
+        },
+        {
+          "id": "f-334739f7cbe10198b7df-1",
+          "text": "In February, Ministers set out plans to close the loophole that currently allows firms without a British licence issued by the Gambling Commission to use high-profile teams and athletes to gain legitimacy and promote unsafe gambling sites.",
+          "source_url": "https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season"
+        },
+        {
+          "id": "f-334739f7cbe10198b7df-2",
+          "text": "These companies do not adhere to laws and guidelines in place to protect consumers, leaving punters at greater risk of gambling harms, scams and crime such as fraud and identity theft.",
+          "source_url": "https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season"
+        },
+        {
+          "id": "f-334739f7cbe10198b7df-3",
+          "text": "They also pose unfair competition to properly licensed firms.",
+          "source_url": "https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season"
+        },
+        {
+          "id": "f-334739f7cbe10198b7df-4",
+          "text": "The Government is moving forward with the ban following a consultation that showed overwhelming support for the proposal.",
+          "source_url": "https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [
+    {
+      "id": "q-1164a171ba80b8144f8a",
+      "question": "Complete the headline you read: “Q&A: Meet ____ Ogbu, Igbo language activist”",
+      "choices": [
+        "National",
+        "Onyekachi",
+        "Millions"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Q&A: Meet Onyekachi Ogbu, Igbo language activist”.",
+      "story_id": "1164a171ba80b8144f8a",
+      "fact_id": "f-1164a171ba80b8144f8a"
+    },
+    {
+      "id": "q-09ab1c20c1a1b5be9570",
+      "question": "Complete the headline you read: “____ of people set to benefit from new National River Walks”",
+      "choices": [
+        "Onyekachi",
+        "Millions",
+        "Unlicensed"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Millions of people set to benefit from new National River Walks”.",
+      "story_id": "09ab1c20c1a1b5be9570",
+      "fact_id": "f-09ab1c20c1a1b5be9570"
+    },
+    {
+      "id": "q-334739f7cbe10198b7df",
+      "question": "Complete the headline you read: “____ gambling firms to be kicked out of sport in time for the 2027/28 football season”",
+      "choices": [
+        "National",
+        "Unlicensed",
+        "Millions"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “Unlicensed gambling firms to be kicked out of sport in time for the 2027/28 football season”.",
+      "story_id": "334739f7cbe10198b7df",
+      "fact_id": "f-334739f7cbe10198b7df"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
