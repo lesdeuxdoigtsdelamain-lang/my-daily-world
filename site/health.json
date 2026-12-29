@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "state": "unavailable",
-  "checked_at": "2026-12-29T00:51:28.757994+00:00",
-  "last_successful_publication": "2026-12-26T19:25:49.054226+00:00",
-  "detail": "No publishable current evidence",
+  "state": "success",
+  "checked_at": "2026-12-29T21:50:45.116308+00:00",
+  "last_successful_publication": "2026-12-29T21:50:45.116308+00:00",
+  "detail": "Unverified AI wording rejected; compact fallback",
   "feeds": {
     "globalvoices": {
       "state": "ok",
-      "eligible": 0
+      "eligible": 2
     },
     "nasa": {
       "state": "ok",
-      "eligible": 5
+      "eligible": 7
     },
     "govuk": {
       "state": "ok",
-      "eligible": 1
+      "eligible": 9
     },
     "nsf": {
       "state": "ok",
@@ -51,8 +51,23 @@
     }
   },
   "ai_usage": {
-    "requests": 0,
-    "reported": [],
-    "neuron_estimate": null
+    "requests": 2,
+    "reported": [
+      {
+        "prompt_tokens": 2197,
+        "completion_tokens": 5,
+        "total_tokens": 2202,
+        "neurons": 59.61289596557617
+      },
+      {
+        "prompt_tokens": 1344,
+        "completion_tokens": 5,
+        "total_tokens": 1349,
+        "neurons": 36.86537170410156
+      }
+    ],
+    "neuron_estimate": null,
+    "maximum_requests": 2,
+    "maximum_output_tokens_per_call": 1400
   }
 }
