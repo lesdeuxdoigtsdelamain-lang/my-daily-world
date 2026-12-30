@@ -1,0 +1,497 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-30-en-GB",
+  "edition_date": "2026-12-30",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-30T21:25:28.762542Z",
+  "mode": "full",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 6,
+  "stories": [
+    {
+      "id": "3589ac8b3e8e71216d68",
+      "category": "World",
+      "title": "A community fighting over lithium mining in Portugal is using social media to gain new allies",
+      "summary": "Poster from the campaign against mining in the Covas do Barroso region. Image courtesy of Manifestação Barroso . This post is part of Global Voices’ December 2026 Spotlight series, “ Digital communities .” In this Spotlight, Global Voices, in partnership with Ranking Digital Rights , will explore the multiverse of digital communities — starting with our own. You can support this coverage by donating here . The people in Covas do Barroso , a small community with fewer than 200 inhabitants in northern Portugal, 134 kilometers from Oporto, first learned of a potential lithium mining project in their region from a fellow Portuguese living in England, where the news had already spread. In early 2018, they decided to push back against the project and created the association Unidos em Defesa de Covas do Barroso (United in Defense of Covas do Barroso). Their mission was to preserve the environment and their way of life, which had been passed down through generations.",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies",
+          "published_at": "2026-12-30T20:13:00Z",
+          "retrieved_at": "2026-12-30T21:25:28.762542Z",
+          "source_title": "A community fighting over lithium mining in Portugal is using social media to gain new allies",
+          "event_date": null,
+          "author": "Fernanda Canofre",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-3589ac8b3e8e71216d68",
+        "f-3589ac8b3e8e71216d68-0",
+        "f-3589ac8b3e8e71216d68-1",
+        "f-3589ac8b3e8e71216d68-2",
+        "f-3589ac8b3e8e71216d68-3",
+        "f-3589ac8b3e8e71216d68-4",
+        "f-3589ac8b3e8e71216d68-5",
+        "f-3589ac8b3e8e71216d68-6"
+      ],
+      "facts": [
+        {
+          "id": "f-3589ac8b3e8e71216d68",
+          "text": "A community fighting over lithium mining in Portugal is using social media to gain new allies",
+          "source_url": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies"
+        },
+        {
+          "id": "f-3589ac8b3e8e71216d68-0",
+          "text": "Poster from the campaign against mining in the Covas do Barroso region.",
+          "source_url": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies"
+        },
+        {
+          "id": "f-3589ac8b3e8e71216d68-1",
+          "text": "Image courtesy of Manifestação Barroso .",
+          "source_url": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies"
+        },
+        {
+          "id": "f-3589ac8b3e8e71216d68-2",
+          "text": "This post is part of Global Voices’ December 2026 Spotlight series, “ Digital communities .” In this Spotlight, Global Voices, in partnership with Ranking Digital Rights , will explore the multiverse of digital communities — starting with our own.",
+          "source_url": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies"
+        },
+        {
+          "id": "f-3589ac8b3e8e71216d68-3",
+          "text": "You can support this coverage by donating here .",
+          "source_url": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies"
+        },
+        {
+          "id": "f-3589ac8b3e8e71216d68-4",
+          "text": "The people in Covas do Barroso , a small community with fewer than 200 inhabitants in northern Portugal, 134 kilometers from Oporto, first learned of a potential lithium mining project in their region from a fellow Portuguese living in England, where the news had already spread.",
+          "source_url": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies"
+        },
+        {
+          "id": "f-3589ac8b3e8e71216d68-5",
+          "text": "In early 2018, they decided to push back against the project and created the association Unidos em Defesa de Covas do Barroso (United in Defense of Covas do Barroso).",
+          "source_url": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies"
+        },
+        {
+          "id": "f-3589ac8b3e8e71216d68-6",
+          "text": "Their mission was to preserve the environment and their way of life, which had been passed down through generations.",
+          "source_url": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "f07d0fa31990a7e0341a",
+      "category": "UK",
+      "title": "\"Standing up for Wales\": Welsh Secretary Stephen Kinnock looks ahead to 2027",
+      "summary": "Looking ahead to 2027, the Welsh Secretary Stephen Kinnock has welcomed the launch of the UK Government’s 'Hope for Britain' plan Secretary of State for Wales Stephen Kinnock. Looking ahead to 2027, the Welsh Secretary Stephen Kinnock has welcomed the launch of the UK Government’s ‘Hope for Britain’ plan - one that Prime Minister Andy Burnham has promised will bring an end to the drift of recent times by reindustrialising our economy and putting power back into the hands of people. The work to transform Wales has already begun. A major deal with the EU has been secured, cutting red tape and the costs of exporting to the Europe for Welsh farmers and food producers. Young people in Wales are getting the help they need to get that all-important first job with the UK Government’s Jobs Guarantee, which will deliver an estimated 3,500 paid work placements between 2026 and 2029.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/standing-up-for-wales-welsh-secretary-stephen-kinnock-looks-ahead-to-2027",
+          "published_at": "2026-12-30T15:38:29Z",
+          "retrieved_at": "2026-12-30T21:25:28.762542Z",
+          "source_title": "\"Standing up for Wales\": Welsh Secretary Stephen Kinnock looks ahead to 2027",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-f07d0fa31990a7e0341a",
+        "f-f07d0fa31990a7e0341a-0",
+        "f-f07d0fa31990a7e0341a-1",
+        "f-f07d0fa31990a7e0341a-2",
+        "f-f07d0fa31990a7e0341a-3",
+        "f-f07d0fa31990a7e0341a-4"
+      ],
+      "facts": [
+        {
+          "id": "f-f07d0fa31990a7e0341a",
+          "text": "\"Standing up for Wales\": Welsh Secretary Stephen Kinnock looks ahead to 2027",
+          "source_url": "https://www.gov.uk/government/news/standing-up-for-wales-welsh-secretary-stephen-kinnock-looks-ahead-to-2027"
+        },
+        {
+          "id": "f-f07d0fa31990a7e0341a-0",
+          "text": "Looking ahead to 2027, the Welsh Secretary Stephen Kinnock has welcomed the launch of the UK Government’s 'Hope for Britain' plan Secretary of State for Wales Stephen Kinnock.",
+          "source_url": "https://www.gov.uk/government/news/standing-up-for-wales-welsh-secretary-stephen-kinnock-looks-ahead-to-2027"
+        },
+        {
+          "id": "f-f07d0fa31990a7e0341a-1",
+          "text": "Looking ahead to 2027, the Welsh Secretary Stephen Kinnock has welcomed the launch of the UK Government’s ‘Hope for Britain’ plan - one that Prime Minister Andy Burnham has promised will bring an end to the drift of recent times by reindustrialising our economy and putting power back into the hands of people.",
+          "source_url": "https://www.gov.uk/government/news/standing-up-for-wales-welsh-secretary-stephen-kinnock-looks-ahead-to-2027"
+        },
+        {
+          "id": "f-f07d0fa31990a7e0341a-2",
+          "text": "The work to transform Wales has already begun.",
+          "source_url": "https://www.gov.uk/government/news/standing-up-for-wales-welsh-secretary-stephen-kinnock-looks-ahead-to-2027"
+        },
+        {
+          "id": "f-f07d0fa31990a7e0341a-3",
+          "text": "A major deal with the EU has been secured, cutting red tape and the costs of exporting to the Europe for Welsh farmers and food producers.",
+          "source_url": "https://www.gov.uk/government/news/standing-up-for-wales-welsh-secretary-stephen-kinnock-looks-ahead-to-2027"
+        },
+        {
+          "id": "f-f07d0fa31990a7e0341a-4",
+          "text": "Young people in Wales are getting the help they need to get that all-important first job with the UK Government’s Jobs Guarantee, which will deliver an estimated 3,500 paid work placements between 2026 and 2029.",
+          "source_url": "https://www.gov.uk/government/news/standing-up-for-wales-welsh-secretary-stephen-kinnock-looks-ahead-to-2027"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "7a611ed43430ee38eddc",
+      "category": "Science & Tech",
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "summary": "In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. In recognition of outstanding leadership, innovation, and collaboration that advanced NESC capabilities, strengthened mission support, and accelerated critical technical progress. In recognition of exemplary technical leadership of the Exploration Systems Modeling and Simulation Assessment in support of the Artemis Program. In recognition of outstanding innovation in orbital decay analysis and development of tools that reduce uncertainty in reentry predictions. In recognition of engineering excellence for modeling and evaluation of docking loads associated with Human Landing System low-g propellant motion. In recognition of outstanding engineering rigor contributing to Commercial Crew’s VRIO Anomaly and vital support to the Science Mission Directorate SwiftLY Link Spacecraft. In recognition of engineering excellence on the Exploration Systems Independent Modeling and Simulation Assessment, advancing multibody ascent, liftoff clearance, and peer training.",
+      "why_it_matters": "Science news is a chance to ask what the evidence shows and what is still being studied.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards",
+          "published_at": "2026-12-30T20:20:27Z",
+          "retrieved_at": "2026-12-30T21:25:28.762542Z",
+          "source_title": "2026 NASA Engineering & Safety Center Honor Awards",
+          "event_date": null,
+          "author": "Alexandra Walker",
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-7a611ed43430ee38eddc",
+        "f-7a611ed43430ee38eddc-0",
+        "f-7a611ed43430ee38eddc-1",
+        "f-7a611ed43430ee38eddc-2",
+        "f-7a611ed43430ee38eddc-3",
+        "f-7a611ed43430ee38eddc-4",
+        "f-7a611ed43430ee38eddc-5",
+        "f-7a611ed43430ee38eddc-6",
+        "f-7a611ed43430ee38eddc-7"
+      ],
+      "facts": [
+        {
+          "id": "f-7a611ed43430ee38eddc",
+          "text": "2026 NASA Engineering & Safety Center Honor Awards",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards"
+        },
+        {
+          "id": "f-7a611ed43430ee38eddc-0",
+          "text": "In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making.",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards"
+        },
+        {
+          "id": "f-7a611ed43430ee38eddc-1",
+          "text": "In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology.",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards"
+        },
+        {
+          "id": "f-7a611ed43430ee38eddc-2",
+          "text": "In recognition of outstanding leadership, innovation, and collaboration that advanced NESC capabilities, strengthened mission support, and accelerated critical technical progress.",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards"
+        },
+        {
+          "id": "f-7a611ed43430ee38eddc-3",
+          "text": "In recognition of exemplary technical leadership of the Exploration Systems Modeling and Simulation Assessment in support of the Artemis Program.",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards"
+        },
+        {
+          "id": "f-7a611ed43430ee38eddc-4",
+          "text": "In recognition of outstanding innovation in orbital decay analysis and development of tools that reduce uncertainty in reentry predictions.",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards"
+        },
+        {
+          "id": "f-7a611ed43430ee38eddc-5",
+          "text": "In recognition of engineering excellence for modeling and evaluation of docking loads associated with Human Landing System low-g propellant motion.",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards"
+        },
+        {
+          "id": "f-7a611ed43430ee38eddc-6",
+          "text": "In recognition of outstanding engineering rigor contributing to Commercial Crew’s VRIO Anomaly and vital support to the Science Mission Directorate SwiftLY Link Spacecraft.",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards"
+        },
+        {
+          "id": "f-7a611ed43430ee38eddc-7",
+          "text": "In recognition of engineering excellence on the Exploration Systems Independent Modeling and Simulation Assessment, advancing multibody ascent, liftoff clearance, and peer training.",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "bd64533fc52a44fec18c",
+      "category": "Environment",
+      "title": "Jean Lafitte National Historical Park and Preserve to Commemorate 212th Anniversary of Battle of New Orleans",
+      "summary": "— Jean Lafitte National Historical Park and Preserve will commemorate the 212th anniversary of the Battle of New Orleans with special programs Jan. 4-10 and the annual wreath-laying ceremony at Chalmette Battlefield Jan. Programs throughout the week will explore the Battle of New Orleans, the people and events that shaped it, and its lasting impact through ranger talks, family programs, music and demonstrations at sites across Jean Lafitte National Historical Park and Preserve. 8 ceremony will begin at 11 a.m. at Chalmette Monument and feature brief remarks by guest speakers and the laying of wreaths. All programs are free and open to the public, and reservations are not required. Hands-On History – Chalmette Battlefield, 2 - 4 p.m. Battle of New Orleans Talk – Chalmette Battlefield, 2:45 p.m. Hands-On History: Historic Fashion Show – Chalmette Battlefield, 1 - 4 p.m.",
+      "why_it_matters": "Environmental news can help us learn about the world we share.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "US National Park Service",
+          "url": "https://www.nps.gov/jela/learn/news/bono-2027.htm",
+          "published_at": "2026-12-30T13:40:00Z",
+          "retrieved_at": "2026-12-30T21:25:28.762542Z",
+          "source_title": "Jean Lafitte National Historical Park and Preserve to Commemorate 212th Anniversary of Battle of New Orleans",
+          "event_date": null,
+          "author": null,
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-bd64533fc52a44fec18c",
+        "f-bd64533fc52a44fec18c-0",
+        "f-bd64533fc52a44fec18c-1",
+        "f-bd64533fc52a44fec18c-2",
+        "f-bd64533fc52a44fec18c-3",
+        "f-bd64533fc52a44fec18c-4",
+        "f-bd64533fc52a44fec18c-5",
+        "f-bd64533fc52a44fec18c-6",
+        "f-bd64533fc52a44fec18c-7",
+        "f-bd64533fc52a44fec18c-8"
+      ],
+      "facts": [
+        {
+          "id": "f-bd64533fc52a44fec18c",
+          "text": "Jean Lafitte National Historical Park and Preserve to Commemorate 212th Anniversary of Battle of New Orleans",
+          "source_url": "https://www.nps.gov/jela/learn/news/bono-2027.htm"
+        },
+        {
+          "id": "f-bd64533fc52a44fec18c-0",
+          "text": "— Jean Lafitte National Historical Park and Preserve will commemorate the 212th anniversary of the Battle of New Orleans with special programs Jan.",
+          "source_url": "https://www.nps.gov/jela/learn/news/bono-2027.htm"
+        },
+        {
+          "id": "f-bd64533fc52a44fec18c-1",
+          "text": "4-10 and the annual wreath-laying ceremony at Chalmette Battlefield Jan.",
+          "source_url": "https://www.nps.gov/jela/learn/news/bono-2027.htm"
+        },
+        {
+          "id": "f-bd64533fc52a44fec18c-2",
+          "text": "Programs throughout the week will explore the Battle of New Orleans, the people and events that shaped it, and its lasting impact through ranger talks, family programs, music and demonstrations at sites across Jean Lafitte National Historical Park and Preserve.",
+          "source_url": "https://www.nps.gov/jela/learn/news/bono-2027.htm"
+        },
+        {
+          "id": "f-bd64533fc52a44fec18c-3",
+          "text": "8 ceremony will begin at 11 a.m.",
+          "source_url": "https://www.nps.gov/jela/learn/news/bono-2027.htm"
+        },
+        {
+          "id": "f-bd64533fc52a44fec18c-4",
+          "text": "at Chalmette Monument and feature brief remarks by guest speakers and the laying of wreaths.",
+          "source_url": "https://www.nps.gov/jela/learn/news/bono-2027.htm"
+        },
+        {
+          "id": "f-bd64533fc52a44fec18c-5",
+          "text": "All programs are free and open to the public, and reservations are not required.",
+          "source_url": "https://www.nps.gov/jela/learn/news/bono-2027.htm"
+        },
+        {
+          "id": "f-bd64533fc52a44fec18c-6",
+          "text": "Hands-On History – Chalmette Battlefield, 2 - 4 p.m.",
+          "source_url": "https://www.nps.gov/jela/learn/news/bono-2027.htm"
+        },
+        {
+          "id": "f-bd64533fc52a44fec18c-7",
+          "text": "Battle of New Orleans Talk – Chalmette Battlefield, 2:45 p.m.",
+          "source_url": "https://www.nps.gov/jela/learn/news/bono-2027.htm"
+        },
+        {
+          "id": "f-bd64533fc52a44fec18c-8",
+          "text": "Hands-On History: Historic Fashion Show – Chalmette Battlefield, 1 - 4 p.m.",
+          "source_url": "https://www.nps.gov/jela/learn/news/bono-2027.htm"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "5d355327572b4a9f6ef1",
+      "category": "UK",
+      "title": "Remit letter to the SSRB for PSNI chief police officers: 2027 to 2028",
+      "summary": "We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional cookies. You can change your cookie settings at any time. You have rejected additional cookies. To help us improve GOV.UK, we’d like to know more about your visit today. Please fill in this survey (opens in a new tab ) .",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/publications/remit-letter-to-the-ssrb-for-psni-chief-police-officers-2027-to-2028",
+          "published_at": "2026-12-30T13:26:41Z",
+          "retrieved_at": "2026-12-30T21:25:28.762542Z",
+          "source_title": "Remit letter to the SSRB for PSNI chief police officers: 2027 to 2028",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-5d355327572b4a9f6ef1",
+        "f-5d355327572b4a9f6ef1-0",
+        "f-5d355327572b4a9f6ef1-1",
+        "f-5d355327572b4a9f6ef1-2",
+        "f-5d355327572b4a9f6ef1-3",
+        "f-5d355327572b4a9f6ef1-4",
+        "f-5d355327572b4a9f6ef1-5",
+        "f-5d355327572b4a9f6ef1-6",
+        "f-5d355327572b4a9f6ef1-7"
+      ],
+      "facts": [
+        {
+          "id": "f-5d355327572b4a9f6ef1",
+          "text": "Remit letter to the SSRB for PSNI chief police officers: 2027 to 2028",
+          "source_url": "https://www.gov.uk/government/publications/remit-letter-to-the-ssrb-for-psni-chief-police-officers-2027-to-2028"
+        },
+        {
+          "id": "f-5d355327572b4a9f6ef1-0",
+          "text": "We use some essential cookies to make this website work.",
+          "source_url": "https://www.gov.uk/government/publications/remit-letter-to-the-ssrb-for-psni-chief-police-officers-2027-to-2028"
+        },
+        {
+          "id": "f-5d355327572b4a9f6ef1-1",
+          "text": "We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services.",
+          "source_url": "https://www.gov.uk/government/publications/remit-letter-to-the-ssrb-for-psni-chief-police-officers-2027-to-2028"
+        },
+        {
+          "id": "f-5d355327572b4a9f6ef1-2",
+          "text": "We also use cookies set by other sites to help us deliver content from their services.",
+          "source_url": "https://www.gov.uk/government/publications/remit-letter-to-the-ssrb-for-psni-chief-police-officers-2027-to-2028"
+        },
+        {
+          "id": "f-5d355327572b4a9f6ef1-3",
+          "text": "You have accepted additional cookies.",
+          "source_url": "https://www.gov.uk/government/publications/remit-letter-to-the-ssrb-for-psni-chief-police-officers-2027-to-2028"
+        },
+        {
+          "id": "f-5d355327572b4a9f6ef1-4",
+          "text": "You can change your cookie settings at any time.",
+          "source_url": "https://www.gov.uk/government/publications/remit-letter-to-the-ssrb-for-psni-chief-police-officers-2027-to-2028"
+        },
+        {
+          "id": "f-5d355327572b4a9f6ef1-5",
+          "text": "You have rejected additional cookies.",
+          "source_url": "https://www.gov.uk/government/publications/remit-letter-to-the-ssrb-for-psni-chief-police-officers-2027-to-2028"
+        },
+        {
+          "id": "f-5d355327572b4a9f6ef1-6",
+          "text": "To help us improve GOV.UK, we’d like to know more about your visit today.",
+          "source_url": "https://www.gov.uk/government/publications/remit-letter-to-the-ssrb-for-psni-chief-police-officers-2027-to-2028"
+        },
+        {
+          "id": "f-5d355327572b4a9f6ef1-7",
+          "text": "Please fill in this survey (opens in a new tab ) .",
+          "source_url": "https://www.gov.uk/government/publications/remit-letter-to-the-ssrb-for-psni-chief-police-officers-2027-to-2028"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [
+    {
+      "id": "q-3589ac8b3e8e71216d68",
+      "question": "Complete the headline you read: “A ____ fighting over lithium mining in Portugal is using social media to gain new allies”",
+      "choices": [
+        "Anniversary",
+        "Awards",
+        "community"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “A community fighting over lithium mining in Portugal is using social media to gain new allies”.",
+      "story_id": "3589ac8b3e8e71216d68",
+      "fact_id": "f-3589ac8b3e8e71216d68"
+    },
+    {
+      "id": "q-f07d0fa31990a7e0341a",
+      "question": "Complete the headline you read: “\"Standing up for Wales\": Welsh ____ Stephen Kinnock looks ahead to 2027”",
+      "choices": [
+        "Awards",
+        "Anniversary",
+        "Secretary"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “\"Standing up for Wales\": Welsh Secretary Stephen Kinnock looks ahead to 2027”.",
+      "story_id": "f07d0fa31990a7e0341a",
+      "fact_id": "f-f07d0fa31990a7e0341a"
+    },
+    {
+      "id": "q-7a611ed43430ee38eddc",
+      "question": "Complete the headline you read: “2026 NASA ____ & Safety Center Honor Awards”",
+      "choices": [
+        "Engineering",
+        "Battle",
+        "Anniversary"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “2026 NASA Engineering & Safety Center Honor Awards”.",
+      "story_id": "7a611ed43430ee38eddc",
+      "fact_id": "f-7a611ed43430ee38eddc"
+    },
+    {
+      "id": "q-bd64533fc52a44fec18c",
+      "question": "Complete the headline you read: “Jean Lafitte National Historical Park and Preserve to ____ 212th Anniversary of Battle of New Orleans”",
+      "choices": [
+        "Center",
+        "Awards",
+        "Commemorate"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Jean Lafitte National Historical Park and Preserve to Commemorate 212th Anniversary of Battle of New Orleans”.",
+      "story_id": "bd64533fc52a44fec18c",
+      "fact_id": "f-bd64533fc52a44fec18c"
+    },
+    {
+      "id": "q-5d355327572b4a9f6ef1",
+      "question": "Complete the headline you read: “Remit letter to the SSRB for PSNI chief police ____: 2027 to 2028”",
+      "choices": [
+        "Awards",
+        "Anniversary",
+        "officers"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Remit letter to the SSRB for PSNI chief police officers: 2027 to 2028”.",
+      "story_id": "5d355327572b4a9f6ef1",
+      "fact_id": "f-5d355327572b4a9f6ef1"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
