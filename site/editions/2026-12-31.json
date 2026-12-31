@@ -1,0 +1,507 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-31-en-GB",
+  "edition_date": "2026-12-31",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2026-12-31T21:24:49.724534Z",
+  "mode": "full",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 6,
+  "stories": [
+    {
+      "id": "8b1cd77e87bb8390dffb",
+      "category": "UK",
+      "title": "2026 wraps with the lowest small boat arrivals in 6 years",
+      "summary": "Migrants arriving in the UK on a small boat fall 38% from 2025, the lowest level in 6 years as Home Secretary unveils new French maritime tactics unit. The UK will ring in the New Year with small boat arrivals at a 6-year low, as relentless action against people-smuggling gangs drives crossing numbers down. In 2026 to date*, over 15,000 fewer people made the illegal and dangerous journey compared to the same period in 2025, a reduction of 38% in just one year. And it is now all but certain that the number of arrivals this year will be 10% lower than 2021. This cannot be attributed to bad weather. This fall in arrivals is the result of relentless action to disrupt the gangs at every stage, from Iraq, through Europe and to the beaches of northern France.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years",
+          "published_at": "2026-12-31T13:33:16Z",
+          "retrieved_at": "2026-12-31T21:24:49.724534Z",
+          "source_title": "2026 wraps with the lowest small boat arrivals in 6 years",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-8b1cd77e87bb8390dffb",
+        "f-8b1cd77e87bb8390dffb-0",
+        "f-8b1cd77e87bb8390dffb-1",
+        "f-8b1cd77e87bb8390dffb-2",
+        "f-8b1cd77e87bb8390dffb-3",
+        "f-8b1cd77e87bb8390dffb-4",
+        "f-8b1cd77e87bb8390dffb-5"
+      ],
+      "facts": [
+        {
+          "id": "f-8b1cd77e87bb8390dffb",
+          "text": "2026 wraps with the lowest small boat arrivals in 6 years",
+          "source_url": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years"
+        },
+        {
+          "id": "f-8b1cd77e87bb8390dffb-0",
+          "text": "Migrants arriving in the UK on a small boat fall 38% from 2025, the lowest level in 6 years as Home Secretary unveils new French maritime tactics unit.",
+          "source_url": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years"
+        },
+        {
+          "id": "f-8b1cd77e87bb8390dffb-1",
+          "text": "The UK will ring in the New Year with small boat arrivals at a 6-year low, as relentless action against people-smuggling gangs drives crossing numbers down.",
+          "source_url": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years"
+        },
+        {
+          "id": "f-8b1cd77e87bb8390dffb-2",
+          "text": "In 2026 to date*, over 15,000 fewer people made the illegal and dangerous journey compared to the same period in 2025, a reduction of 38% in just one year.",
+          "source_url": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years"
+        },
+        {
+          "id": "f-8b1cd77e87bb8390dffb-3",
+          "text": "And it is now all but certain that the number of arrivals this year will be 10% lower than 2021.",
+          "source_url": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years"
+        },
+        {
+          "id": "f-8b1cd77e87bb8390dffb-4",
+          "text": "This cannot be attributed to bad weather.",
+          "source_url": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years"
+        },
+        {
+          "id": "f-8b1cd77e87bb8390dffb-5",
+          "text": "This fall in arrivals is the result of relentless action to disrupt the gangs at every stage, from Iraq, through Europe and to the beaches of northern France.",
+          "source_url": "https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "6c5596e239b1292b2667",
+      "category": "Science & Tech",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "summary": "Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and a chance to see a comet after sunset. Before sunrise on January 3rd, look southeast for the crescent Moon. That brilliant point of light nearby? You may have noticed that Venus is only visible for a few hours before sunrise or after sunset. That's because it orbits closer to the Sun than Earth does. So from our perspective, it never strays too far from the Sun in the sky. But on January 3rd, Venus reaches what astronomers call its greatest western elongation.",
+      "why_it_matters": "Science news is a chance to ask what the evidence shows and what is still being studied.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa",
+          "published_at": "2026-12-31T17:00:05Z",
+          "retrieved_at": "2026-12-31T21:24:49.724534Z",
+          "source_title": "What’s Up: January 2027 Skywatching Tips from NASA",
+          "event_date": null,
+          "author": null,
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-6c5596e239b1292b2667",
+        "f-6c5596e239b1292b2667-0",
+        "f-6c5596e239b1292b2667-1",
+        "f-6c5596e239b1292b2667-2",
+        "f-6c5596e239b1292b2667-3",
+        "f-6c5596e239b1292b2667-4",
+        "f-6c5596e239b1292b2667-5",
+        "f-6c5596e239b1292b2667-6",
+        "f-6c5596e239b1292b2667-7",
+        "f-6c5596e239b1292b2667-8"
+      ],
+      "facts": [
+        {
+          "id": "f-6c5596e239b1292b2667",
+          "text": "What’s Up: January 2027 Skywatching Tips from NASA",
+          "source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa"
+        },
+        {
+          "id": "f-6c5596e239b1292b2667-0",
+          "text": "Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon.",
+          "source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa"
+        },
+        {
+          "id": "f-6c5596e239b1292b2667-1",
+          "text": "Then, look for comet Encke!",
+          "source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa"
+        },
+        {
+          "id": "f-6c5596e239b1292b2667-2",
+          "text": "Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and a chance to see a comet after sunset.",
+          "source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa"
+        },
+        {
+          "id": "f-6c5596e239b1292b2667-3",
+          "text": "Before sunrise on January 3rd, look southeast for the crescent Moon.",
+          "source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa"
+        },
+        {
+          "id": "f-6c5596e239b1292b2667-4",
+          "text": "That brilliant point of light nearby?",
+          "source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa"
+        },
+        {
+          "id": "f-6c5596e239b1292b2667-5",
+          "text": "You may have noticed that Venus is only visible for a few hours before sunrise or after sunset.",
+          "source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa"
+        },
+        {
+          "id": "f-6c5596e239b1292b2667-6",
+          "text": "That's because it orbits closer to the Sun than Earth does.",
+          "source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa"
+        },
+        {
+          "id": "f-6c5596e239b1292b2667-7",
+          "text": "So from our perspective, it never strays too far from the Sun in the sky.",
+          "source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa"
+        },
+        {
+          "id": "f-6c5596e239b1292b2667-8",
+          "text": "But on January 3rd, Venus reaches what astronomers call its greatest western elongation.",
+          "source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "2d05b86ce8edf903e818",
+      "category": "Environment",
+      "title": "Yosemite National Park Reopens Following Winter Storm Closure",
+      "summary": "YOSEMITE NATIONAL PARK, Calif. — Yosemite National Park will reopen to visitors Thursday, Dec. PST, following a temporary closure due to severe winter weather conditions. Most visitor services will resume upon reopening, including shuttle services and Yosemite Valley Welcome Center. Badger Pass Ski Area will reopen Friday, Jan. Some campgrounds will reopen Thursday at 1p.m. PST, and those with existing reservations will receive direct communication. Although winter weather continues to affect the area, winds have been lower than forecasted, allowing park crews to safely assess conditions, clear hazards, and prepare facilities for reopening. “Safety remains our highest priority,” said Superintendent Ray McPadden.",
+      "why_it_matters": "Environmental news can help us learn about the world we share.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Environment",
+        "credit": "Unknown author Unknown author",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Forest_Landscape_-_overall.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "US National Park Service",
+          "url": "https://www.nps.gov/yose/learn/news/yosemite-national-park-reopens-following-winter-storm-closure.htm",
+          "published_at": "2026-12-31T12:16:00Z",
+          "retrieved_at": "2026-12-31T21:24:49.724534Z",
+          "source_title": "Yosemite National Park Reopens Following Winter Storm Closure",
+          "event_date": null,
+          "author": null,
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-2d05b86ce8edf903e818",
+        "f-2d05b86ce8edf903e818-0",
+        "f-2d05b86ce8edf903e818-1",
+        "f-2d05b86ce8edf903e818-2",
+        "f-2d05b86ce8edf903e818-3",
+        "f-2d05b86ce8edf903e818-4",
+        "f-2d05b86ce8edf903e818-5",
+        "f-2d05b86ce8edf903e818-6",
+        "f-2d05b86ce8edf903e818-7",
+        "f-2d05b86ce8edf903e818-8"
+      ],
+      "facts": [
+        {
+          "id": "f-2d05b86ce8edf903e818",
+          "text": "Yosemite National Park Reopens Following Winter Storm Closure",
+          "source_url": "https://www.nps.gov/yose/learn/news/yosemite-national-park-reopens-following-winter-storm-closure.htm"
+        },
+        {
+          "id": "f-2d05b86ce8edf903e818-0",
+          "text": "YOSEMITE NATIONAL PARK, Calif.",
+          "source_url": "https://www.nps.gov/yose/learn/news/yosemite-national-park-reopens-following-winter-storm-closure.htm"
+        },
+        {
+          "id": "f-2d05b86ce8edf903e818-1",
+          "text": "— Yosemite National Park will reopen to visitors Thursday, Dec.",
+          "source_url": "https://www.nps.gov/yose/learn/news/yosemite-national-park-reopens-following-winter-storm-closure.htm"
+        },
+        {
+          "id": "f-2d05b86ce8edf903e818-2",
+          "text": "PST, following a temporary closure due to severe winter weather conditions.",
+          "source_url": "https://www.nps.gov/yose/learn/news/yosemite-national-park-reopens-following-winter-storm-closure.htm"
+        },
+        {
+          "id": "f-2d05b86ce8edf903e818-3",
+          "text": "Most visitor services will resume upon reopening, including shuttle services and Yosemite Valley Welcome Center.",
+          "source_url": "https://www.nps.gov/yose/learn/news/yosemite-national-park-reopens-following-winter-storm-closure.htm"
+        },
+        {
+          "id": "f-2d05b86ce8edf903e818-4",
+          "text": "Badger Pass Ski Area will reopen Friday, Jan.",
+          "source_url": "https://www.nps.gov/yose/learn/news/yosemite-national-park-reopens-following-winter-storm-closure.htm"
+        },
+        {
+          "id": "f-2d05b86ce8edf903e818-5",
+          "text": "Some campgrounds will reopen Thursday at 1p.m.",
+          "source_url": "https://www.nps.gov/yose/learn/news/yosemite-national-park-reopens-following-winter-storm-closure.htm"
+        },
+        {
+          "id": "f-2d05b86ce8edf903e818-6",
+          "text": "PST, and those with existing reservations will receive direct communication.",
+          "source_url": "https://www.nps.gov/yose/learn/news/yosemite-national-park-reopens-following-winter-storm-closure.htm"
+        },
+        {
+          "id": "f-2d05b86ce8edf903e818-7",
+          "text": "Although winter weather continues to affect the area, winds have been lower than forecasted, allowing park crews to safely assess conditions, clear hazards, and prepare facilities for reopening.",
+          "source_url": "https://www.nps.gov/yose/learn/news/yosemite-national-park-reopens-following-winter-storm-closure.htm"
+        },
+        {
+          "id": "f-2d05b86ce8edf903e818-8",
+          "text": "“Safety remains our highest priority,” said Superintendent Ray McPadden.",
+          "source_url": "https://www.nps.gov/yose/learn/news/yosemite-national-park-reopens-following-winter-storm-closure.htm"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "264e1fce067c4b9c066e",
+      "category": "People & Culture",
+      "title": "Preserving the past, shaping the future: Narendra Raj Prasai’s journey through Nepali literature",
+      "summary": "Writer Narendra Raj Prasai in Nuwakot, Nepal. Photo courtesy of Dr. Kanchanjunga Prasai. Used with permission. Narendra Raj Prasai is a prominent Nepali writer, biographer, literary critic and cultural organiser, born in Taplejung district in eastern Nepal, in 1955. He has authored and edited 96 books and published more than 850 articles, often documenting the lives of Nepal’s literary and cultural figures, including Parijat , Laxmi Prasad Devkota and Satya Mohan Joshi . He is the founder and Member Secretary of Nai Academy, Trimurti Niketan and the Banira Foundation, organisations dedicated to promoting and preserving Nepali literature. As Member Secretary of Nai Academy, he has also helped initiate the Nepal–India University Professors Conference, bringing together academics from both countries to strengthen scholarly collaboration in Nepali language and literature. A recipient of numerous literary awards and national honours, Prasai has dedicated decades to preserving Nepal’s literary heritage and promoting its international recognition. Sangita Swechcha from Global Voices interviewed Prasai via email.",
+      "why_it_matters": "Learning about different ideas and communities can broaden our understanding.",
+      "word_to_know": {
+        "word": "heritage",
+        "definition": "Things from the past that people value and pass on."
+      },
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature",
+          "published_at": "2026-12-31T20:36:11Z",
+          "retrieved_at": "2026-12-31T21:24:49.724534Z",
+          "source_title": "Preserving the past, shaping the future: Narendra Raj Prasai’s journey through Nepali literature",
+          "event_date": null,
+          "author": "Sangita Swechcha",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-264e1fce067c4b9c066e",
+        "f-264e1fce067c4b9c066e-0",
+        "f-264e1fce067c4b9c066e-1",
+        "f-264e1fce067c4b9c066e-2",
+        "f-264e1fce067c4b9c066e-3",
+        "f-264e1fce067c4b9c066e-4",
+        "f-264e1fce067c4b9c066e-5",
+        "f-264e1fce067c4b9c066e-6",
+        "f-264e1fce067c4b9c066e-7",
+        "f-264e1fce067c4b9c066e-8"
+      ],
+      "facts": [
+        {
+          "id": "f-264e1fce067c4b9c066e",
+          "text": "Preserving the past, shaping the future: Narendra Raj Prasai’s journey through Nepali literature",
+          "source_url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature"
+        },
+        {
+          "id": "f-264e1fce067c4b9c066e-0",
+          "text": "Writer Narendra Raj Prasai in Nuwakot, Nepal.",
+          "source_url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature"
+        },
+        {
+          "id": "f-264e1fce067c4b9c066e-1",
+          "text": "Photo courtesy of Dr. Kanchanjunga Prasai.",
+          "source_url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature"
+        },
+        {
+          "id": "f-264e1fce067c4b9c066e-2",
+          "text": "Used with permission.",
+          "source_url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature"
+        },
+        {
+          "id": "f-264e1fce067c4b9c066e-3",
+          "text": "Narendra Raj Prasai is a prominent Nepali writer, biographer, literary critic and cultural organiser, born in Taplejung district in eastern Nepal, in 1955.",
+          "source_url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature"
+        },
+        {
+          "id": "f-264e1fce067c4b9c066e-4",
+          "text": "He has authored and edited 96 books and published more than 850 articles, often documenting the lives of Nepal’s literary and cultural figures, including Parijat , Laxmi Prasad Devkota and Satya Mohan Joshi .",
+          "source_url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature"
+        },
+        {
+          "id": "f-264e1fce067c4b9c066e-5",
+          "text": "He is the founder and Member Secretary of Nai Academy, Trimurti Niketan and the Banira Foundation, organisations dedicated to promoting and preserving Nepali literature.",
+          "source_url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature"
+        },
+        {
+          "id": "f-264e1fce067c4b9c066e-6",
+          "text": "As Member Secretary of Nai Academy, he has also helped initiate the Nepal–India University Professors Conference, bringing together academics from both countries to strengthen scholarly collaboration in Nepali language and literature.",
+          "source_url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature"
+        },
+        {
+          "id": "f-264e1fce067c4b9c066e-7",
+          "text": "A recipient of numerous literary awards and national honours, Prasai has dedicated decades to preserving Nepal’s literary heritage and promoting its international recognition.",
+          "source_url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature"
+        },
+        {
+          "id": "f-264e1fce067c4b9c066e-8",
+          "text": "Sangita Swechcha from Global Voices interviewed Prasai via email.",
+          "source_url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "c02abbb6fcefc1426e4d",
+      "category": "UK",
+      "title": "UKHSA cold-health alerts winter 2026/27",
+      "summary": "The Met Office is forecasting a period of lower-than-average temperatures over the New Year period and UKHSA has escalated the current yellow Cold-Health Alerts ( CHAs ) to amber in the North West, North East and Yorkshire and the Humber regions of England. The West Midlands, East Midlands, South East, South West, East of England and London remain under a yellow Cold-Health Alert. The new alerts are in place from 11:30am on Thursday 31 December until 8am on Monday 4 January. Under the CHA system , introduced by UKHSA and the Met Office, an amber alert means that cold weather impacts are likely to be felt across the whole health service for an extended period of time, with potential for the whole population and other sectors to be impacted.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/ukhsa-issues-first-cold-health-alert-of-winter-202627",
+          "published_at": "2026-12-31T12:21:21Z",
+          "retrieved_at": "2026-12-31T21:24:49.724534Z",
+          "source_title": "UKHSA cold-health alerts winter 2026/27",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-c02abbb6fcefc1426e4d",
+        "f-c02abbb6fcefc1426e4d-0",
+        "f-c02abbb6fcefc1426e4d-1",
+        "f-c02abbb6fcefc1426e4d-2",
+        "f-c02abbb6fcefc1426e4d-3"
+      ],
+      "facts": [
+        {
+          "id": "f-c02abbb6fcefc1426e4d",
+          "text": "UKHSA cold-health alerts winter 2026/27",
+          "source_url": "https://www.gov.uk/government/news/ukhsa-issues-first-cold-health-alert-of-winter-202627"
+        },
+        {
+          "id": "f-c02abbb6fcefc1426e4d-0",
+          "text": "The Met Office is forecasting a period of lower-than-average temperatures over the New Year period and UKHSA has escalated the current yellow Cold-Health Alerts ( CHAs ) to amber in the North West, North East and Yorkshire and the Humber regions of England.",
+          "source_url": "https://www.gov.uk/government/news/ukhsa-issues-first-cold-health-alert-of-winter-202627"
+        },
+        {
+          "id": "f-c02abbb6fcefc1426e4d-1",
+          "text": "The West Midlands, East Midlands, South East, South West, East of England and London remain under a yellow Cold-Health Alert.",
+          "source_url": "https://www.gov.uk/government/news/ukhsa-issues-first-cold-health-alert-of-winter-202627"
+        },
+        {
+          "id": "f-c02abbb6fcefc1426e4d-2",
+          "text": "The new alerts are in place from 11:30am on Thursday 31 December until 8am on Monday 4 January.",
+          "source_url": "https://www.gov.uk/government/news/ukhsa-issues-first-cold-health-alert-of-winter-202627"
+        },
+        {
+          "id": "f-c02abbb6fcefc1426e4d-3",
+          "text": "Under the CHA system , introduced by UKHSA and the Met Office, an amber alert means that cold weather impacts are likely to be felt across the whole health service for an extended period of time, with potential for the whole population and other sectors to be impacted.",
+          "source_url": "https://www.gov.uk/government/news/ukhsa-issues-first-cold-health-alert-of-winter-202627"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    }
+  ],
+  "on_this_day": null,
+  "quiz": [
+    {
+      "id": "q-8b1cd77e87bb8390dffb",
+      "question": "Complete the headline you read: “2026 wraps with the lowest small boat ____ in 6 years”",
+      "choices": [
+        "arrivals",
+        "Following",
+        "Closure"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “2026 wraps with the lowest small boat arrivals in 6 years”.",
+      "story_id": "8b1cd77e87bb8390dffb",
+      "fact_id": "f-8b1cd77e87bb8390dffb"
+    },
+    {
+      "id": "q-6c5596e239b1292b2667",
+      "question": "Complete the headline you read: “What’s Up: January 2027 ____ Tips from NASA”",
+      "choices": [
+        "Closure",
+        "Following",
+        "Skywatching"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “What’s Up: January 2027 Skywatching Tips from NASA”.",
+      "story_id": "6c5596e239b1292b2667",
+      "fact_id": "f-6c5596e239b1292b2667"
+    },
+    {
+      "id": "q-2d05b86ce8edf903e818",
+      "question": "Complete the headline you read: “Yosemite National Park Reopens ____ Winter Storm Closure”",
+      "choices": [
+        "Narendra",
+        "January",
+        "Following"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Yosemite National Park Reopens Following Winter Storm Closure”.",
+      "story_id": "2d05b86ce8edf903e818",
+      "fact_id": "f-2d05b86ce8edf903e818"
+    },
+    {
+      "id": "q-264e1fce067c4b9c066e",
+      "question": "Complete the headline you read: “____ the past, shaping the future: Narendra Raj Prasai’s journey through Nepali literature”",
+      "choices": [
+        "Preserving",
+        "Following",
+        "Closure"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “Preserving the past, shaping the future: Narendra Raj Prasai’s journey through Nepali literature”.",
+      "story_id": "264e1fce067c4b9c066e",
+      "fact_id": "f-264e1fce067c4b9c066e"
+    },
+    {
+      "id": "q-c02abbb6fcefc1426e4d",
+      "question": "Complete the headline you read: “UKHSA cold-____ alerts winter 2026/27”",
+      "choices": [
+        "health",
+        "Closure",
+        "Following"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “UKHSA cold-health alerts winter 2026/27”.",
+      "story_id": "c02abbb6fcefc1426e4d",
+      "fact_id": "f-c02abbb6fcefc1426e4d"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
