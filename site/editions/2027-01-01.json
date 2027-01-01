@@ -1,0 +1,517 @@
+{
+  "schema_version": 1,
+  "edition_id": "2027-01-01-en-GB",
+  "edition_date": "2027-01-01",
+  "timezone": "Europe/London",
+  "language": "en-GB",
+  "generated_at": "2027-01-01T21:41:56.768963Z",
+  "mode": "full",
+  "ai_provider": "none",
+  "ai_status": "Unverified AI wording rejected; compact fallback",
+  "estimated_reading_minutes": 7,
+  "stories": [
+    {
+      "id": "cd68544c67cc28379147",
+      "category": "UK",
+      "title": "A very hopeful day- a smoke-free generation",
+      "summary": "Professor Chris Whitty writes for The Times on the landmark legislation meaning anyone born on or after 1 January 2009 can never legally be sold tobacco Today marks the start of a smoke-free generation, not a day too soon. Tobacco use has been the greatest preventable health disaster short of war in the last 150 years. Millions in the UK have had their lives cut short and independence taken away by serious disease, having been deliberately addicted to a massively harmful product in childhood or young adulthood. The basis of the tobacco industry is addiction: deliberately taking choice away through the addictive properties of nicotine, marketed by large companies, for profit. Polling shows most smokers in Britain who started want to stop, and most young people who smoke wish they had never started. The potential life-changing harms they face flow from an expensive addiction they do not want.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/speeches/a-very-hopeful-day-a-smoke-free-generation",
+          "published_at": "2027-01-01T11:02:03Z",
+          "retrieved_at": "2027-01-01T21:41:56.768963Z",
+          "source_title": "A very hopeful day- a smoke-free generation",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-cd68544c67cc28379147",
+        "f-cd68544c67cc28379147-0",
+        "f-cd68544c67cc28379147-1",
+        "f-cd68544c67cc28379147-2",
+        "f-cd68544c67cc28379147-3",
+        "f-cd68544c67cc28379147-4",
+        "f-cd68544c67cc28379147-5"
+      ],
+      "facts": [
+        {
+          "id": "f-cd68544c67cc28379147",
+          "text": "A very hopeful day- a smoke-free generation",
+          "source_url": "https://www.gov.uk/government/speeches/a-very-hopeful-day-a-smoke-free-generation"
+        },
+        {
+          "id": "f-cd68544c67cc28379147-0",
+          "text": "Professor Chris Whitty writes for The Times on the landmark legislation meaning anyone born on or after 1 January 2009 can never legally be sold tobacco Today marks the start of a smoke-free generation, not a day too soon.",
+          "source_url": "https://www.gov.uk/government/speeches/a-very-hopeful-day-a-smoke-free-generation"
+        },
+        {
+          "id": "f-cd68544c67cc28379147-1",
+          "text": "Tobacco use has been the greatest preventable health disaster short of war in the last 150 years.",
+          "source_url": "https://www.gov.uk/government/speeches/a-very-hopeful-day-a-smoke-free-generation"
+        },
+        {
+          "id": "f-cd68544c67cc28379147-2",
+          "text": "Millions in the UK have had their lives cut short and independence taken away by serious disease, having been deliberately addicted to a massively harmful product in childhood or young adulthood.",
+          "source_url": "https://www.gov.uk/government/speeches/a-very-hopeful-day-a-smoke-free-generation"
+        },
+        {
+          "id": "f-cd68544c67cc28379147-3",
+          "text": "The basis of the tobacco industry is addiction: deliberately taking choice away through the addictive properties of nicotine, marketed by large companies, for profit.",
+          "source_url": "https://www.gov.uk/government/speeches/a-very-hopeful-day-a-smoke-free-generation"
+        },
+        {
+          "id": "f-cd68544c67cc28379147-4",
+          "text": "Polling shows most smokers in Britain who started want to stop, and most young people who smoke wish they had never started.",
+          "source_url": "https://www.gov.uk/government/speeches/a-very-hopeful-day-a-smoke-free-generation"
+        },
+        {
+          "id": "f-cd68544c67cc28379147-5",
+          "text": "The potential life-changing harms they face flow from an expensive addiction they do not want.",
+          "source_url": "https://www.gov.uk/government/speeches/a-very-hopeful-day-a-smoke-free-generation"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": []
+    },
+    {
+      "id": "bd9a39d2c8a053f23163",
+      "category": "World",
+      "title": "Women in North Macedonia demand justice as femicides expose institutional failures",
+      "summary": "“We will not disappear” banner in front of the Parliament in Skopje at the November 8, 2026 protest against gender-based violence. “We will not disappear! We will not disappear! We will not disappear!” This is the chant resonating from the streets in Skopje, North Macedonia, on November 25, 2026, as hundreds protested against gender-based violence and lack of justice for victims . The protest was organized by the informal women’s solidarity network Nitu edna povekje (Not One More) and joined by many activists, survivors, and angry citizens. Two additional cases of brutal gender-based violence further stirred public rage . “We will not disappear” banner in front of the Ministry of Justice in Skopje at the November 8, 2026, protest against gender-based violence. On November 10, 2026, a 21-year-old woman from Bitola was assaulted by her partner at his home. He strangled her, covered her mouth and nose, and repeatedly punched and slapped her.",
+      "why_it_matters": "Comparing reliable sources can help us understand events around the world.",
+      "word_to_know": null,
+      "image": null,
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "Global Voices",
+          "url": "https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures",
+          "published_at": "2027-01-01T08:04:41Z",
+          "retrieved_at": "2027-01-01T21:41:56.768963Z",
+          "source_title": "Women in North Macedonia demand justice as femicides expose institutional failures",
+          "event_date": null,
+          "author": "Kristina Hadzi-Vasileva",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-bd9a39d2c8a053f23163",
+        "f-bd9a39d2c8a053f23163-0",
+        "f-bd9a39d2c8a053f23163-1",
+        "f-bd9a39d2c8a053f23163-2",
+        "f-bd9a39d2c8a053f23163-3",
+        "f-bd9a39d2c8a053f23163-4",
+        "f-bd9a39d2c8a053f23163-5",
+        "f-bd9a39d2c8a053f23163-6",
+        "f-bd9a39d2c8a053f23163-7",
+        "f-bd9a39d2c8a053f23163-8"
+      ],
+      "facts": [
+        {
+          "id": "f-bd9a39d2c8a053f23163",
+          "text": "Women in North Macedonia demand justice as femicides expose institutional failures",
+          "source_url": "https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures"
+        },
+        {
+          "id": "f-bd9a39d2c8a053f23163-0",
+          "text": "“We will not disappear” banner in front of the Parliament in Skopje at the November 8, 2026 protest against gender-based violence.",
+          "source_url": "https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures"
+        },
+        {
+          "id": "f-bd9a39d2c8a053f23163-1",
+          "text": "“We will not disappear!",
+          "source_url": "https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures"
+        },
+        {
+          "id": "f-bd9a39d2c8a053f23163-2",
+          "text": "We will not disappear!",
+          "source_url": "https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures"
+        },
+        {
+          "id": "f-bd9a39d2c8a053f23163-3",
+          "text": "We will not disappear!” This is the chant resonating from the streets in Skopje, North Macedonia, on November 25, 2026, as hundreds protested against gender-based violence and lack of justice for victims .",
+          "source_url": "https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures"
+        },
+        {
+          "id": "f-bd9a39d2c8a053f23163-4",
+          "text": "The protest was organized by the informal women’s solidarity network Nitu edna povekje (Not One More) and joined by many activists, survivors, and angry citizens.",
+          "source_url": "https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures"
+        },
+        {
+          "id": "f-bd9a39d2c8a053f23163-5",
+          "text": "Two additional cases of brutal gender-based violence further stirred public rage .",
+          "source_url": "https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures"
+        },
+        {
+          "id": "f-bd9a39d2c8a053f23163-6",
+          "text": "“We will not disappear” banner in front of the Ministry of Justice in Skopje at the November 8, 2026, protest against gender-based violence.",
+          "source_url": "https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures"
+        },
+        {
+          "id": "f-bd9a39d2c8a053f23163-7",
+          "text": "On November 10, 2026, a 21-year-old woman from Bitola was assaulted by her partner at his home.",
+          "source_url": "https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures"
+        },
+        {
+          "id": "f-bd9a39d2c8a053f23163-8",
+          "text": "He strangled her, covered her mouth and nose, and repeatedly punched and slapped her.",
+          "source_url": "https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "a383aae7e6b31d22c4ab",
+      "category": "UK",
+      "title": "Support to give millions breathing space comes into force",
+      "summary": "MILLIONS of people will benefit from savings at the pumps, cheaper bus travel and help with rising energy costs as measures to help families come into effect. Against a backdrop of global uncertainty and pressure on household budgets, the government is providing breathing space to families and businesses from rising costs. From 1 January, the extension of the 5p cut to fuel duty for a further six months comes into effect, supporting drivers and putting more money in people’s pockets. Alongside the fuel duty freeze, the Government’s decisions on fuel duty across this Parliament will save the average car over £240, the average van over £450, and over £4,000 for the average heavy goods vehicle. On top of this, passengers will benefit from a £2 cap on single bus tickets for the rest of the year. The last £2 fare cap saw an estimated 30 million more journeys taken by bus in just 10 months.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Countryside_View_-_geograph.org.uk_-_55826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Donald Bain",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_View_-_geograph.org.uk_-_55826.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/support-to-give-millions-breathing-space-comes-into-force",
+          "published_at": "2027-01-01T10:22:54Z",
+          "retrieved_at": "2027-01-01T21:41:56.768963Z",
+          "source_title": "Support to give millions breathing space comes into force",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-a383aae7e6b31d22c4ab",
+        "f-a383aae7e6b31d22c4ab-0",
+        "f-a383aae7e6b31d22c4ab-1",
+        "f-a383aae7e6b31d22c4ab-2",
+        "f-a383aae7e6b31d22c4ab-3",
+        "f-a383aae7e6b31d22c4ab-4",
+        "f-a383aae7e6b31d22c4ab-5"
+      ],
+      "facts": [
+        {
+          "id": "f-a383aae7e6b31d22c4ab",
+          "text": "Support to give millions breathing space comes into force",
+          "source_url": "https://www.gov.uk/government/news/support-to-give-millions-breathing-space-comes-into-force"
+        },
+        {
+          "id": "f-a383aae7e6b31d22c4ab-0",
+          "text": "MILLIONS of people will benefit from savings at the pumps, cheaper bus travel and help with rising energy costs as measures to help families come into effect.",
+          "source_url": "https://www.gov.uk/government/news/support-to-give-millions-breathing-space-comes-into-force"
+        },
+        {
+          "id": "f-a383aae7e6b31d22c4ab-1",
+          "text": "Against a backdrop of global uncertainty and pressure on household budgets, the government is providing breathing space to families and businesses from rising costs.",
+          "source_url": "https://www.gov.uk/government/news/support-to-give-millions-breathing-space-comes-into-force"
+        },
+        {
+          "id": "f-a383aae7e6b31d22c4ab-2",
+          "text": "From 1 January, the extension of the 5p cut to fuel duty for a further six months comes into effect, supporting drivers and putting more money in people’s pockets.",
+          "source_url": "https://www.gov.uk/government/news/support-to-give-millions-breathing-space-comes-into-force"
+        },
+        {
+          "id": "f-a383aae7e6b31d22c4ab-3",
+          "text": "Alongside the fuel duty freeze, the Government’s decisions on fuel duty across this Parliament will save the average car over £240, the average van over £450, and over £4,000 for the average heavy goods vehicle.",
+          "source_url": "https://www.gov.uk/government/news/support-to-give-millions-breathing-space-comes-into-force"
+        },
+        {
+          "id": "f-a383aae7e6b31d22c4ab-4",
+          "text": "On top of this, passengers will benefit from a £2 cap on single bus tickets for the rest of the year.",
+          "source_url": "https://www.gov.uk/government/news/support-to-give-millions-breathing-space-comes-into-force"
+        },
+        {
+          "id": "f-a383aae7e6b31d22c4ab-5",
+          "text": "The last £2 fare cap saw an estimated 30 million more journeys taken by bus in just 10 months.",
+          "source_url": "https://www.gov.uk/government/news/support-to-give-millions-breathing-space-comes-into-force"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "cea1751e1e30aead65ea",
+      "category": "Science & Tech",
+      "title": "2027 and Still Counting",
+      "summary": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own. Editor’s note: Today’s story concludes our countdown to 2027, a series that featured satellite images of natural phenomena that happen to be shaped like numbers. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat . Numbers may be the language of math, but they also hide in plain sight across the planet—on land, in water, and in the air. In December 2026, twin cyclones in the Indian Ocean danced a cross-equator duet in the shape of a two. The Richat Structure in northwestern Africa, long a landmark for astronauts, formed a giant zero in a satellite image from March 2026. Sediment swirls in Lake Skadar traced out another two in February 2020.",
+      "why_it_matters": "Science news is a chance to ask what the evidence shows and what is still being studied.",
+      "word_to_know": {
+        "word": "satellite",
+        "definition": "An object that travels around a planet or another body in space."
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Count_Dankula_live_interview_still_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for Science & Tech",
+        "credit": "Bunty King",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Count_Dankula_live_interview_still_(cropped).png"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting",
+          "published_at": "2027-01-01T05:00:00Z",
+          "retrieved_at": "2027-01-01T21:41:56.768963Z",
+          "source_title": "2027 and Still Counting",
+          "event_date": null,
+          "author": null,
+          "license": null,
+          "license_url": null
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-cea1751e1e30aead65ea",
+        "f-cea1751e1e30aead65ea-0",
+        "f-cea1751e1e30aead65ea-1",
+        "f-cea1751e1e30aead65ea-2",
+        "f-cea1751e1e30aead65ea-3",
+        "f-cea1751e1e30aead65ea-4",
+        "f-cea1751e1e30aead65ea-5",
+        "f-cea1751e1e30aead65ea-6"
+      ],
+      "facts": [
+        {
+          "id": "f-cea1751e1e30aead65ea",
+          "text": "2027 and Still Counting",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting"
+        },
+        {
+          "id": "f-cea1751e1e30aead65ea-0",
+          "text": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting"
+        },
+        {
+          "id": "f-cea1751e1e30aead65ea-1",
+          "text": "Editor’s note: Today’s story concludes our countdown to 2027, a series that featured satellite images of natural phenomena that happen to be shaped like numbers.",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting"
+        },
+        {
+          "id": "f-cea1751e1e30aead65ea-2",
+          "text": "For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat .",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting"
+        },
+        {
+          "id": "f-cea1751e1e30aead65ea-3",
+          "text": "Numbers may be the language of math, but they also hide in plain sight across the planet—on land, in water, and in the air.",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting"
+        },
+        {
+          "id": "f-cea1751e1e30aead65ea-4",
+          "text": "In December 2026, twin cyclones in the Indian Ocean danced a cross-equator duet in the shape of a two.",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting"
+        },
+        {
+          "id": "f-cea1751e1e30aead65ea-5",
+          "text": "The Richat Structure in northwestern Africa, long a landmark for astronauts, formed a giant zero in a satellite image from March 2026.",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting"
+        },
+        {
+          "id": "f-cea1751e1e30aead65ea-6",
+          "text": "Sediment swirls in Lake Skadar traced out another two in February 2020.",
+          "source_url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    },
+    {
+      "id": "4af73b3430f86cb586c4",
+      "category": "UK",
+      "title": "Historic day in fight against harms of smoking",
+      "summary": "Landmark law to create the country’s first smoke-free generation takes effect on 1 January 2027. Young people across the UK will be protected from a lifetime of tobacco addiction as a landmark law to create the country’s first smoke-free generation comes into force today (1 January 2027). For the first time, fewer than one in 10 adults in the UK smoke cigarettes, but smoking remains the single biggest cause of preventable death, disability and disease. Rates remain higher in more deprived communities. Like the introduction of compulsory seatbelts and the indoor smoking ban, today marks a defining moment in public health that will shape generations to come and which had cross party support on its introduction in Parliament. From today it is illegal to sell cigarettes and other tobacco products, herbal smoking products or cigarette papers to anyone born on or after 1 January 2009.",
+      "why_it_matters": "Following UK news can help us ask informed questions about life around us.",
+      "word_to_know": null,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Countryside_-_geograph.org.uk_-_205780.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Illustration for UK",
+        "credit": "Paul McIlroy",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_-_geograph.org.uk_-_205780.jpg"
+      },
+      "sensitivity": "low",
+      "country": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
+          "published_at": "2027-01-01T00:01:08Z",
+          "retrieved_at": "2027-01-01T21:41:56.768963Z",
+          "source_title": "Historic day in fight against harms of smoking",
+          "event_date": null,
+          "author": null,
+          "license": "Open Government Licence v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "supporting_fact_ids": [
+        "f-4af73b3430f86cb586c4",
+        "f-4af73b3430f86cb586c4-0",
+        "f-4af73b3430f86cb586c4-1",
+        "f-4af73b3430f86cb586c4-2",
+        "f-4af73b3430f86cb586c4-3",
+        "f-4af73b3430f86cb586c4-4",
+        "f-4af73b3430f86cb586c4-5"
+      ],
+      "facts": [
+        {
+          "id": "f-4af73b3430f86cb586c4",
+          "text": "Historic day in fight against harms of smoking",
+          "source_url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking"
+        },
+        {
+          "id": "f-4af73b3430f86cb586c4-0",
+          "text": "Landmark law to create the country’s first smoke-free generation takes effect on 1 January 2027.",
+          "source_url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking"
+        },
+        {
+          "id": "f-4af73b3430f86cb586c4-1",
+          "text": "Young people across the UK will be protected from a lifetime of tobacco addiction as a landmark law to create the country’s first smoke-free generation comes into force today (1 January 2027).",
+          "source_url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking"
+        },
+        {
+          "id": "f-4af73b3430f86cb586c4-2",
+          "text": "For the first time, fewer than one in 10 adults in the UK smoke cigarettes, but smoking remains the single biggest cause of preventable death, disability and disease.",
+          "source_url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking"
+        },
+        {
+          "id": "f-4af73b3430f86cb586c4-3",
+          "text": "Rates remain higher in more deprived communities.",
+          "source_url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking"
+        },
+        {
+          "id": "f-4af73b3430f86cb586c4-4",
+          "text": "Like the introduction of compulsory seatbelts and the indoor smoking ban, today marks a defining moment in public health that will shape generations to come and which had cross party support on its introduction in Parliament.",
+          "source_url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking"
+        },
+        {
+          "id": "f-4af73b3430f86cb586c4-5",
+          "text": "From today it is illegal to sell cigarettes and other tobacco products, herbal smoking products or cigarette papers to anyone born on or after 1 January 2009.",
+          "source_url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking"
+        }
+      ],
+      "content_kind": "excerpt",
+      "age_suitability": "10-15",
+      "uncertainty_notes": [
+        "This report includes a plan or prediction, which may change."
+      ]
+    }
+  ],
+  "on_this_day": {
+    "month_day": "01-01",
+    "year": 1999,
+    "title": "The euro begins",
+    "summary": "The euro was introduced as an accounting currency on 1 January 1999. Banks and financial markets could use it before euro notes and coins arrived in 2002. The change brought several European countries into a shared currency system. A currency is the money used for prices and payments. This anniversary helps us distinguish a system starting on paper from the later arrival of the physical money people carry.",
+    "sources": [
+      {
+        "publisher": "Wikipedia (references linked in article)",
+        "url": "https://en.wikipedia.org/wiki/Introduction_of_the_euro"
+      }
+    ],
+    "verified_on": "2026-11-16"
+  },
+  "quiz": [
+    {
+      "id": "q-cd68544c67cc28379147",
+      "question": "Complete the headline you read: “A very hopeful day- a smoke-free ____”",
+      "choices": [
+        "generation",
+        "Historic",
+        "Counting"
+      ],
+      "correct_index": 0,
+      "explanation": "The story headline says: “A very hopeful day- a smoke-free generation”.",
+      "story_id": "cd68544c67cc28379147",
+      "fact_id": "f-cd68544c67cc28379147"
+    },
+    {
+      "id": "q-bd9a39d2c8a053f23163",
+      "question": "Complete the headline you read: “Women in North Macedonia demand justice as femicides expose ____ failures”",
+      "choices": [
+        "Historic",
+        "Counting",
+        "institutional"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Women in North Macedonia demand justice as femicides expose institutional failures”.",
+      "story_id": "bd9a39d2c8a053f23163",
+      "fact_id": "f-bd9a39d2c8a053f23163"
+    },
+    {
+      "id": "q-a383aae7e6b31d22c4ab",
+      "question": "Complete the headline you read: “Support to give millions ____ space comes into force”",
+      "choices": [
+        "Historic",
+        "Counting",
+        "breathing"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Support to give millions breathing space comes into force”.",
+      "story_id": "a383aae7e6b31d22c4ab",
+      "fact_id": "f-a383aae7e6b31d22c4ab"
+    },
+    {
+      "id": "q-cea1751e1e30aead65ea",
+      "question": "Complete the headline you read: “2027 and Still ____”",
+      "choices": [
+        "Macedonia",
+        "Counting",
+        "Historic"
+      ],
+      "correct_index": 1,
+      "explanation": "The story headline says: “2027 and Still Counting”.",
+      "story_id": "cea1751e1e30aead65ea",
+      "fact_id": "f-cea1751e1e30aead65ea"
+    },
+    {
+      "id": "q-4af73b3430f86cb586c4",
+      "question": "Complete the headline you read: “____ day in fight against harms of smoking”",
+      "choices": [
+        "Macedonia",
+        "Counting",
+        "Historic"
+      ],
+      "correct_index": 2,
+      "explanation": "The story headline says: “Historic day in fight against harms of smoking”.",
+      "story_id": "4af73b3430f86cb586c4",
+      "fact_id": "f-4af73b3430f86cb586c4"
+    }
+  ],
+  "sample": false,
+  "sample_label": null
+}
